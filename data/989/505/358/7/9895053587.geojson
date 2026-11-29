@@ -9,6 +9,19 @@
     "geom:bbox":"16.90614,51.44572,16.90614,51.44572",
     "geom:latitude":51.44572,
     "geom:longitude":16.90614,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Borzecin",
+    "gn:country_code":"PL",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353334,
+    "gn:latitude":51.44572,
+    "gn:longitude":16.90614,
+    "gn:modification_date":"2025-05-23",
+    "gn:name":"Borz\u0119cin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125376439 (Gmina \u017bmigr\u00f3d), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353334"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053587,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Borz\u0119cin",
     "wof:parent_id":1125376439,
     "wof:placetype":"locality",

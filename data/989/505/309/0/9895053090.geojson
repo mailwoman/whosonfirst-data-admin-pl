@@ -9,6 +9,19 @@
     "geom:bbox":"16.20664,51.55279,16.20664,51.55279",
     "geom:latitude":51.55279,
     "geom:longitude":16.20664,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Grodziszcze",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11963596,
+    "gn:latitude":51.55279,
+    "gn:longitude":16.20664,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Grodziszcze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751825 (Gr\u0119bocice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11963596: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11963596"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053090,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grodziszcze",
     "wof:parent_id":1477751825,
     "wof:placetype":"locality",

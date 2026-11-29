@@ -9,6 +9,19 @@
     "geom:bbox":"20.54409,54.11638,20.54409,54.11638",
     "geom:latitude":54.11638,
     "geom:longitude":20.54409,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2809",
+    "gn:asciiname":"Neuhof",
+    "gn:country_code":"PL",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":13237114,
+    "gn:latitude":54.11638,
+    "gn:longitude":20.54409,
+    "gn:modification_date":"2025-03-11",
+    "gn:name":"Neuhof",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751723 (Gmina Lidzbark Warmi\u0144ski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13237114: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13237114"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053400,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Neuhof",
     "wof:parent_id":1477751723,
     "wof:placetype":"locality",

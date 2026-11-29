@@ -9,6 +9,19 @@
     "geom:bbox":"14.99127,52.04123,14.99127,52.04123",
     "geom:latitude":52.04123,
     "geom:longitude":14.99127,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0802",
+    "gn:asciiname":"Sarbia",
+    "gn:country_code":"PL",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264610,
+    "gn:latitude":52.04123,
+    "gn:longitude":14.99127,
+    "gn:modification_date":"2025-03-24",
+    "gn:name":"Sarbia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125300629 (Gmina Krosno Odrza\u0144skie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264610"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053429,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sarbia",
     "wof:parent_id":1125300629,
     "wof:placetype":"locality",

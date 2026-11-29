@@ -9,6 +9,19 @@
     "geom:bbox":"17.34285,53.12358,17.34285,53.12358",
     "geom:latitude":53.12358,
     "geom:longitude":17.34285,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3019",
+    "gn:asciiname":"Ostrowek",
+    "gn:country_code":"PL",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173257,
+    "gn:latitude":53.12358,
+    "gn:longitude":17.34285,
+    "gn:modification_date":"2020-07-12",
+    "gn:name":"Ostr\u00f3wek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125338559 (Gmina Wyrzysk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173257"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053195,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ostr\u00f3wek",
     "wof:parent_id":1125338559,
     "wof:placetype":"locality",

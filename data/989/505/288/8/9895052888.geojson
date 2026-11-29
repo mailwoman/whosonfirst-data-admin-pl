@@ -9,6 +9,19 @@
     "geom:bbox":"18.12967,51.60251,18.12967,51.60251",
     "geom:latitude":51.60251,
     "geom:longitude":18.12967,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3007",
+    "gn:asciiname":"Nowa Kakawa",
+    "gn:country_code":"PL",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703979,
+    "gn:latitude":51.60251,
+    "gn:longitude":18.12967,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Nowa Kakawa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752469 (Godziesze Wielkie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703979: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703979"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052888,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowa Kakawa",
     "wof:parent_id":1477752469,
     "wof:placetype":"locality",

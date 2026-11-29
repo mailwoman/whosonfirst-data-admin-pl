@@ -9,6 +9,19 @@
     "geom:bbox":"18.17156,51.76327,18.17156,51.76327",
     "geom:latitude":51.76327,
     "geom:longitude":18.17156,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3007",
+    "gn:asciiname":"Tlokinia Koscielna",
+    "gn:country_code":"PL",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695089,
+    "gn:latitude":51.76327,
+    "gn:longitude":18.17156,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"T\u0142okinia Ko\u015bcielna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125411293 (Gmina Opat\u00f3wek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695089: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695089"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052437,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"T\u0142okinia Ko\u015bcielna",
     "wof:parent_id":1125411293,
     "wof:placetype":"locality",

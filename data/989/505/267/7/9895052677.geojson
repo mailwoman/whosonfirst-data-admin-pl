@@ -9,6 +9,19 @@
     "geom:bbox":"21.1207,50.71836,21.1207,50.71836",
     "geom:latitude":50.71836,
     "geom:longitude":21.1207,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2604",
+    "gn:asciiname":"Stara Zbelutka",
+    "gn:country_code":"PL",
+    "gn:dem":328,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696075,
+    "gn:latitude":50.71836,
+    "gn:longitude":21.1207,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Stara Zbelutka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125278395 (Gmina \u0141ag\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696075"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052677,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stara Zbelutka",
     "wof:parent_id":1125278395,
     "wof:placetype":"locality",

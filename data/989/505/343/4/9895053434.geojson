@@ -9,6 +9,19 @@
     "geom:bbox":"17.39758,52.46377,17.39758,52.46377",
     "geom:latitude":52.46377,
     "geom:longitude":17.39758,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3003",
+    "gn:asciiname":"Przyborowo",
+    "gn:country_code":"PL",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264678,
+    "gn:latitude":52.46377,
+    "gn:longitude":17.39758,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Przyborowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125317809 (\u0141ubowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264678"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053434,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Przyborowo",
     "wof:parent_id":1125317809,
     "wof:placetype":"locality",

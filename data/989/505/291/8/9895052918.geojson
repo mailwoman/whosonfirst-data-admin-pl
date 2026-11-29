@@ -9,6 +9,19 @@
     "geom:bbox":"18.80035,53.40646,18.80035,53.40646",
     "geom:latitude":53.40646,
     "geom:longitude":18.80035,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0406",
+    "gn:asciiname":"Turznice",
+    "gn:country_code":"PL",
+    "gn:dem":42,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704017,
+    "gn:latitude":53.40646,
+    "gn:longitude":18.80035,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Turznice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752499 (Gmina Grudzi\u0105dz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704017: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704017"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052918,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Turznice",
     "wof:parent_id":1477752499,
     "wof:placetype":"locality",

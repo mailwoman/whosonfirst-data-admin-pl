@@ -9,6 +9,19 @@
     "geom:bbox":"16.97226,54.15667,16.97226,54.15667",
     "geom:latitude":54.15667,
     "geom:longitude":16.97226,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2212",
+    "gn:asciiname":"Popielewo",
+    "gn:country_code":"PL",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12954041,
+    "gn:latitude":54.15667,
+    "gn:longitude":16.97226,
+    "gn:modification_date":"2024-07-24",
+    "gn:name":"Popielewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125410515 (Gmina K\u0119pice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954041: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954041"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053341,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Popielewo",
     "wof:parent_id":1125410515,
     "wof:placetype":"locality",

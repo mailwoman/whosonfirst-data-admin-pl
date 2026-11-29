@@ -9,6 +9,19 @@
     "geom:bbox":"17.68243,53.18712,17.68243,53.18712",
     "geom:latitude":53.18712,
     "geom:longitude":17.68243,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0410",
+    "gn:asciiname":"Gumnowice",
+    "gn:country_code":"PL",
+    "gn:dem":124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118745,
+    "gn:latitude":53.18712,
+    "gn:longitude":17.68243,
+    "gn:modification_date":"2024-11-05",
+    "gn:name":"Gumnowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125374199 (Gmina Nak\u0142o nad Noteci\u0105), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118745"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053349,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gumnowice",
     "wof:parent_id":1125374199,
     "wof:placetype":"locality",

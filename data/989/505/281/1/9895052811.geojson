@@ -9,6 +9,19 @@
     "geom:bbox":"21.00243,51.98948,21.00243,51.98948",
     "geom:latitude":51.98948,
     "geom:longitude":21.00243,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"Piskorka",
+    "gn:country_code":"PL",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703589,
+    "gn:latitude":51.98948,
+    "gn:longitude":21.00243,
+    "gn:modification_date":"2017-09-25",
+    "gn:name":"Pisk\u00f3rka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125383677 (Pra\u017cm\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703589: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703589"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052811,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Pisk\u00f3rka",
     "wof:parent_id":1125383677,
     "wof:placetype":"locality",

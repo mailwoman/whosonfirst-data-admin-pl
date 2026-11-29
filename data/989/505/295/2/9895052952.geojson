@@ -9,6 +9,19 @@
     "geom:bbox":"18.22366,52.88767,18.22366,52.88767",
     "geom:latitude":52.88767,
     "geom:longitude":18.22366,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Liszkowo",
+    "gn:country_code":"PL",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704155,
+    "gn:latitude":52.88767,
+    "gn:longitude":18.22366,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Liszkowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751315 (Rojewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704155"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052952,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Liszkowo",
     "wof:parent_id":1477751315,
     "wof:placetype":"locality",

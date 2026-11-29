@@ -9,6 +9,19 @@
     "geom:bbox":"18.21673,53.23895,18.21673,53.23895",
     "geom:latitude":53.23895,
     "geom:longitude":18.21673,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0403",
+    "gn:asciiname":"Trzesacz",
+    "gn:country_code":"PL",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118752,
+    "gn:latitude":53.23895,
+    "gn:longitude":18.21673,
+    "gn:modification_date":"2024-11-05",
+    "gn:name":"Trz\u0119sacz",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751341 (Dobrcz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118752: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118752"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053351,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Trz\u0119sacz",
     "wof:parent_id":1477751341,
     "wof:placetype":"locality",

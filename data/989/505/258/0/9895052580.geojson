@@ -9,6 +9,19 @@
     "geom:bbox":"23.68618,50.7477,23.68618,50.7477",
     "geom:latitude":50.7477,
     "geom:longitude":23.68618,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0604",
+    "gn:asciiname":"Hostynne-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":212,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695724,
+    "gn:latitude":50.7477,
+    "gn:longitude":23.68618,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Hostynne-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751585 (Werbkowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695724"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052580,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Hostynne-Kolonia",
     "wof:parent_id":1477751585,
     "wof:placetype":"locality",

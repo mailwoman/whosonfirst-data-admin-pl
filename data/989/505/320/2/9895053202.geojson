@@ -9,6 +9,19 @@
     "geom:bbox":"17.64784,52.31036,17.64784,52.31036",
     "geom:latitude":52.31036,
     "geom:longitude":17.64784,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3030",
+    "gn:asciiname":"Soleczno",
+    "gn:country_code":"PL",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175845,
+    "gn:latitude":52.31036,
+    "gn:longitude":17.64784,
+    "gn:modification_date":"2020-07-15",
+    "gn:name":"So\u0142eczno",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125402535 (Gmina Wrze\u015bnia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175845"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053202,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"So\u0142eczno",
     "wof:parent_id":1125402535,
     "wof:placetype":"locality",

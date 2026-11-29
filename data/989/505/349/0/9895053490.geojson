@@ -9,6 +9,19 @@
     "geom:bbox":"15.59611,51.51612,15.59611,51.51612",
     "geom:latitude":51.51612,
     "geom:longitude":15.59611,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0810",
+    "gn:asciiname":"Bobrowice",
+    "gn:country_code":"PL",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308105,
+    "gn:latitude":51.51612,
+    "gn:longitude":15.59611,
+    "gn:modification_date":"2025-04-18",
+    "gn:name":"Bobrowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752601 (Gmina Szprotawa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308105: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308105"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053490,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bobrowice",
     "wof:parent_id":1477752601,
     "wof:placetype":"locality",

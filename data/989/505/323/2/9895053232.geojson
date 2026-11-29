@@ -9,6 +9,19 @@
     "geom:bbox":"17.58732,52.91893,17.58732,52.91893",
     "geom:latitude":52.91893,
     "geom:longitude":17.58732,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0410",
+    "gn:asciiname":"Gorki Dabskie",
+    "gn:country_code":"PL",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12266968,
+    "gn:latitude":52.91893,
+    "gn:longitude":17.58732,
+    "gn:modification_date":"2021-08-12",
+    "gn:name":"G\u00f3rki D\u0105bskie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125282625 (Gmina Kcynia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12266968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12266968"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053232,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u00f3rki D\u0105bskie",
     "wof:parent_id":1125282625,
     "wof:placetype":"locality",

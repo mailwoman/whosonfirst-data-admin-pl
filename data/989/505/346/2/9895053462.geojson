@@ -9,6 +9,19 @@
     "geom:bbox":"16.21564,51.03582,16.21564,51.03582",
     "geom:latitude":51.03582,
     "geom:longitude":16.21564,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0205",
+    "gn:asciiname":"Zebowice",
+    "gn:country_code":"PL",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286551,
+    "gn:latitude":51.03582,
+    "gn:longitude":16.21564,
+    "gn:modification_date":"2025-04-09",
+    "gn:name":"Z\u0119bowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125280459 (Paszowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286551: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286551"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053462,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Z\u0119bowice",
     "wof:parent_id":1125280459,
     "wof:placetype":"locality",

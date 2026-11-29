@@ -9,6 +9,19 @@
     "geom:bbox":"15.64156,52.08776,15.64156,52.08776",
     "geom:latitude":52.08776,
     "geom:longitude":15.64156,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0809",
+    "gn:asciiname":"Krezoly",
+    "gn:country_code":"PL",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264619,
+    "gn:latitude":52.08776,
+    "gn:longitude":15.64156,
+    "gn:modification_date":"2025-03-24",
+    "gn:name":"Kr\u0119\u017co\u0142y",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125394985 (Gmina Sulech\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264619: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264619"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053431,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kr\u0119\u017co\u0142y",
     "wof:parent_id":1125394985,
     "wof:placetype":"locality",

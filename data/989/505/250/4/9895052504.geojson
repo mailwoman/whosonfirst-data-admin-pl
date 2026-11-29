@@ -9,6 +9,19 @@
     "geom:bbox":"22.68363,51.74866,22.68363,51.74866",
     "geom:latitude":51.74866,
     "geom:longitude":22.68363,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0615",
+    "gn:asciiname":"Branica Radzynska-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695419,
+    "gn:latitude":51.74866,
+    "gn:longitude":22.68363,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Branica Radzy\u0144ska-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751567 (Gmina Radzy\u0144 Podlaski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695419: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695419"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052504,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Branica Radzy\u0144ska-Kolonia",
     "wof:parent_id":1477751567,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.13853,51.48236,16.13853,51.48236",
     "geom:latitude":51.48236,
     "geom:longitude":16.13853,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Pieszkowice",
+    "gn:country_code":"PL",
+    "gn:dem":201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978152,
+    "gn:latitude":51.48236,
+    "gn:longitude":16.13853,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"Pieszkowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751347 (Gmina Polkowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978152"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053110,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Pieszkowice",
     "wof:parent_id":1477751347,
     "wof:placetype":"locality",

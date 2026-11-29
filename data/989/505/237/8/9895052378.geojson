@@ -9,6 +9,19 @@
     "geom:bbox":"19.2635,51.78215,19.2635,51.78215",
     "geom:latitude":51.78215,
     "geom:longitude":19.2635,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1008",
+    "gn:asciiname":"Babiczki",
+    "gn:country_code":"PL",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694874,
+    "gn:latitude":51.78215,
+    "gn:longitude":19.2635,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Babiczki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125374569 (Lutomiersk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694874: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694874"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052378,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Babiczki",
     "wof:parent_id":1125374569,
     "wof:placetype":"locality",

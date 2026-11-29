@@ -9,6 +9,19 @@
     "geom:bbox":"17.05372,51.40797,17.05372,51.40797",
     "geom:latitude":51.40797,
     "geom:longitude":17.05372,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Domanowice",
+    "gn:country_code":"PL",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353308,
+    "gn:latitude":51.40797,
+    "gn:longitude":17.05372,
+    "gn:modification_date":"2025-05-22",
+    "gn:name":"Domanowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125325551 (Gmina Trzebnica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353308: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353308"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053572,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Domanowice",
     "wof:parent_id":1125325551,
     "wof:placetype":"locality",

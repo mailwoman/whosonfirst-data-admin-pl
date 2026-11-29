@@ -9,6 +9,19 @@
     "geom:bbox":"15.82736,50.75022,15.82736,50.75022",
     "geom:latitude":50.75022,
     "geom:longitude":15.82736,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0206",
+    "gn:asciiname":"Podgorze",
+    "gn:country_code":"PL",
+    "gn:dem":903,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405736,
+    "gn:latitude":50.75022,
+    "gn:longitude":15.82736,
+    "gn:modification_date":"2025-07-03",
+    "gn:name":"Podgorze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125280617 (Kowary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405736"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053631,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Podgorze",
     "wof:parent_id":1125280617,
     "wof:placetype":"locality",

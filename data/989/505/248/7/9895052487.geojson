@@ -9,6 +9,19 @@
     "geom:bbox":"18.72937,50.36523,18.72937,50.36523",
     "geom:latitude":50.36523,
     "geom:longitude":18.72937,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"2413",
+    "gn:asciiname":"Swietoszowice",
+    "gn:country_code":"PL",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695402,
+    "gn:latitude":50.36523,
+    "gn:longitude":18.72937,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"\u015awi\u0119toszowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304265 (Zbros\u0142awice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695402: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695402"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052487,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u015awi\u0119toszowice",
     "wof:parent_id":1125304265,
     "wof:placetype":"locality",

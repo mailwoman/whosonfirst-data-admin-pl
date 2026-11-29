@@ -9,6 +9,19 @@
     "geom:bbox":"16.90458,53.47123,16.90458,53.47123",
     "geom:latitude":53.47123,
     "geom:longitude":16.90458,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3031",
+    "gn:asciiname":"Grudna",
+    "gn:country_code":"PL",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118900,
+    "gn:latitude":53.47123,
+    "gn:longitude":16.90458,
+    "gn:modification_date":"2024-11-14",
+    "gn:name":"Grudna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125299261 (Gmina Okonek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118900"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053360,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grudna",
     "wof:parent_id":1125299261,
     "wof:placetype":"locality",

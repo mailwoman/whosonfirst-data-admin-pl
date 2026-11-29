@@ -9,6 +9,19 @@
     "geom:bbox":"23.45907,50.62044,23.45907,50.62044",
     "geom:latitude":50.62044,
     "geom:longitude":23.45907,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Komarow-Wies",
+    "gn:country_code":"PL",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696062,
+    "gn:latitude":50.62044,
+    "gn:longitude":23.45907,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Komar\u00f3w-Wie\u015b",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350369 (Komar\u00f3w-Osada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696062: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696062"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052668,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Komar\u00f3w-Wie\u015b",
     "wof:parent_id":1125350369,
     "wof:placetype":"locality",

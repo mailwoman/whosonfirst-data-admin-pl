@@ -9,6 +9,19 @@
     "geom:bbox":"20.79489,50.43017,20.79489,50.43017",
     "geom:latitude":50.43017,
     "geom:longitude":20.79489,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2601",
+    "gn:asciiname":"Skotniki Duze",
+    "gn:country_code":"PL",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703578,
+    "gn:latitude":50.43017,
+    "gn:longitude":20.79489,
+    "gn:modification_date":"2017-09-26",
+    "gn:name":"Skotniki Du\u017ce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125335419 (Gmina Busko-Zdr\u00f3j), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703578: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703578"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052801,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Skotniki Du\u017ce",
     "wof:parent_id":1125335419,
     "wof:placetype":"locality",

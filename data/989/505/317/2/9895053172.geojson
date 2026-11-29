@@ -9,6 +9,19 @@
     "geom:bbox":"16.05292,52.88264,16.05292,52.88264",
     "geom:latitude":52.88264,
     "geom:longitude":16.05292,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3002",
+    "gn:asciiname":"Lubcz Wielki",
+    "gn:country_code":"PL",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12172747,
+    "gn:latitude":52.88264,
+    "gn:longitude":16.05292,
+    "gn:modification_date":"2020-06-21",
+    "gn:name":"Lubcz Wielki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372151 (Gmina Krzy\u017c Wielkopolski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12172747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12172747"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053172,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lubcz Wielki",
     "wof:parent_id":1125372151,
     "wof:placetype":"locality",

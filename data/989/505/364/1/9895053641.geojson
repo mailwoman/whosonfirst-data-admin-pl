@@ -9,6 +9,19 @@
     "geom:bbox":"16.53183,50.57384,16.53183,50.57384",
     "geom:latitude":50.57384,
     "geom:longitude":16.53183,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0208",
+    "gn:asciiname":"Buchau",
+    "gn:country_code":"PL",
+    "gn:dem":487,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405855,
+    "gn:latitude":50.57384,
+    "gn:longitude":16.53183,
+    "gn:modification_date":"2025-07-10",
+    "gn:name":"Buchau",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751659 (Gmina Nowa Ruda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405855: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405855"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053641,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Buchau",
     "wof:parent_id":1477751659,
     "wof:placetype":"locality",

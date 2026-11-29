@@ -9,6 +9,19 @@
     "geom:bbox":"18.8152,53.06489,18.8152,53.06489",
     "geom:latitude":53.06489,
     "geom:longitude":18.8152,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0415",
+    "gn:asciiname":"Mlyniec Drugi",
+    "gn:country_code":"PL",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695706,
+    "gn:latitude":53.06489,
+    "gn:longitude":18.8152,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"M\u0142yniec Drugi",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752035 (Lubicz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695706"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052563,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"M\u0142yniec Drugi",
     "wof:parent_id":1477752035,
     "wof:placetype":"locality",

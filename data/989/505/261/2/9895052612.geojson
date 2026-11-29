@@ -9,6 +9,19 @@
     "geom:bbox":"20.25192,50.6419,20.25192,50.6419",
     "geom:latitude":50.6419,
     "geom:longitude":20.25192,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2602",
+    "gn:asciiname":"Ksiaze-Skroniow",
+    "gn:country_code":"PL",
+    "gn:dem":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695897,
+    "gn:latitude":50.6419,
+    "gn:longitude":20.25192,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Ksi\u0105\u017ce-Skroni\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370915 (Gmina J\u0119drzej\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695897: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695897"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052612,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ksi\u0105\u017ce-Skroni\u00f3w",
     "wof:parent_id":1125370915,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.04146,51.63076,16.04146,51.63076",
     "geom:latitude":51.63076,
     "geom:longitude":16.04146,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Modla",
+    "gn:country_code":"PL",
+    "gn:dem":144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978199,
+    "gn:latitude":51.63076,
+    "gn:longitude":16.04146,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"Mod\u0142a",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751595 (Jerzmanowa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978199: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978199"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053128,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Mod\u0142a",
     "wof:parent_id":1477751595,
     "wof:placetype":"locality",

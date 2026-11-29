@@ -9,6 +9,19 @@
     "geom:bbox":"18.31421,52.75352,18.31421,52.75352",
     "geom:latitude":52.75352,
     "geom:longitude":18.31421,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Sikorowo",
+    "gn:country_code":"PL",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704143,
+    "gn:latitude":52.75352,
+    "gn:longitude":18.31421,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Sikorowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752001 (Gmina Inowroc\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704143"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052940,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sikorowo",
     "wof:parent_id":1477752001,
     "wof:placetype":"locality",

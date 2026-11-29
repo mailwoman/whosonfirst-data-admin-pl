@@ -9,6 +9,19 @@
     "geom:bbox":"21.6804,51.19489,21.6804,51.19489",
     "geom:latitude":51.19489,
     "geom:longitude":21.6804,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1409",
+    "gn:asciiname":"Wola Solecka Druga",
+    "gn:country_code":"PL",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695412,
+    "gn:latitude":51.19489,
+    "gn:longitude":21.6804,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Wola Solecka Druga",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752155 (Gmina Lipsko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695412"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052497,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Solecka Druga",
     "wof:parent_id":1477752155,
     "wof:placetype":"locality",

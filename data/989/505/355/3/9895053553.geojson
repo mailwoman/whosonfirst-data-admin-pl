@@ -9,6 +9,19 @@
     "geom:bbox":"16.96935,51.29831,16.96935,51.29831",
     "geom:latitude":51.29831,
     "geom:longitude":16.96935,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Kowale",
+    "gn:country_code":"PL",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13322096,
+    "gn:latitude":51.29831,
+    "gn:longitude":16.96935,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kowale",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125283101 (Gmina Oborniki \u015al\u0105skie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13322096: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13322096"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053553,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kowale",
     "wof:parent_id":1125283101,
     "wof:placetype":"locality",

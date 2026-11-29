@@ -9,6 +9,19 @@
     "geom:bbox":"21.33983,51.37269,21.33983,51.37269",
     "geom:latitude":51.37269,
     "geom:longitude":21.33983,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1425",
+    "gn:asciiname":"Kuczki-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":173,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696059,
+    "gn:latitude":51.37269,
+    "gn:longitude":21.33983,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Kuczki-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125319953 (G\u00f3zd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696059: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696059"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052665,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kuczki-Kolonia",
     "wof:parent_id":1125319953,
     "wof:placetype":"locality",

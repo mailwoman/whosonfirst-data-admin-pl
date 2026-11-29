@@ -9,6 +9,19 @@
     "geom:bbox":"19.51353,53.62514,19.51353,53.62514",
     "geom:latitude":53.62514,
     "geom:longitude":19.51353,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2807",
+    "gn:asciiname":"Szczepkowo",
+    "gn:country_code":"PL",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13237118,
+    "gn:latitude":53.62514,
+    "gn:longitude":19.51353,
+    "gn:modification_date":"2025-03-11",
+    "gn:name":"Szczepkowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125342071 (I\u0142awa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13237118: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13237118"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053404,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Szczepkowo",
     "wof:parent_id":1125342071,
     "wof:placetype":"locality",

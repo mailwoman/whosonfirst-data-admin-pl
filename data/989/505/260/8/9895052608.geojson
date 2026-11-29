@@ -9,6 +9,19 @@
     "geom:bbox":"17.69194,52.82517,17.69194,52.82517",
     "geom:latitude":52.82517,
     "geom:longitude":17.69194,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0419",
+    "gn:asciiname":"Bozejewiczki",
+    "gn:country_code":"PL",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695892,
+    "gn:latitude":52.82517,
+    "gn:longitude":17.69194,
+    "gn:modification_date":"2019-04-06",
+    "gn:name":"Bo\u017cejewiczki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304149 (Gmina \u017bnin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695892"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052608,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bo\u017cejewiczki",
     "wof:parent_id":1125304149,
     "wof:placetype":"locality",

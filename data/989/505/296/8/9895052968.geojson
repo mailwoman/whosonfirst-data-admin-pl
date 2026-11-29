@@ -9,6 +9,19 @@
     "geom:bbox":"20.14832,50.76431,20.14832,50.76431",
     "geom:latitude":50.76431,
     "geom:longitude":20.14832,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2602",
+    "gn:asciiname":"Wegleszyn-Debina",
+    "gn:country_code":"PL",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704171,
+    "gn:latitude":50.76431,
+    "gn:longitude":20.14832,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"W\u0119gleszyn-D\u0119bina",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288937 (Oksa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704171: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704171"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052968,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"W\u0119gleszyn-D\u0119bina",
     "wof:parent_id":1125288937,
     "wof:placetype":"locality",

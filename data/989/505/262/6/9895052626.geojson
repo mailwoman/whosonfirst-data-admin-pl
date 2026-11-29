@@ -9,6 +9,19 @@
     "geom:bbox":"22.06025,52.68942,22.06025,52.68942",
     "geom:latitude":52.68942,
     "geom:longitude":22.06025,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1416",
+    "gn:asciiname":"Zawisty Nadbuzne",
+    "gn:country_code":"PL",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695920,
+    "gn:latitude":52.68942,
+    "gn:longitude":22.06025,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Zawisty Nadbu\u017cne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125326675 (Ma\u0142kinia G\u00f3rna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695920: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695920"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052626,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zawisty Nadbu\u017cne",
     "wof:parent_id":1125326675,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.68631,52.40635,20.68631,52.40635",
     "geom:latitude":52.40635,
     "geom:longitude":20.68631,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1414",
+    "gn:asciiname":"Kazun Bielany",
+    "gn:country_code":"PL",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694591,
+    "gn:latitude":52.40635,
+    "gn:longitude":20.68631,
+    "gn:modification_date":"2017-09-25",
+    "gn:name":"Kazu\u0144 Bielany",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125368167 (Czosn\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694591"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052315,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kazu\u0144 Bielany",
     "wof:parent_id":1125368167,
     "wof:placetype":"locality",

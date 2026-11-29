@@ -9,6 +9,19 @@
     "geom:bbox":"16.19914,51.31236,16.19914,51.31236",
     "geom:latitude":51.31236,
     "geom:longitude":16.19914,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Lipiny",
+    "gn:country_code":"PL",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308070,
+    "gn:latitude":51.31236,
+    "gn:longitude":16.19914,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Lipiny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752981 (Gmina Lubin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308070"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053478,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lipiny",
     "wof:parent_id":1477752981,
     "wof:placetype":"locality",

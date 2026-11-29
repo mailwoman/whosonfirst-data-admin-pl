@@ -9,6 +9,19 @@
     "geom:bbox":"22.93027,51.22188,22.93027,51.22188",
     "geom:latitude":51.22188,
     "geom:longitude":22.93027,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0610",
+    "gn:asciiname":"Milejow-Osada",
+    "gn:country_code":"PL",
+    "gn:dem":173,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703891,
+    "gn:latitude":51.22188,
+    "gn:longitude":22.93027,
+    "gn:modification_date":"2017-09-30",
+    "gn:name":"Milej\u00f3w-Osada",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125364423 (Milej\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703891"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052851,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Milej\u00f3w-Osada",
     "wof:parent_id":1125364423,
     "wof:placetype":"locality",

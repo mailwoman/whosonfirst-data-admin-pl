@@ -9,6 +9,19 @@
     "geom:bbox":"16.54838,52.2,16.54838,52.2",
     "geom:latitude":52.2,
     "geom:longitude":16.54838,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3005",
+    "gn:asciiname":"Granowko",
+    "gn:country_code":"PL",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3098395,
+    "gn:latitude":52.2,
+    "gn:longitude":16.54838,
+    "gn:modification_date":"2015-09-05",
+    "gn:name":"Gran\u00f3wko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125394657 (Granowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3098395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3098395"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052268,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gran\u00f3wko",
     "wof:parent_id":1125394657,
     "wof:placetype":"locality",

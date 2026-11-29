@@ -9,6 +9,19 @@
     "geom:bbox":"17.58294,51.25928,17.58294,51.25928",
     "geom:latitude":51.25928,
     "geom:longitude":17.58294,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Gaszowice",
+    "gn:country_code":"PL",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13341988,
+    "gn:latitude":51.25928,
+    "gn:longitude":17.58294,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Gaszowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752517 (Gmina Syc\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13341988: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13341988"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053561,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gaszowice",
     "wof:parent_id":1477752517,
     "wof:placetype":"locality",

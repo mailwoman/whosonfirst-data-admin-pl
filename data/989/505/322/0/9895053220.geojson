@@ -9,6 +9,19 @@
     "geom:bbox":"17.37308,51.85715,17.37308,51.85715",
     "geom:latitude":51.85715,
     "geom:longitude":17.37308,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3012",
+    "gn:asciiname":"Debowiec",
+    "gn:country_code":"PL",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175942,
+    "gn:latitude":51.85715,
+    "gn:longitude":17.37308,
+    "gn:modification_date":"2020-07-28",
+    "gn:name":"D\u0119b\u00f3wiec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751261 (Gmina Ko\u017amin Wielkopolski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175942"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053220,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0119b\u00f3wiec",
     "wof:parent_id":1477751261,
     "wof:placetype":"locality",

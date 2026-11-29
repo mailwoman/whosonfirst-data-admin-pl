@@ -9,6 +9,19 @@
     "geom:bbox":"20.48028,50.23389,20.48028,50.23389",
     "geom:latitude":50.23389,
     "geom:longitude":20.48028,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2603",
+    "gn:asciiname":"Chruszczyna Wielka",
+    "gn:country_code":"PL",
+    "gn:dem":217,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704233,
+    "gn:latitude":50.23389,
+    "gn:longitude":20.48028,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Chruszczyna Wielka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752755 (Gmina Kazimierza Wielka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704233"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053007,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Chruszczyna Wielka",
     "wof:parent_id":1477752755,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.32093,53.04402,16.32093,53.04402",
     "geom:latitude":53.04402,
     "geom:longitude":16.32093,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3002",
+    "gn:asciiname":"Przyleg",
+    "gn:country_code":"PL",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909208,
+    "gn:latitude":53.04402,
+    "gn:longitude":16.32093,
+    "gn:modification_date":"2024-06-30",
+    "gn:name":"Przy\u0142\u0119g",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125298561 (Gmina Trzcianka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909208"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053335,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Przy\u0142\u0119g",
     "wof:parent_id":1125298561,
     "wof:placetype":"locality",

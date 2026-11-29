@@ -9,6 +9,19 @@
     "geom:bbox":"16.873,51.40528,16.873,51.40528",
     "geom:latitude":51.40528,
     "geom:longitude":16.873,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Pekszyn",
+    "gn:country_code":"PL",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353299,
+    "gn:latitude":51.40528,
+    "gn:longitude":16.873,
+    "gn:modification_date":"2025-05-22",
+    "gn:name":"P\u0119kszyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125379093 (Gmina Prusice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353299: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353299"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053567,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u0119kszyn",
     "wof:parent_id":1125379093,
     "wof:placetype":"locality",

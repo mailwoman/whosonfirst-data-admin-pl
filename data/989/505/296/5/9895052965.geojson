@@ -9,6 +9,19 @@
     "geom:bbox":"18.27361,52.86581,18.27361,52.86581",
     "geom:latitude":52.86581,
     "geom:longitude":18.27361,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Sciborze",
+    "gn:country_code":"PL",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704168,
+    "gn:latitude":52.86581,
+    "gn:longitude":18.27361,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"\u015aciborze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751315 (Rojewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704168: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704168"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052965,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u015aciborze",
     "wof:parent_id":1477751315,
     "wof:placetype":"locality",

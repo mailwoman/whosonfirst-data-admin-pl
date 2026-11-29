@@ -9,6 +9,19 @@
     "geom:bbox":"15.52106,51.43251,15.52106,51.43251",
     "geom:latitude":51.43251,
     "geom:longitude":15.52106,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Koberbrunn",
+    "gn:country_code":"PL",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308099,
+    "gn:latitude":51.43251,
+    "gn:longitude":15.52106,
+    "gn:modification_date":"2025-04-18",
+    "gn:name":"Koberbrunn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125384893 (Osiecznica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308099: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308099"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053487,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Koberbrunn",
     "wof:parent_id":1125384893,
     "wof:placetype":"locality",

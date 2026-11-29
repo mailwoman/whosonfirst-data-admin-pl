@@ -9,6 +9,19 @@
     "geom:bbox":"16.72636,50.68384,16.72636,50.68384",
     "geom:latitude":50.68384,
     "geom:longitude":16.72636,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0202",
+    "gn:asciiname":"Mittel-Peterswaldau",
+    "gn:country_code":"PL",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13407332,
+    "gn:latitude":50.68384,
+    "gn:longitude":16.72636,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mittel-Peterswaldau",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125401225 (Pi\u0142awa G\u00f3rna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13407332: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13407332"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053651,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Mittel-Peterswaldau",
     "wof:parent_id":1125401225,
     "wof:placetype":"locality",

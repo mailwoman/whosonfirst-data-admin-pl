@@ -9,6 +9,19 @@
     "geom:bbox":"18.98626,53.92926,18.98626,53.92926",
     "geom:latitude":53.92926,
     "geom:longitude":18.98626,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2216",
+    "gn:asciiname":"Sztumskie Pole",
+    "gn:country_code":"PL",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695128,
+    "gn:latitude":53.92926,
+    "gn:longitude":18.98626,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Sztumskie Pole",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125383281 (Gmina Sztum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695128"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052470,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sztumskie Pole",
     "wof:parent_id":1125383281,
     "wof:placetype":"locality",

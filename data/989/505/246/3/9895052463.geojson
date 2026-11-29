@@ -9,6 +9,19 @@
     "geom:bbox":"23.31835,52.52969,23.31835,52.52969",
     "geom:latitude":52.52969,
     "geom:longitude":23.31835,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2005",
+    "gn:asciiname":"Czeremcha-Wies",
+    "gn:country_code":"PL",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695118,
+    "gn:latitude":52.52969,
+    "gn:longitude":23.31835,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Czeremcha-Wie\u015b",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304355 (Czeremcha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695118: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695118"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052463,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Czeremcha-Wie\u015b",
     "wof:parent_id":1125304355,
     "wof:placetype":"locality",

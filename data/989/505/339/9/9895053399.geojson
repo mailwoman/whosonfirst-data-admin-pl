@@ -9,6 +9,19 @@
     "geom:bbox":"20.33145,54.14551,20.33145,54.14551",
     "geom:latitude":54.14551,
     "geom:longitude":20.33145,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2809",
+    "gn:asciiname":"Kaszuny",
+    "gn:country_code":"PL",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13237085,
+    "gn:latitude":54.14551,
+    "gn:longitude":20.33145,
+    "gn:modification_date":"2025-03-10",
+    "gn:name":"Kaszuny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751723 (Gmina Lidzbark Warmi\u0144ski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13237085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13237085"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053399,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kaszuny",
     "wof:parent_id":1477751723,
     "wof:placetype":"locality",

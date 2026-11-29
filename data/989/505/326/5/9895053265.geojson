@@ -9,6 +9,19 @@
     "geom:bbox":"16.10879,53.72201,16.10879,53.72201",
     "geom:latitude":53.72201,
     "geom:longitude":16.10879,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3216",
+    "gn:asciiname":"Gaworkowo",
+    "gn:country_code":"PL",
+    "gn:dem":158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12451029,
+    "gn:latitude":53.72201,
+    "gn:longitude":16.10879,
+    "gn:modification_date":"2022-04-13",
+    "gn:name":"Gaworkowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752591 (Gmina Po\u0142czyn-Zdr\u00f3j), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12451029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12451029"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053265,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gaworkowo",
     "wof:parent_id":1477752591,
     "wof:placetype":"locality",

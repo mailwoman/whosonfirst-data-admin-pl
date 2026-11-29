@@ -9,6 +9,19 @@
     "geom:bbox":"17.49508,52.4597,17.49508,52.4597",
     "geom:latitude":52.4597,
     "geom:longitude":17.49508,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3003",
+    "gn:asciiname":"Goranin",
+    "gn:country_code":"PL",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175898,
+    "gn:latitude":52.4597,
+    "gn:longitude":17.49508,
+    "gn:modification_date":"2020-07-22",
+    "gn:name":"Goranin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125400867 (Gmina Czerniejewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175898"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053211,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Goranin",
     "wof:parent_id":1125400867,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.21001,51.01986,15.21001,51.01986",
     "geom:latitude":51.01986,
     "geom:longitude":15.21001,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0210",
+    "gn:asciiname":"Grabiszyce Srednie",
+    "gn:country_code":"PL",
+    "gn:dem":308,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746168,
+    "gn:latitude":51.01986,
+    "gn:longitude":15.21001,
+    "gn:modification_date":"2017-10-09",
+    "gn:name":"Grabiszyce \u015arednie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125303549 (Gmina Le\u015bna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746168: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746168"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053016,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grabiszyce \u015arednie",
     "wof:parent_id":1125303549,
     "wof:placetype":"locality",

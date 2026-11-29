@@ -9,6 +9,19 @@
     "geom:bbox":"20.12186,49.5051,20.12186,49.5051",
     "geom:latitude":49.5051,
     "geom:longitude":20.12186,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1211",
+    "gn:asciiname":"Zarebek Wyzni",
+    "gn:country_code":"PL",
+    "gn:dem":823,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12238059,
+    "gn:latitude":49.5051,
+    "gn:longitude":20.12186,
+    "gn:modification_date":"2021-05-27",
+    "gn:name":"Zar\u0119bek Wy\u017cni",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125393883 (Gmina Nowy Targ), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12238059: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12238059"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053231,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zar\u0119bek Wy\u017cni",
     "wof:parent_id":1125393883,
     "wof:placetype":"locality",

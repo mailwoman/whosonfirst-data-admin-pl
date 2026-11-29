@@ -9,6 +9,19 @@
     "geom:bbox":"19.2309,51.35762,19.2309,51.35762",
     "geom:latitude":51.35762,
     "geom:longitude":19.2309,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1001",
+    "gn:asciiname":"Grobla",
+    "gn:country_code":"PL",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12148794,
+    "gn:latitude":51.35762,
+    "gn:longitude":19.2309,
+    "gn:modification_date":"2020-03-21",
+    "gn:name":"Grobla",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125317341 (Kluki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12148794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12148794"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053161,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grobla",
     "wof:parent_id":1125317341,
     "wof:placetype":"locality",

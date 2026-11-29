@@ -9,6 +9,19 @@
     "geom:bbox":"22.37417,50.5033,22.37417,50.5033",
     "geom:latitude":50.5033,
     "geom:longitude":22.37417,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1812",
+    "gn:asciiname":"Kurzyna Srednia",
+    "gn:country_code":"PL",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703521,
+    "gn:latitude":50.5033,
+    "gn:longitude":22.37417,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Kurzyna \u015arednia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125384739 (Gmina Ulan\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703521: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703521"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052772,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kurzyna \u015arednia",
     "wof:parent_id":1125384739,
     "wof:placetype":"locality",

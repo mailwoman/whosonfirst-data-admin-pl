@@ -9,6 +9,19 @@
     "geom:bbox":"23.2045,53.0676,23.2045,53.0676",
     "geom:latitude":53.0676,
     "geom:longitude":23.2045,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2002",
+    "gn:asciiname":"Solniczki",
+    "gn:country_code":"PL",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695395,
+    "gn:latitude":53.0676,
+    "gn:longitude":23.2045,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Solniczki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752667 (Juchnowiec Ko\u015bcielny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695395"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052481,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Solniczki",
     "wof:parent_id":1477752667,
     "wof:placetype":"locality",

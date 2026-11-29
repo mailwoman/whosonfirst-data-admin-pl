@@ -9,6 +9,19 @@
     "geom:bbox":"14.85649,52.61565,14.85649,52.61565",
     "geom:latitude":52.61565,
     "geom:longitude":14.85649,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0807",
+    "gn:asciiname":"Sumatra",
+    "gn:country_code":"PL",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264357,
+    "gn:latitude":52.61565,
+    "gn:longitude":14.85649,
+    "gn:modification_date":"2025-03-17",
+    "gn:name":"Sumatra",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125330193 (S\u0142o\u0144sk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264357: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264357"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053410,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sumatra",
     "wof:parent_id":1125330193,
     "wof:placetype":"locality",

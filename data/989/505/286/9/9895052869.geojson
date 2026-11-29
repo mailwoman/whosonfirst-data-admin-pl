@@ -9,6 +9,19 @@
     "geom:bbox":"22.43262,50.72347,22.43262,50.72347",
     "geom:latitude":50.72347,
     "geom:longitude":22.43262,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0605",
+    "gn:asciiname":"Biala Pierwsza",
+    "gn:country_code":"PL",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703944,
+    "gn:latitude":50.72347,
+    "gn:longitude":22.43262,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Bia\u0142a Pierwsza",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125379137 (Gmina Jan\u00f3w Lubelski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703944"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052869,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bia\u0142a Pierwsza",
     "wof:parent_id":1125379137,
     "wof:placetype":"locality",

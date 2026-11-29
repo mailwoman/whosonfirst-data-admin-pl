@@ -9,6 +9,19 @@
     "geom:bbox":"15.76057,52.05121,15.76057,52.05121",
     "geom:latitude":52.05121,
     "geom:longitude":15.76057,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0809",
+    "gn:asciiname":"Ostrzyce",
+    "gn:country_code":"PL",
+    "gn:dem":49,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264630,
+    "gn:latitude":52.05121,
+    "gn:longitude":15.76057,
+    "gn:modification_date":"2025-03-25",
+    "gn:name":"Ostrzyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350419 (Trzebiech\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264630: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264630"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053432,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ostrzyce",
     "wof:parent_id":1125350419,
     "wof:placetype":"locality",

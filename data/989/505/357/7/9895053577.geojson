@@ -9,6 +9,19 @@
     "geom:bbox":"17.40578,51.41213,17.40578,51.41213",
     "geom:latitude":51.41213,
     "geom:longitude":17.40578,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Ledzina",
+    "gn:country_code":"PL",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353321,
+    "gn:latitude":51.41213,
+    "gn:longitude":17.40578,
+    "gn:modification_date":"2025-05-23",
+    "gn:name":"L\u0119dzina",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752643 (Kro\u015bnice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353321"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053577,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"L\u0119dzina",
     "wof:parent_id":1477752643,
     "wof:placetype":"locality",

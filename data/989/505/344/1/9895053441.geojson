@@ -9,6 +9,19 @@
     "geom:bbox":"15.665,52.82056,15.665,52.82056",
     "geom:latitude":52.82056,
     "geom:longitude":15.665,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0806",
+    "gn:asciiname":"Plawin",
+    "gn:country_code":"PL",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13285043,
+    "gn:latitude":52.82056,
+    "gn:longitude":15.665,
+    "gn:modification_date":"2025-04-03",
+    "gn:name":"P\u0142awin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125416091 (Stare Kurowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13285043: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13285043"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053441,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u0142awin",
     "wof:parent_id":1125416091,
     "wof:placetype":"locality",

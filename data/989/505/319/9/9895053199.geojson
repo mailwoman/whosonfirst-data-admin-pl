@@ -9,6 +9,19 @@
     "geom:bbox":"17.63856,52.03941,17.63856,52.03941",
     "geom:latitude":52.03941,
     "geom:longitude":17.63856,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3006",
+    "gn:asciiname":"Kamien",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175841,
+    "gn:latitude":52.03941,
+    "gn:longitude":17.63856,
+    "gn:modification_date":"2020-07-14",
+    "gn:name":"Kamien",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751777 (Gmina \u017berk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175841: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175841"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053199,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kamien",
     "wof:parent_id":1477751777,
     "wof:placetype":"locality",

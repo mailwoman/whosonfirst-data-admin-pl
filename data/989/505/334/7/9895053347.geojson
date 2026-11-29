@@ -9,6 +9,19 @@
     "geom:bbox":"16.13576,53.24686,16.13576,53.24686",
     "geom:latitude":53.24686,
     "geom:longitude":16.13576,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3217",
+    "gn:asciiname":"Rzeczyca",
+    "gn:country_code":"PL",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118735,
+    "gn:latitude":53.24686,
+    "gn:longitude":16.13576,
+    "gn:modification_date":"2024-11-04",
+    "gn:name":"Rzeczyca",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125394963 (Gmina Tuczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118735: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118735"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053347,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rzeczyca",
     "wof:parent_id":1125394963,
     "wof:placetype":"locality",

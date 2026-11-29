@@ -9,6 +9,19 @@
     "geom:bbox":"22.38387,50.88062,22.38387,50.88062",
     "geom:latitude":50.88062,
     "geom:longitude":22.38387,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0607",
+    "gn:asciiname":"Blinow Drugi",
+    "gn:country_code":"PL",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703503,
+    "gn:latitude":50.88062,
+    "gn:longitude":22.38387,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Blin\u00f3w Drugi",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125328543 (Szastarka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703503: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703503"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052755,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Blin\u00f3w Drugi",
     "wof:parent_id":1125328543,
     "wof:placetype":"locality",

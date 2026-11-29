@@ -9,6 +9,19 @@
     "geom:bbox":"19.94001,50.38603,19.94001,50.38603",
     "geom:latitude":50.38603,
     "geom:longitude":19.94001,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1208",
+    "gn:asciiname":"Ciszowice",
+    "gn:country_code":"PL",
+    "gn:dem":344,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704003,
+    "gn:latitude":50.38603,
+    "gn:longitude":19.94001,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Ciszowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125419693 (Charsznica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704003: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704003"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052906,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ciszowice",
     "wof:parent_id":1125419693,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.86169,53.16864,22.86169,53.16864",
     "geom:latitude":53.16864,
     "geom:longitude":22.86169,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2002",
+    "gn:asciiname":"Sawino",
+    "gn:country_code":"PL",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747860,
+    "gn:latitude":53.16864,
+    "gn:longitude":22.86169,
+    "gn:modification_date":"2017-10-22",
+    "gn:name":"Sawino",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125282539 (Gmina Tykocin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747860"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053025,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sawino",
     "wof:parent_id":1125282539,
     "wof:placetype":"locality",

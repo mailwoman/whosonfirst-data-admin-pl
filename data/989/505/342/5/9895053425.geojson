@@ -9,6 +9,19 @@
     "geom:bbox":"14.47144,52.96793,14.47144,52.96793",
     "geom:latitude":52.96793,
     "geom:longitude":14.47144,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3206",
+    "gn:asciiname":"Barnikow",
+    "gn:country_code":"PL",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264544,
+    "gn:latitude":52.96793,
+    "gn:longitude":14.47144,
+    "gn:modification_date":"2025-03-21",
+    "gn:name":"Barnik\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125376845 (Gmina Chojna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264544: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264544"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053425,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Barnik\u00f3w",
     "wof:parent_id":1125376845,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.39407,54.12694,16.39407,54.12694",
     "geom:latitude":54.12694,
     "geom:longitude":16.39407,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3209",
+    "gn:asciiname":"Wiewiorowo",
+    "gn:country_code":"PL",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909188,
+    "gn:latitude":54.12694,
+    "gn:longitude":16.39407,
+    "gn:modification_date":"2024-06-29",
+    "gn:name":"Wiewi\u00f3rowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752503 (Manowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909188"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053319,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wiewi\u00f3rowo",
     "wof:parent_id":1477752503,
     "wof:placetype":"locality",

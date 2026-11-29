@@ -9,6 +9,19 @@
     "geom:bbox":"18.12814,52.93006,18.12814,52.93006",
     "geom:latitude":52.93006,
     "geom:longitude":18.12814,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Dobrogoscice",
+    "gn:country_code":"PL",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173189,
+    "gn:latitude":52.93006,
+    "gn:longitude":18.12814,
+    "gn:modification_date":"2020-07-10",
+    "gn:name":"Dobrogo\u015bcice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752375 (Z\u0142otniki Kujawskie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173189: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173189"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053189,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dobrogo\u015bcice",
     "wof:parent_id":1477752375,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.5282,53.85296,16.5282,53.85296",
     "geom:latitude":53.85296,
     "geom:longitude":16.5282,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3215",
+    "gn:asciiname":"Slawno",
+    "gn:country_code":"PL",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12451019,
+    "gn:latitude":53.85296,
+    "gn:longitude":16.5282,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"S\u0142awno",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752135 (Grzmi\u0105ca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12451019: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12451019"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053263,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"S\u0142awno",
     "wof:parent_id":1477752135,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.4053,50.70529,17.4053,50.70529",
     "geom:latitude":50.70529,
     "geom:longitude":17.4053,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1601",
+    "gn:asciiname":"Tarnow Grodkowski",
+    "gn:country_code":"PL",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695519,
+    "gn:latitude":50.70529,
+    "gn:longitude":17.4053,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Tarn\u00f3w Grodkowski",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372189 (Gmina Grodk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695519: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695519"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052544,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Tarn\u00f3w Grodkowski",
     "wof:parent_id":1125372189,
     "wof:placetype":"locality",

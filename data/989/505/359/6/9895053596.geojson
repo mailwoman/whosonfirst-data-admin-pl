@@ -9,6 +9,19 @@
     "geom:bbox":"17.40909,51.45877,17.40909,51.45877",
     "geom:latitude":51.45877,
     "geom:longitude":17.40909,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Zelezniki",
+    "gn:country_code":"PL",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353856,
+    "gn:latitude":51.45877,
+    "gn:longitude":17.40909,
+    "gn:modification_date":"2025-06-01",
+    "gn:name":"\u017bele\u017aniki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752643 (Kro\u015bnice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353856"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053596,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u017bele\u017aniki",
     "wof:parent_id":1477752643,
     "wof:placetype":"locality",

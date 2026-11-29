@@ -9,6 +9,19 @@
     "geom:bbox":"21.00678,51.70717,21.00678,51.70717",
     "geom:latitude":51.70717,
     "geom:longitude":21.00678,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1401",
+    "gn:asciiname":"Wola Branecka",
+    "gn:country_code":"PL",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11886989,
+    "gn:latitude":51.70717,
+    "gn:longitude":21.00678,
+    "gn:modification_date":"2018-06-15",
+    "gn:name":"Wola Branecka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751867 (Promna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11886989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11886989"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053035,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Branecka",
     "wof:parent_id":1477751867,
     "wof:placetype":"locality",

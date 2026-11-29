@@ -9,6 +9,19 @@
     "geom:bbox":"14.77593,52.09649,14.77593,52.09649",
     "geom:latitude":52.09649,
     "geom:longitude":14.77593,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0805",
+    "gn:asciiname":"Krzesin",
+    "gn:country_code":"PL",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264606,
+    "gn:latitude":52.09649,
+    "gn:longitude":14.77593,
+    "gn:modification_date":"2025-03-24",
+    "gn:name":"Krzesin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125412363 (Gmina Cybinka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264606: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264606"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053427,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Krzesin",
     "wof:parent_id":1125412363,
     "wof:placetype":"locality",

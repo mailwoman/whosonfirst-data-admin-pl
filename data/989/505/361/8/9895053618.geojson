@@ -9,6 +9,19 @@
     "geom:bbox":"16.69639,51.61287,16.69639,51.61287",
     "geom:latitude":51.61287,
     "geom:longitude":16.69639,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Czarnoborsko",
+    "gn:country_code":"PL",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353991,
+    "gn:latitude":51.61287,
+    "gn:longitude":16.69639,
+    "gn:modification_date":"2025-06-06",
+    "gn:name":"Czarnoborsko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751357 (Gmina W\u0105sosz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353991: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353991"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053618,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Czarnoborsko",
     "wof:parent_id":1477751357,
     "wof:placetype":"locality",

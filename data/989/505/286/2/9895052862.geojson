@@ -9,6 +9,19 @@
     "geom:bbox":"17.73807,51.33793,17.73807,51.33793",
     "geom:latitude":51.33793,
     "geom:longitude":17.73807,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Wioska",
+    "gn:country_code":"PL",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703937,
+    "gn:latitude":51.33793,
+    "gn:longitude":17.73807,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Wioska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752517 (Gmina Syc\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703937"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052862,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wioska",
     "wof:parent_id":1477752517,
     "wof:placetype":"locality",

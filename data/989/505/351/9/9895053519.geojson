@@ -9,6 +9,19 @@
     "geom:bbox":"15.36605,51.94826,15.36605,51.94826",
     "geom:latitude":51.94826,
     "geom:longitude":15.36605,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0809",
+    "gn:asciiname":"Radomia",
+    "gn:country_code":"PL",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308688,
+    "gn:latitude":51.94826,
+    "gn:longitude":15.36605,
+    "gn:modification_date":"2025-05-08",
+    "gn:name":"Radomia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350593 (\u015awidnica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308688: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308688"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053519,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Radomia",
     "wof:parent_id":1125350593,
     "wof:placetype":"locality",

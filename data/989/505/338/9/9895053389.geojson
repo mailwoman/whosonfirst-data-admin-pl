@@ -9,6 +9,19 @@
     "geom:bbox":"21.70878,54.31791,21.70878,54.31791",
     "geom:latitude":54.31791,
     "geom:longitude":21.70878,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2819",
+    "gn:asciiname":"Legwarowo",
+    "gn:country_code":"PL",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13236953,
+    "gn:latitude":54.31791,
+    "gn:longitude":21.70878,
+    "gn:modification_date":"2025-03-06",
+    "gn:name":"Legwarowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371977 (Gmina W\u0119gorzewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13236953: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13236953"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053389,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Legwarowo",
     "wof:parent_id":1125371977,
     "wof:placetype":"locality",

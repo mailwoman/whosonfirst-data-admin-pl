@@ -9,6 +9,19 @@
     "geom:bbox":"16.07866,51.6437,16.07866,51.6437",
     "geom:latitude":51.6437,
     "geom:longitude":16.07866,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Ruszowice",
+    "gn:country_code":"PL",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703586,
+    "gn:latitude":51.6437,
+    "gn:longitude":16.07866,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"Ruszowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751353 (Gmina G\u0142og\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703586"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052808,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ruszowice",
     "wof:parent_id":1477751353,
     "wof:placetype":"locality",

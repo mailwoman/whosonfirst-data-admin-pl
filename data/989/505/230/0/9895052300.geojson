@@ -9,6 +9,19 @@
     "geom:bbox":"21.51389,52.14329,21.51389,52.14329",
     "geom:latitude":52.14329,
     "geom:longitude":21.51389,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1412",
+    "gn:asciiname":"Maliszew",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694569,
+    "gn:latitude":52.14329,
+    "gn:longitude":21.51389,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Maliszew",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752943 (Gmina Mi\u0144sk Mazowiecki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694569: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694569"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052300,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Maliszew",
     "wof:parent_id":1477752943,
     "wof:placetype":"locality",

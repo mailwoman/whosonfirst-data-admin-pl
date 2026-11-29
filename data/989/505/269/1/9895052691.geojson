@@ -9,6 +9,19 @@
     "geom:bbox":"20.34483,50.19017,20.34483,50.19017",
     "geom:latitude":50.19017,
     "geom:longitude":20.34483,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1214",
+    "gn:asciiname":"Gorka Stogniowska",
+    "gn:country_code":"PL",
+    "gn:dem":201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696150,
+    "gn:latitude":50.19017,
+    "gn:longitude":20.34483,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"G\u00f3rka Stogniowska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752409 (Gmina Proszowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696150"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052691,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u00f3rka Stogniowska",
     "wof:parent_id":1477752409,
     "wof:placetype":"locality",

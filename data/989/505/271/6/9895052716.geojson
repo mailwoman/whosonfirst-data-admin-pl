@@ -9,6 +9,19 @@
     "geom:bbox":"17.2327,51.52794,17.2327,51.52794",
     "geom:latitude":51.52794,
     "geom:longitude":17.2327,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Swietoszyn",
+    "gn:country_code":"PL",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696175,
+    "gn:latitude":51.52794,
+    "gn:longitude":17.2327,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"\u015awi\u0119toszyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125303695 (Gmina Milicz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696175: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696175"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052716,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u015awi\u0119toszyn",
     "wof:parent_id":1125303695,
     "wof:placetype":"locality",

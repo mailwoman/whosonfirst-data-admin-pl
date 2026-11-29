@@ -9,6 +9,19 @@
     "geom:bbox":"18.06309,53.24227,18.06309,53.24227",
     "geom:latitude":53.24227,
     "geom:longitude":18.06309,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0403",
+    "gn:asciiname":"Strzelce Lesne",
+    "gn:country_code":"PL",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12534455,
+    "gn:latitude":53.24227,
+    "gn:longitude":18.06309,
+    "gn:modification_date":"2023-05-22",
+    "gn:name":"Strzelce Le\u015bne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751583 (Osielsko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12534455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12534455"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053276,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Strzelce Le\u015bne",
     "wof:parent_id":1477751583,
     "wof:placetype":"locality",

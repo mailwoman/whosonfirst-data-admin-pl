@@ -9,6 +9,19 @@
     "geom:bbox":"20.90672,52.02264,20.90672,52.02264",
     "geom:latitude":52.02264,
     "geom:longitude":20.90672,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"Wolka Pracka",
+    "gn:country_code":"PL",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11810112,
+    "gn:latitude":52.02264,
+    "gn:longitude":20.90672,
+    "gn:modification_date":"2018-01-30",
+    "gn:name":"W\u00f3lka Pracka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125342079 (Gmina Piaseczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11810112: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11810112"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053033,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"W\u00f3lka Pracka",
     "wof:parent_id":1125342079,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.84738,54.2136,15.84738,54.2136",
     "geom:latitude":54.2136,
     "geom:longitude":15.84738,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3209",
+    "gn:asciiname":"Kladno",
+    "gn:country_code":"PL",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631938,
+    "gn:latitude":54.2136,
+    "gn:longitude":15.84738,
+    "gn:modification_date":"2026-05-12",
+    "gn:name":"K\u0142adno",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125315287 (B\u0119dzino), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631938: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631938"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053685,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"K\u0142adno",
     "wof:parent_id":1125315287,
     "wof:placetype":"locality",

@@ -9,6 +9,20 @@
     "geom:bbox":"20.01506,50.30696,20.01506,50.30696",
     "geom:latitude":50.30696,
     "geom:longitude":20.01506,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1208",
+    "gn:asciiname":"Soltysi Koniec",
+    "gn:country_code":"PL",
+    "gn:dem":266,
+    "gn:elevation":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6354921,
+    "gn:latitude":50.30696,
+    "gn:longitude":20.01506,
+    "gn:modification_date":"2023-06-22",
+    "gn:name":"So\u0142tysi Koniec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125335603 (Gmina Miech\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6354921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6354921"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +76,7 @@
         }
     ],
     "wof:id":9895052279,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"So\u0142tysi Koniec",
     "wof:parent_id":1125335603,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.48976,51.67367,16.48976,51.67367",
     "geom:latitude":51.67367,
     "geom:longitude":16.48976,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Jastrzebia",
+    "gn:country_code":"PL",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353983,
+    "gn:latitude":51.67367,
+    "gn:longitude":16.48976,
+    "gn:modification_date":"2025-06-06",
+    "gn:name":"Jastrz\u0119bia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125402539 (Gmina G\u00f3ra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353983: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353983"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053613,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Jastrz\u0119bia",
     "wof:parent_id":1125402539,
     "wof:placetype":"locality",

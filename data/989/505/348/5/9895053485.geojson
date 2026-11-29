@@ -9,6 +9,19 @@
     "geom:bbox":"15.17172,51.43713,15.17172,51.43713",
     "geom:latitude":51.43713,
     "geom:longitude":15.17172,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0225",
+    "gn:asciiname":"Okraglica",
+    "gn:country_code":"PL",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308077,
+    "gn:latitude":51.43713,
+    "gn:longitude":15.17172,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Okr\u0105glica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125338921 (Gmina W\u0119gliniec), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308077: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308077"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053485,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Okr\u0105glica",
     "wof:parent_id":1125338921,
     "wof:placetype":"locality",

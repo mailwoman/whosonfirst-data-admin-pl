@@ -9,6 +9,19 @@
     "geom:bbox":"22.50129,50.16414,22.50129,50.16414",
     "geom:latitude":50.16414,
     "geom:longitude":22.50129,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1808",
+    "gn:asciiname":"Grodzisko Nowe",
+    "gn:country_code":"PL",
+    "gn:dem":181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695031,
+    "gn:latitude":50.16414,
+    "gn:longitude":22.50129,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Grodzisko Nowe",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125423595 (Grodzisko Dolne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695031: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695031"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052414,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grodzisko Nowe",
     "wof:parent_id":1125423595,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.40055,52.56798,21.40055,52.56798",
     "geom:latitude":52.56798,
     "geom:longitude":21.40055,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1435",
+    "gn:asciiname":"Tulewo Gorne",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704163,
+    "gn:latitude":52.56798,
+    "gn:longitude":21.40055,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Tulewo G\u00f3rne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752055 (Gmina Wyszk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704163"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052960,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Tulewo G\u00f3rne",
     "wof:parent_id":1477752055,
     "wof:placetype":"locality",

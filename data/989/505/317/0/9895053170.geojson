@@ -9,6 +9,19 @@
     "geom:bbox":"16.42202,51.98538,16.42202,51.98538",
     "geom:latitude":51.98538,
     "geom:longitude":16.42202,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3029",
+    "gn:asciiname":"Sokolowice",
+    "gn:country_code":"PL",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156316,
+    "gn:latitude":51.98538,
+    "gn:longitude":16.42202,
+    "gn:modification_date":"2020-04-16",
+    "gn:name":"Soko\u0142owice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752459 (Przem\u0119t), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156316: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156316"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053170,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Soko\u0142owice",
     "wof:parent_id":1477752459,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.4509,50.94626,22.4509,50.94626",
     "geom:latitude":50.94626,
     "geom:longitude":22.4509,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0607",
+    "gn:asciiname":"Rudnik Drugi",
+    "gn:country_code":"PL",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695704,
+    "gn:latitude":50.94626,
+    "gn:longitude":22.4509,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Rudnik Drugi",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289313 (Zakrz\u00f3wek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695704: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695704"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052561,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rudnik Drugi",
     "wof:parent_id":1125289313,
     "wof:placetype":"locality",

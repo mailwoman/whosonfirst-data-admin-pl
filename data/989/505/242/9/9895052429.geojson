@@ -9,6 +9,19 @@
     "geom:bbox":"18.01891,50.793,18.01891,50.793",
     "geom:latitude":50.793,
     "geom:longitude":18.01891,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1609",
+    "gn:asciiname":"Dabrowka Lubnianska",
+    "gn:country_code":"PL",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695081,
+    "gn:latitude":50.793,
+    "gn:longitude":18.01891,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"D\u0105br\u00f3wka \u0141ubnia\u0144ska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752589 (\u0141ubniany), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695081"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052429,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0105br\u00f3wka \u0141ubnia\u0144ska",
     "wof:parent_id":1477752589,
     "wof:placetype":"locality",

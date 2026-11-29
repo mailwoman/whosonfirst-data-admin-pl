@@ -9,6 +9,19 @@
     "geom:bbox":"15.80267,51.53886,15.80267,51.53886",
     "geom:latitude":51.53886,
     "geom:longitude":15.80267,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Lezyce",
+    "gn:country_code":"PL",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308197,
+    "gn:latitude":51.53886,
+    "gn:longitude":15.80267,
+    "gn:modification_date":"2025-04-23",
+    "gn:name":"Lezyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751569 (Gmina Przemk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308197"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053492,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lezyce",
     "wof:parent_id":1477751569,
     "wof:placetype":"locality",

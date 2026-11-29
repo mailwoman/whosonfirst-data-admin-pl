@@ -9,6 +9,19 @@
     "geom:bbox":"17.22948,53.77286,17.22948,53.77286",
     "geom:latitude":53.77286,
     "geom:longitude":17.22948,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2203",
+    "gn:asciiname":"Szczytno",
+    "gn:country_code":"PL",
+    "gn:dem":144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450993,
+    "gn:latitude":53.77286,
+    "gn:longitude":17.22948,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"Szczytno",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752749 (Przechlewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450993"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053248,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Szczytno",
     "wof:parent_id":1477752749,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.49166,52.68044,21.49166,52.68044",
     "geom:latitude":52.68044,
     "geom:longitude":21.49166,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1435",
+    "gn:asciiname":"Dalekie-Tartak",
+    "gn:country_code":"PL",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704136,
+    "gn:latitude":52.68044,
+    "gn:longitude":21.49166,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Dalekie-Tartak",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477753003 (Bra\u0144szczyk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704136: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704136"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052933,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dalekie-Tartak",
     "wof:parent_id":1477753003,
     "wof:placetype":"locality",

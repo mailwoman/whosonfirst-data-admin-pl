@@ -9,6 +9,19 @@
     "geom:bbox":"17.17077,53.82501,17.17077,53.82501",
     "geom:latitude":53.82501,
     "geom:longitude":17.17077,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2203",
+    "gn:asciiname":"Rudniki",
+    "gn:country_code":"PL",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12451015,
+    "gn:latitude":53.82501,
+    "gn:longitude":17.17077,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"Rudniki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752749 (Przechlewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12451015: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12451015"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053260,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rudniki",
     "wof:parent_id":1477752749,
     "wof:placetype":"locality",

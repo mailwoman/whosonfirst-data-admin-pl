@@ -9,6 +9,19 @@
     "geom:bbox":"23.45251,50.49833,23.45251,50.49833",
     "geom:latitude":50.49833,
     "geom:longitude":23.45251,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0618",
+    "gn:asciiname":"Wieprzow Ordynacki",
+    "gn:country_code":"PL",
+    "gn:dem":278,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695409,
+    "gn:latitude":50.49833,
+    "gn:longitude":23.45251,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Wieprz\u00f3w Ordynacki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125311573 (Tarnawatka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695409: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695409"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052494,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wieprz\u00f3w Ordynacki",
     "wof:parent_id":1125311573,
     "wof:placetype":"locality",

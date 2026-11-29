@@ -9,6 +9,19 @@
     "geom:bbox":"22.94705,51.30264,22.94705,51.30264",
     "geom:latitude":51.30264,
     "geom:longitude":22.94705,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0610",
+    "gn:asciiname":"Turowola-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":170,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696151,
+    "gn:latitude":51.30264,
+    "gn:longitude":22.94705,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Turowola-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125381707 (Puchacz\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696151"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052692,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Turowola-Kolonia",
     "wof:parent_id":1125381707,
     "wof:placetype":"locality",

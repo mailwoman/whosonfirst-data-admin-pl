@@ -9,6 +9,19 @@
     "geom:bbox":"16.13139,51.60535,16.13139,51.60535",
     "geom:latitude":51.60535,
     "geom:longitude":16.13139,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Ogorzelec",
+    "gn:country_code":"PL",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978173,
+    "gn:latitude":51.60535,
+    "gn:longitude":16.13139,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"Ogorzelec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751825 (Gr\u0119bocice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978173"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053123,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ogorzelec",
     "wof:parent_id":1477751825,
     "wof:placetype":"locality",

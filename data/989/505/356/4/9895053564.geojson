@@ -9,6 +9,19 @@
     "geom:bbox":"16.58704,51.32756,16.58704,51.32756",
     "geom:latitude":51.32756,
     "geom:longitude":16.58704,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0222",
+    "gn:asciiname":"Polska Wies",
+    "gn:country_code":"PL",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13348069,
+    "gn:latitude":51.32756,
+    "gn:longitude":16.58704,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Polska Wie\u015b",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370457 (Gmina Wo\u0142\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13348069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13348069"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053564,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Polska Wie\u015b",
     "wof:parent_id":1125370457,
     "wof:placetype":"locality",

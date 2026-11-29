@@ -9,6 +9,19 @@
     "geom:bbox":"22.12389,50.84091,22.12389,50.84091",
     "geom:latitude":50.84091,
     "geom:longitude":22.12389,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0607",
+    "gn:asciiname":"Wola Trzydnicka",
+    "gn:country_code":"PL",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695895,
+    "gn:latitude":50.84091,
+    "gn:longitude":22.12389,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Wola Trzydnicka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350331 (Trzydnik Du\u017cy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695895: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695895"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052610,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Trzydnicka",
     "wof:parent_id":1125350331,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.64947,51.99643,20.64947,51.99643",
     "geom:latitude":51.99643,
     "geom:longitude":20.64947,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1405",
+    "gn:asciiname":"Boleslawek",
+    "gn:country_code":"PL",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12022218,
+    "gn:latitude":51.99643,
+    "gn:longitude":20.64947,
+    "gn:modification_date":"2019-01-24",
+    "gn:name":"Boles\u0142awek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125382183 (\u017babia Wola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12022218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12022218"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053137,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Boles\u0142awek",
     "wof:parent_id":1125382183,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.08939,51.20065,22.08939,51.20065",
     "geom:latitude":51.20065,
     "geom:longitude":22.08939,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0612",
+    "gn:asciiname":"Kraczewice Prywatne",
+    "gn:country_code":"PL",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695070,
+    "gn:latitude":51.20065,
+    "gn:longitude":22.08939,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Kraczewice Prywatne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125339305 (Gmina Poniatowa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695070"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052418,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kraczewice Prywatne",
     "wof:parent_id":1125339305,
     "wof:placetype":"locality",

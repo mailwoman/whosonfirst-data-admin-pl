@@ -9,6 +9,19 @@
     "geom:bbox":"17.32312,51.36755,17.32312,51.36755",
     "geom:latitude":51.36755,
     "geom:longitude":17.32312,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Malerzow",
+    "gn:country_code":"PL",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746200,
+    "gn:latitude":51.36755,
+    "gn:longitude":17.32312,
+    "gn:modification_date":"2017-10-09",
+    "gn:name":"Malerz\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477753019 (Dobroszyce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746200"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053022,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Malerz\u00f3w",
     "wof:parent_id":1477753019,
     "wof:placetype":"locality",

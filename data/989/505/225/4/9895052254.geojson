@@ -9,6 +9,19 @@
     "geom:bbox":"17.54465,51.7706,17.54465,51.7706",
     "geom:latitude":51.7706,
     "geom:longitude":17.54465,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3012",
+    "gn:asciiname":"Rozdrazewek",
+    "gn:country_code":"PL",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3086902,
+    "gn:latitude":51.7706,
+    "gn:longitude":17.54465,
+    "gn:modification_date":"2010-10-05",
+    "gn:name":"Rozdra\u017cewek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324725 (Rozdra\u017cew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3086902: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3086902"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052254,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rozdra\u017cewek",
     "wof:parent_id":1125324725,
     "wof:placetype":"locality",

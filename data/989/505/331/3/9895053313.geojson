@@ -9,6 +9,19 @@
     "geom:bbox":"17.44019,54.08366,17.44019,54.08366",
     "geom:latitude":54.08366,
     "geom:longitude":17.44019,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2201",
+    "gn:asciiname":"Rekowo",
+    "gn:country_code":"PL",
+    "gn:dem":182,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909178,
+    "gn:latitude":54.08366,
+    "gn:longitude":17.44019,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Rekowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751475 (Gmina Byt\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909178"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053313,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rekowo",
     "wof:parent_id":1477751475,
     "wof:placetype":"locality",

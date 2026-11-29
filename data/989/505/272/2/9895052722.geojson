@@ -9,6 +9,19 @@
     "geom:bbox":"15.84748,52.79054,15.84748,52.79054",
     "geom:latitude":52.79054,
     "geom:longitude":15.84748,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0806",
+    "gn:asciiname":"Rapin",
+    "gn:country_code":"PL",
+    "gn:dem":31,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696181,
+    "gn:latitude":52.79054,
+    "gn:longitude":15.84748,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"R\u0105pin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289833 (Gmina Drezdenko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696181"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052722,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"R\u0105pin",
     "wof:parent_id":1125289833,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.10631,50.13907,23.10631,50.13907",
     "geom:latitude":50.13907,
     "geom:longitude":23.10631,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1809",
+    "gn:asciiname":"Dabkow",
+    "gn:country_code":"PL",
+    "gn:dem":211,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703508,
+    "gn:latitude":50.13907,
+    "gn:longitude":23.10631,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"D\u0105bk\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752061 (Gmina Lubacz\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703508: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703508"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052760,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0105bk\u00f3w",
     "wof:parent_id":1477752061,
     "wof:placetype":"locality",

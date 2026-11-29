@@ -9,6 +9,19 @@
     "geom:bbox":"18.53374,52.98376,18.53374,52.98376",
     "geom:latitude":52.98376,
     "geom:longitude":18.53374,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0415",
+    "gn:asciiname":"Kozibor",
+    "gn:country_code":"PL",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13285863,
+    "gn:latitude":52.98376,
+    "gn:longitude":18.53374,
+    "gn:modification_date":"2025-04-04",
+    "gn:name":"Kozib\u00f3r",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304787 (Wielka Nieszawka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13285863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13285863"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053447,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kozib\u00f3r",
     "wof:parent_id":1125304787,
     "wof:placetype":"locality",

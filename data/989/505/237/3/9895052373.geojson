@@ -9,6 +9,19 @@
     "geom:bbox":"23.30728,51.26261,23.30728,51.26261",
     "geom:latitude":51.26261,
     "geom:longitude":23.30728,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0603",
+    "gn:asciiname":"Wierzbica-Osiedle",
+    "gn:country_code":"PL",
+    "gn:dem":194,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694869,
+    "gn:latitude":51.26261,
+    "gn:longitude":23.30728,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Wierzbica-Osiedle",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752209 (Wierzbica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694869: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694869"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052373,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wierzbica-Osiedle",
     "wof:parent_id":1477752209,
     "wof:placetype":"locality",

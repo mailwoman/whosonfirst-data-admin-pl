@@ -9,6 +9,19 @@
     "geom:bbox":"22.17977,51.78866,22.17977,51.78866",
     "geom:latitude":51.78866,
     "geom:longitude":22.17977,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0611",
+    "gn:asciiname":"Drozdzak",
+    "gn:country_code":"PL",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703506,
+    "gn:latitude":51.78866,
+    "gn:longitude":22.17977,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Dro\u017cd\u017cak",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751511 (Krzywda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703506: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703506"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052758,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dro\u017cd\u017cak",
     "wof:parent_id":1477751511,
     "wof:placetype":"locality",

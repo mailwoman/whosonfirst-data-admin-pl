@@ -9,6 +9,19 @@
     "geom:bbox":"16.00094,50.78252,16.00094,50.78252",
     "geom:latitude":50.78252,
     "geom:longitude":16.00094,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0207",
+    "gn:asciiname":"Daleszow Dolny",
+    "gn:country_code":"PL",
+    "gn:dem":453,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405737,
+    "gn:latitude":50.78252,
+    "gn:longitude":16.00094,
+    "gn:modification_date":"2025-07-03",
+    "gn:name":"Dalesz\u00f3w Dolny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125398163 (Gmina Kamienna G\u00f3ra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405737"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053632,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dalesz\u00f3w Dolny",
     "wof:parent_id":1125398163,
     "wof:placetype":"locality",

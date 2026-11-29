@@ -9,6 +9,19 @@
     "geom:bbox":"18.93549,52.75726,18.93549,52.75726",
     "geom:latitude":52.75726,
     "geom:longitude":18.93549,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0418",
+    "gn:asciiname":"Probostwo Dolne",
+    "gn:country_code":"PL",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704018,
+    "gn:latitude":52.75726,
+    "gn:longitude":18.93549,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Probostwo Dolne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125300499 (Lubanie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704018"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052919,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Probostwo Dolne",
     "wof:parent_id":1125300499,
     "wof:placetype":"locality",

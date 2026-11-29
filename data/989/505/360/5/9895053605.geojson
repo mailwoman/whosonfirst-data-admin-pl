@@ -9,6 +9,19 @@
     "geom:bbox":"17.19105,51.50389,17.19105,51.50389",
     "geom:latitude":51.50389,
     "geom:longitude":17.19105,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Miloslawice",
+    "gn:country_code":"PL",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353958,
+    "gn:latitude":51.50389,
+    "gn:longitude":17.19105,
+    "gn:modification_date":"2025-06-05",
+    "gn:name":"Mi\u0142os\u0142awice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125303695 (Gmina Milicz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353958"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053605,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Mi\u0142os\u0142awice",
     "wof:parent_id":1125303695,
     "wof:placetype":"locality",

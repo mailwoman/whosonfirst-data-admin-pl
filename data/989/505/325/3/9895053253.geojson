@@ -9,6 +9,19 @@
     "geom:bbox":"15.70589,53.52099,15.70589,53.52099",
     "geom:latitude":53.52099,
     "geom:longitude":15.70589,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3218",
+    "gn:asciiname":"Brzeznica",
+    "gn:country_code":"PL",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12451002,
+    "gn:latitude":53.52099,
+    "gn:longitude":15.70589,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"Brze\u017anica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752137 (Gmina W\u0119gorzyno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12451002: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12451002"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053253,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brze\u017anica",
     "wof:parent_id":1477752137,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.70683,51.80026,20.70683,51.80026",
     "geom:latitude":51.80026,
     "geom:longitude":20.70683,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1406",
+    "gn:asciiname":"Trzylatkow Duzy",
+    "gn:country_code":"PL",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703993,
+    "gn:latitude":51.80026,
+    "gn:longitude":20.70683,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Trzylatk\u00f3w Du\u017cy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751387 (B\u0142\u0119d\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703993"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052896,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Trzylatk\u00f3w Du\u017cy",
     "wof:parent_id":1477751387,
     "wof:placetype":"locality",

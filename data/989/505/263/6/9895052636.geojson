@@ -9,6 +9,19 @@
     "geom:bbox":"18.01573,50.97099,18.01573,50.97099",
     "geom:latitude":50.97099,
     "geom:longitude":18.01573,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1604",
+    "gn:asciiname":"Szum",
+    "gn:country_code":"PL",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695935,
+    "gn:latitude":50.97099,
+    "gn:longitude":18.01573,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Szum",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125276703 (Gmina Wo\u0142czyn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695935: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695935"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052636,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Szum",
     "wof:parent_id":1125276703,
     "wof:placetype":"locality",

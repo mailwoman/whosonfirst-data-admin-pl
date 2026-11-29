@@ -9,6 +9,19 @@
     "geom:bbox":"23.04159,51.04439,23.04159,51.04439",
     "geom:latitude":51.04439,
     "geom:longitude":23.04159,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0606",
+    "gn:asciiname":"Lopiennik Nadrzeczny",
+    "gn:country_code":"PL",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695481,
+    "gn:latitude":51.04439,
+    "gn:longitude":23.04159,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"\u0141opiennik Nadrzeczny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289083 (\u0141opiennik G\u00f3rny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695481: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695481"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052542,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141opiennik Nadrzeczny",
     "wof:parent_id":1125289083,
     "wof:placetype":"locality",

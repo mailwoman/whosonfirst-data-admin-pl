@@ -9,6 +9,19 @@
     "geom:bbox":"18.73238,54.03457,18.73238,54.03457",
     "geom:latitude":54.03457,
     "geom:longitude":18.73238,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2214",
+    "gn:asciiname":"Gniszewo",
+    "gn:country_code":"PL",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704016,
+    "gn:latitude":54.03457,
+    "gn:longitude":18.73238,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Gniszewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125398823 (Gmina Tczew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704016: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704016"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052917,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gniszewo",
     "wof:parent_id":1125398823,
     "wof:placetype":"locality",

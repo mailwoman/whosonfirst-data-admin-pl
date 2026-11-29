@@ -9,6 +9,19 @@
     "geom:bbox":"15.67147,53.53854,15.67147,53.53854",
     "geom:latitude":53.53854,
     "geom:longitude":15.67147,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3218",
+    "gn:asciiname":"Brzezniak",
+    "gn:country_code":"PL",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450998,
+    "gn:latitude":53.53854,
+    "gn:longitude":15.67147,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"Brze\u017aniak",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752137 (Gmina W\u0119gorzyno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450998"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053252,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brze\u017aniak",
     "wof:parent_id":1477752137,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.73335,51.70656,20.73335,51.70656",
     "geom:latitude":51.70656,
     "geom:longitude":20.73335,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1406",
+    "gn:asciiname":"Gorki-Izabelin",
+    "gn:country_code":"PL",
+    "gn:dem":161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694915,
+    "gn:latitude":51.70656,
+    "gn:longitude":20.73335,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"G\u00f3rki-Izabelin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125307877 (Gmina Mogielnica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694915: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694915"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052399,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u00f3rki-Izabelin",
     "wof:parent_id":1125307877,
     "wof:placetype":"locality",

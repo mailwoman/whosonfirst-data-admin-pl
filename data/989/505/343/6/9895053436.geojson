@@ -9,6 +9,19 @@
     "geom:bbox":"16.08409,52.34175,16.08409,52.34175",
     "geom:latitude":52.34175,
     "geom:longitude":16.08409,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3015",
+    "gn:asciiname":"Scherlanke",
+    "gn:country_code":"PL",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264682,
+    "gn:latitude":52.34175,
+    "gn:longitude":16.08409,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Scherlanke",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125299267 (Gmina Nowy Tomy\u015bl), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264682: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264682"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053436,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Scherlanke",
     "wof:parent_id":1125299267,
     "wof:placetype":"locality",

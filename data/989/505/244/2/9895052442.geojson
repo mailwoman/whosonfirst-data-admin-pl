@@ -9,6 +9,19 @@
     "geom:bbox":"23.28778,50.8031,23.28778,50.8031",
     "geom:latitude":50.8031,
     "geom:longitude":23.28778,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Udrycze-Wola",
+    "gn:country_code":"PL",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695095,
+    "gn:latitude":50.8031,
+    "gn:longitude":23.28778,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Udrycze-Wola",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324397 (Stary Zamo\u015b\u0107), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695095"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052442,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Udrycze-Wola",
     "wof:parent_id":1125324397,
     "wof:placetype":"locality",

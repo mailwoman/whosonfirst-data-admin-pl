@@ -9,6 +9,19 @@
     "geom:bbox":"16.02264,51.65874,16.02264,51.65874",
     "geom:latitude":51.65874,
     "geom:longitude":16.02264,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Slone",
+    "gn:country_code":"PL",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978194,
+    "gn:latitude":51.65874,
+    "gn:longitude":16.02264,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"S\u0142one",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752355 (\u017bukowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978194: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978194"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053126,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"S\u0142one",
     "wof:parent_id":1477752355,
     "wof:placetype":"locality",

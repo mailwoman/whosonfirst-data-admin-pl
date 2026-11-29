@@ -9,6 +9,19 @@
     "geom:bbox":"15.826,53.74026,15.826,53.74026",
     "geom:latitude":53.74026,
     "geom:longitude":15.826,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3216",
+    "gn:asciiname":"Chometowo",
+    "gn:country_code":"PL",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450988,
+    "gn:latitude":53.74026,
+    "gn:longitude":15.826,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"Chom\u0119towo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752953 (Brze\u017cno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450988: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450988"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053244,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Chom\u0119towo",
     "wof:parent_id":1477752953,
     "wof:placetype":"locality",

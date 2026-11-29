@@ -9,6 +9,19 @@
     "geom:bbox":"17.01859,52.30879,17.01859,52.30879",
     "geom:latitude":52.30879,
     "geom:longitude":17.01859,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3021",
+    "gn:asciiname":"Koninko",
+    "gn:country_code":"PL",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694772,
+    "gn:latitude":52.30879,
+    "gn:longitude":17.01859,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Koninko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125273495 (Gmina K\u00f3rnik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694772: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694772"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052342,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Koninko",
     "wof:parent_id":1125273495,
     "wof:placetype":"locality",

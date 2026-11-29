@@ -9,6 +9,19 @@
     "geom:bbox":"14.79313,51.62582,14.79313,51.62582",
     "geom:latitude":51.62582,
     "geom:longitude":14.79313,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0811",
+    "gn:asciiname":"Kamienica nad Nysa Luzycka",
+    "gn:country_code":"PL",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308203,
+    "gn:latitude":51.62582,
+    "gn:longitude":14.79313,
+    "gn:modification_date":"2025-04-23",
+    "gn:name":"Kamienica nad Nys\u0105 \u0141u\u017cyck\u0105",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125362955 (Trzebiel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308203"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053495,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kamienica nad Nys\u0105 \u0141u\u017cyck\u0105",
     "wof:parent_id":1125362955,
     "wof:placetype":"locality",

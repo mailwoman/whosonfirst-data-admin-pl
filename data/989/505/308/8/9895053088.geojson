@@ -9,6 +9,19 @@
     "geom:bbox":"16.38564,51.68417,16.38564,51.68417",
     "geom:latitude":51.68417,
     "geom:longitude":16.38564,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Nieder Schuettlau",
+    "gn:country_code":"PL",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11962629,
+    "gn:latitude":51.68417,
+    "gn:longitude":16.38564,
+    "gn:modification_date":"2018-11-01",
+    "gn:name":"Nieder Sch\u00fcttlau",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752555 (Niechl\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11962629: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11962629"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053088,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nieder Sch\u00fcttlau",
     "wof:parent_id":1477752555,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.57374,50.43657,23.57374,50.43657",
     "geom:latitude":50.43657,
     "geom:longitude":23.57374,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0618",
+    "gn:asciiname":"Jarczow-Kolonia Pierwsza",
+    "gn:country_code":"PL",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704007,
+    "gn:latitude":50.43657,
+    "gn:longitude":23.57374,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Jarcz\u00f3w-Kolonia Pierwsza",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324375 (Jarcz\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704007: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704007"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052910,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Jarcz\u00f3w-Kolonia Pierwsza",
     "wof:parent_id":1125324375,
     "wof:placetype":"locality",

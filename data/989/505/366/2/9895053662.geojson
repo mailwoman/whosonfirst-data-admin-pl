@@ -9,6 +9,19 @@
     "geom:bbox":"16.89525,50.83908,16.89525,50.83908",
     "geom:latitude":50.83908,
     "geom:longitude":16.89525,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0223",
+    "gn:asciiname":"Jezierzyce Wielkie",
+    "gn:country_code":"PL",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448323,
+    "gn:latitude":50.83908,
+    "gn:longitude":16.89525,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Jezierzyce Wielkie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288859 (Jordan\u00f3w \u015al\u0105ski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448323: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448323"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053662,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Jezierzyce Wielkie",
     "wof:parent_id":1125288859,
     "wof:placetype":"locality",

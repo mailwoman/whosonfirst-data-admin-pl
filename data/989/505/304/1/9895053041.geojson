@@ -9,6 +9,19 @@
     "geom:bbox":"16.25563,51.59668,16.25563,51.59668",
     "geom:latitude":51.59668,
     "geom:longitude":16.25563,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Zabice",
+    "gn:country_code":"PL",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952151,
+    "gn:latitude":51.59668,
+    "gn:longitude":16.25563,
+    "gn:modification_date":"2018-09-26",
+    "gn:name":"\u017babice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751825 (Gr\u0119bocice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952151"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053041,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u017babice",
     "wof:parent_id":1477751825,
     "wof:placetype":"locality",

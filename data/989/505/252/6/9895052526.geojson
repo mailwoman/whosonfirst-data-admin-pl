@@ -9,6 +9,19 @@
     "geom:bbox":"15.77529,52.07096,15.77529,52.07096",
     "geom:latitude":52.07096,
     "geom:longitude":15.77529,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0809",
+    "gn:asciiname":"Smolno Wielkie",
+    "gn:country_code":"PL",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695464,
+    "gn:latitude":52.07096,
+    "gn:longitude":15.77529,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Smolno Wielkie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125327241 (Gmina Kargowa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695464"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052526,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Smolno Wielkie",
     "wof:parent_id":1125327241,
     "wof:placetype":"locality",

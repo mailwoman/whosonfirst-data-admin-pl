@@ -9,6 +9,19 @@
     "geom:bbox":"20.31157,52.22291,20.31157,52.22291",
     "geom:latitude":52.22291,
     "geom:longitude":20.31157,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1428",
+    "gn:asciiname":"Kozuszki-Parcel",
+    "gn:country_code":"PL",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695459,
+    "gn:latitude":52.22291,
+    "gn:longitude":20.31157,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Ko\u017cuszki-Parcel",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125319697 (Gmina Sochaczew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695459: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695459"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052522,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ko\u017cuszki-Parcel",
     "wof:parent_id":1125319697,
     "wof:placetype":"locality",

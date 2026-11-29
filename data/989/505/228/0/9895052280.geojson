@@ -9,7 +9,20 @@
     "geom:bbox":"14.63499,52.54014,14.63499,52.54014",
     "geom:latitude":52.54014,
     "geom:longitude":14.63499,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0805",
+    "gn:asciiname":"Lugi Gorzyckie",
+    "gn:country_code":"PL",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6930257,
+    "gn:latitude":52.54014,
+    "gn:longitude":14.63499,
+    "gn:modification_date":"2021-07-27",
+    "gn:name":"\u0141ugi G\u00f3rzyckie",
     "gn:population":140,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125287045 (G\u00f3rzyca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6930257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6930257"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895052280,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141ugi G\u00f3rzyckie",
     "wof:parent_id":1125287045,
     "wof:placetype":"locality",

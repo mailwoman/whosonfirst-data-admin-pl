@@ -9,6 +9,19 @@
     "geom:bbox":"19.43593,53.24888,19.43593,53.24888",
     "geom:latitude":53.24888,
     "geom:longitude":19.43593,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0402",
+    "gn:asciiname":"Wybudowanie Michalowo",
+    "gn:country_code":"PL",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704173,
+    "gn:latitude":53.24888,
+    "gn:longitude":19.43593,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Wybudowanie Micha\u0142owo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125374153 (Gmina Brodnica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704173"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052970,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wybudowanie Micha\u0142owo",
     "wof:parent_id":1125374153,
     "wof:placetype":"locality",

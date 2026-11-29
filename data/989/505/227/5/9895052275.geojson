@@ -9,7 +9,20 @@
     "geom:bbox":"17.86669,50.64957,17.86669,50.64957",
     "geom:latitude":50.64957,
     "geom:longitude":17.86669,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1609",
+    "gn:asciiname":"Chmielowice",
+    "gn:country_code":"PL",
+    "gn:dem":159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3101639,
+    "gn:latitude":50.64957,
+    "gn:longitude":17.86669,
+    "gn:modification_date":"2010-10-21",
+    "gn:name":"Chmielowice",
     "gn:population":1500,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125386205 (Opole), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3101639: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3101639"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895052275,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Chmielowice",
     "wof:parent_id":1125386205,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.75175,52.92702,23.75175,52.92702",
     "geom:latitude":52.92702,
     "geom:longitude":23.75175,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2005",
+    "gn:asciiname":"Nowa Luka",
+    "gn:country_code":"PL",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696384,
+    "gn:latitude":52.92702,
+    "gn:longitude":23.75175,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Nowa \u0141uka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125398689 (Narewka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696384"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052737,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowa \u0141uka",
     "wof:parent_id":1125398689,
     "wof:placetype":"locality",

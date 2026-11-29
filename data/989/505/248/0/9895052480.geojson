@@ -9,6 +9,19 @@
     "geom:bbox":"23.60752,51.91944,23.60752,51.91944",
     "geom:latitude":51.91944,
     "geom:longitude":23.60752,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0601",
+    "gn:asciiname":"Koden Pierwszy",
+    "gn:country_code":"PL",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695394,
+    "gn:latitude":51.91944,
+    "gn:longitude":23.60752,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Kode\u0144 Pierwszy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125400209 (Kode\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695394: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695394"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052480,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kode\u0144 Pierwszy",
     "wof:parent_id":1125400209,
     "wof:placetype":"locality",

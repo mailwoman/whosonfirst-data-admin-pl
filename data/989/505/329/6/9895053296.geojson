@@ -9,6 +9,19 @@
     "geom:bbox":"18.96044,53.86928,18.96044,53.86928",
     "geom:latitude":53.86928,
     "geom:longitude":18.96044,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2207",
+    "gn:asciiname":"Borowy Mlyn",
+    "gn:country_code":"PL",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909150,
+    "gn:latitude":53.86928,
+    "gn:longitude":18.96044,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Borowy M\u0142yn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752523 (Ryjewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909150"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053296,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Borowy M\u0142yn",
     "wof:parent_id":1477752523,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.16645,52.10408,21.16645,52.10408",
     "geom:latitude":52.10408,
     "geom:longitude":21.16645,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"Opacz",
+    "gn:country_code":"PL",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":763139,
+    "gn:latitude":52.10408,
+    "gn:longitude":21.16645,
+    "gn:modification_date":"2010-10-30",
+    "gn:name":"Opacz",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125344197 (Gmina Konstancin-Jeziorna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 763139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/763139"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052239,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Opacz",
     "wof:parent_id":1125344197,
     "wof:placetype":"locality",

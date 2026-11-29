@@ -9,6 +9,19 @@
     "geom:bbox":"19.96504,52.49755,19.96504,52.49755",
     "geom:latitude":52.49755,
     "geom:longitude":19.96504,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1419",
+    "gn:asciiname":"Stanowo",
+    "gn:country_code":"PL",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12420809,
+    "gn:latitude":52.49755,
+    "gn:longitude":19.96504,
+    "gn:modification_date":"2022-01-22",
+    "gn:name":"Stanowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288959 (Bodzan\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12420809: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12420809"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053237,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stanowo",
     "wof:parent_id":1125288959,
     "wof:placetype":"locality",

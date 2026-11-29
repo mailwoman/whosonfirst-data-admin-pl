@@ -9,6 +9,19 @@
     "geom:bbox":"21.42686,52.58954,21.42686,52.58954",
     "geom:latitude":52.58954,
     "geom:longitude":21.42686,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1435",
+    "gn:asciiname":"Rybienko Nowe",
+    "gn:country_code":"PL",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703887,
+    "gn:latitude":52.58954,
+    "gn:longitude":21.42686,
+    "gn:modification_date":"2017-09-30",
+    "gn:name":"Rybienko Nowe",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752055 (Gmina Wyszk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703887: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703887"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052848,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rybienko Nowe",
     "wof:parent_id":1477752055,
     "wof:placetype":"locality",

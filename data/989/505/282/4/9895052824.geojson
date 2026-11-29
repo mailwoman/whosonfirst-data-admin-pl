@@ -9,6 +9,19 @@
     "geom:bbox":"20.36483,53.7153,20.36483,53.7153",
     "geom:latitude":53.7153,
     "geom:longitude":20.36483,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2814",
+    "gn:asciiname":"Sila",
+    "gn:country_code":"PL",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703692,
+    "gn:latitude":53.7153,
+    "gn:longitude":20.36483,
+    "gn:modification_date":"2017-09-26",
+    "gn:name":"Si\u0142a",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125399461 (Gietrzwa\u0142d), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703692"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052824,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Si\u0142a",
     "wof:parent_id":1125399461,
     "wof:placetype":"locality",

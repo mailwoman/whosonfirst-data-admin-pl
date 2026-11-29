@@ -9,6 +9,19 @@
     "geom:bbox":"17.25506,53.85162,17.25506,53.85162",
     "geom:latitude":53.85162,
     "geom:longitude":17.25506,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2203",
+    "gn:asciiname":"Przechlewko",
+    "gn:country_code":"PL",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3088018,
+    "gn:latitude":53.85162,
+    "gn:longitude":17.25506,
+    "gn:modification_date":"2015-09-05",
+    "gn:name":"Przechlewko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752749 (Przechlewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3088018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3088018"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052258,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Przechlewko",
     "wof:parent_id":1477752749,
     "wof:placetype":"locality",

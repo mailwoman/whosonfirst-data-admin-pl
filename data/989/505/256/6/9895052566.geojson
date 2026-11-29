@@ -9,6 +9,19 @@
     "geom:bbox":"20.04477,50.16535,20.04477,50.16535",
     "geom:latitude":50.16535,
     "geom:longitude":20.04477,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1206",
+    "gn:asciiname":"Sieborowice",
+    "gn:country_code":"PL",
+    "gn:dem":302,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695709,
+    "gn:latitude":50.16535,
+    "gn:longitude":20.04477,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Sieborowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304327 (Micha\u0142owice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695709"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052566,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sieborowice",
     "wof:parent_id":1125304327,
     "wof:placetype":"locality",

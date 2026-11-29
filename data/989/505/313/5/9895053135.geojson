@@ -9,6 +9,19 @@
     "geom:bbox":"21.28296,50.96839,21.28296,50.96839",
     "geom:latitude":50.96839,
     "geom:longitude":21.28296,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2607",
+    "gn:asciiname":"Malachow",
+    "gn:country_code":"PL",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12022100,
+    "gn:latitude":50.96839,
+    "gn:longitude":21.28296,
+    "gn:modification_date":"2019-01-18",
+    "gn:name":"Malachow",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372185 (Gmina Kun\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12022100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12022100"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053135,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Malachow",
     "wof:parent_id":1125372185,
     "wof:placetype":"locality",

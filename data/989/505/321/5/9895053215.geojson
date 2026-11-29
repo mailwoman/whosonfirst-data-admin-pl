@@ -9,6 +9,19 @@
     "geom:bbox":"17.36114,52.19153,17.36114,52.19153",
     "geom:latitude":52.19153,
     "geom:longitude":17.36114,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3025",
+    "gn:asciiname":"Nietrzanowo",
+    "gn:country_code":"PL",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175920,
+    "gn:latitude":52.19153,
+    "gn:longitude":17.36114,
+    "gn:modification_date":"2021-11-22",
+    "gn:name":"Nietrzanowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125404913 (Gmina \u015aroda Wielkopolska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175920: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175920"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053215,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nietrzanowo",
     "wof:parent_id":1125404913,
     "wof:placetype":"locality",

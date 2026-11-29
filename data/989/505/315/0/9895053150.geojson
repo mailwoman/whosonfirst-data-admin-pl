@@ -9,6 +9,19 @@
     "geom:bbox":"16.70836,51.60944,16.70836,51.60944",
     "geom:latitude":51.60944,
     "geom:longitude":16.70836,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Zbakow Gorny",
+    "gn:country_code":"PL",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12076693,
+    "gn:latitude":51.60944,
+    "gn:longitude":16.70836,
+    "gn:modification_date":"2019-08-15",
+    "gn:name":"Zbak\u00f3w G\u00f3rny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751357 (Gmina W\u0105sosz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12076693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12076693"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053150,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zbak\u00f3w G\u00f3rny",
     "wof:parent_id":1477751357,
     "wof:placetype":"locality",

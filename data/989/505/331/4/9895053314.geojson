@@ -9,6 +9,19 @@
     "geom:bbox":"18.39849,54.05585,18.39849,54.05585",
     "geom:latitude":54.05585,
     "geom:longitude":18.39849,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2213",
+    "gn:asciiname":"Wenzkau",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909179,
+    "gn:latitude":54.05585,
+    "gn:longitude":18.39849,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Wenzkau",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751957 (Gmina Skarszewy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909179"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053314,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wenzkau",
     "wof:parent_id":1477751957,
     "wof:placetype":"locality",

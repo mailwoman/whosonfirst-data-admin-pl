@@ -9,6 +9,19 @@
     "geom:bbox":"17.57804,50.305,17.57804,50.305",
     "geom:latitude":50.305,
     "geom:longitude":17.57804,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1610",
+    "gn:asciiname":"Mlyn Czyzyka",
+    "gn:country_code":"PL",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12123371,
+    "gn:latitude":50.305,
+    "gn:longitude":17.57804,
+    "gn:modification_date":"2020-01-30",
+    "gn:name":"M\u0142yn Czy\u017cyka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125393709 (Gmina Prudnik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12123371: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12123371"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053158,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"M\u0142yn Czy\u017cyka",
     "wof:parent_id":1125393709,
     "wof:placetype":"locality",

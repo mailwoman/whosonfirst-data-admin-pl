@@ -9,6 +9,19 @@
     "geom:bbox":"20.00701,50.09791,20.00701,50.09791",
     "geom:latitude":50.09791,
     "geom:longitude":20.00701,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1261",
+    "gn:asciiname":"Mistrzejowice",
+    "gn:country_code":"PL",
+    "gn:dem":247,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":764655,
+    "gn:latitude":50.09791,
+    "gn:longitude":20.00701,
+    "gn:modification_date":"2012-11-16",
+    "gn:name":"Mistrzejowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125342413 (Gmina Krak\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 764655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/764655"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052242,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Mistrzejowice",
     "wof:parent_id":1125342413,
     "wof:placetype":"locality",

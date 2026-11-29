@@ -9,6 +9,19 @@
     "geom:bbox":"18.44858,53.18305,18.44858,53.18305",
     "geom:latitude":53.18305,
     "geom:longitude":18.44858,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0415",
+    "gn:asciiname":"Wybcz",
+    "gn:country_code":"PL",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703504,
+    "gn:latitude":53.18305,
+    "gn:longitude":18.44858,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Wybcz",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288853 (\u0141ubianka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703504: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703504"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052756,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wybcz",
     "wof:parent_id":1125288853,
     "wof:placetype":"locality",

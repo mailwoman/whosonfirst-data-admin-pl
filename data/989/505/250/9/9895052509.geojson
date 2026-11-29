@@ -9,6 +9,19 @@
     "geom:bbox":"18.44403,51.26369,18.44403,51.26369",
     "geom:latitude":51.26369,
     "geom:longitude":18.44403,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1017",
+    "gn:asciiname":"Biala-Parcela",
+    "gn:country_code":"PL",
+    "gn:dem":181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695424,
+    "gn:latitude":51.26369,
+    "gn:longitude":18.44403,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Bia\u0142a-Parcela",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751317 (Bia\u0142a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695424"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052509,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bia\u0142a-Parcela",
     "wof:parent_id":1477751317,
     "wof:placetype":"locality",

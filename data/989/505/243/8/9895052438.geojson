@@ -9,6 +9,19 @@
     "geom:bbox":"19.59111,49.53045,19.59111,49.53045",
     "geom:latitude":49.53045,
     "geom:longitude":19.59111,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1211",
+    "gn:asciiname":"Kiczory",
+    "gn:country_code":"PL",
+    "gn:dem":743,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695091,
+    "gn:latitude":49.53045,
+    "gn:longitude":19.59111,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Kiczory",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125280979 (Lipnica Wielka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695091"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052438,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kiczory",
     "wof:parent_id":1125280979,
     "wof:placetype":"locality",

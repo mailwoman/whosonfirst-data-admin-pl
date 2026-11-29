@@ -9,6 +9,19 @@
     "geom:bbox":"17.84086,51.82945,17.84086,51.82945",
     "geom:latitude":51.82945,
     "geom:longitude":17.84086,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3020",
+    "gn:asciiname":"Kuczkow",
+    "gn:country_code":"PL",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175839,
+    "gn:latitude":51.82945,
+    "gn:longitude":17.84086,
+    "gn:modification_date":"2020-07-14",
+    "gn:name":"Kuczk\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752441 (Gmina Pleszew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175839: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175839"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053197,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kuczk\u00f3w",
     "wof:parent_id":1477752441,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.95719,52.03818,20.95719,52.03818",
     "geom:latitude":52.03818,
     "geom:longitude":20.95719,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"Gloskow-Letnisko",
+    "gn:country_code":"PL",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694781,
+    "gn:latitude":52.03818,
+    "gn:longitude":20.95719,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"G\u0142osk\u00f3w-Letnisko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125342079 (Gmina Piaseczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694781: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694781"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052350,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u0142osk\u00f3w-Letnisko",
     "wof:parent_id":1125342079,
     "wof:placetype":"locality",

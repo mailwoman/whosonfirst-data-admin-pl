@@ -9,6 +9,19 @@
     "geom:bbox":"22.76238,50.81814,22.76238,50.81814",
     "geom:latitude":50.81814,
     "geom:longitude":22.76238,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0602",
+    "gn:asciiname":"Przedmiescie Szczebrzeszynskie",
+    "gn:country_code":"PL",
+    "gn:dem":212,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696039,
+    "gn:latitude":50.81814,
+    "gn:longitude":22.76238,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Przedmie\u015bcie Szczebrzeszy\u0144skie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125411281 (Turobin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696039: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696039"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052648,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Przedmie\u015bcie Szczebrzeszy\u0144skie",
     "wof:parent_id":1125411281,
     "wof:placetype":"locality",

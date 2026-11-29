@@ -9,6 +9,19 @@
     "geom:bbox":"15.91415,52.42864,15.91415,52.42864",
     "geom:latitude":52.42864,
     "geom:longitude":15.91415,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3015",
+    "gn:asciiname":"Neu Schillen",
+    "gn:country_code":"PL",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264632,
+    "gn:latitude":52.42864,
+    "gn:longitude":15.91415,
+    "gn:modification_date":"2025-03-25",
+    "gn:name":"Neu Schillen",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324285 (Miedzichowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264632"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053433,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Neu Schillen",
     "wof:parent_id":1125324285,
     "wof:placetype":"locality",

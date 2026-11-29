@@ -9,6 +9,19 @@
     "geom:bbox":"19.78337,52.61493,19.78337,52.61493",
     "geom:latitude":52.61493,
     "geom:longitude":19.78337,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1419",
+    "gn:asciiname":"Ciachcin Nowy",
+    "gn:country_code":"PL",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696146,
+    "gn:latitude":52.61493,
+    "gn:longitude":19.78337,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Ciachcin Nowy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304653 (Bielsk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696146"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052687,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ciachcin Nowy",
     "wof:parent_id":1125304653,
     "wof:placetype":"locality",

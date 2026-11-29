@@ -9,6 +9,19 @@
     "geom:bbox":"18.20168,50.56427,18.20168,50.56427",
     "geom:latitude":50.56427,
     "geom:longitude":18.20168,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1611",
+    "gn:asciiname":"Suchodaniec",
+    "gn:country_code":"PL",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695714,
+    "gn:latitude":50.56427,
+    "gn:longitude":18.20168,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Suchodaniec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289399 (Izbicko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695714: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695714"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052571,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Suchodaniec",
     "wof:parent_id":1125289399,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.71774,51.71001,21.71774,51.71001",
     "geom:latitude":51.71001,
     "geom:longitude":21.71774,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1403",
+    "gn:asciiname":"Kalen Drugi",
+    "gn:country_code":"PL",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696406,
+    "gn:latitude":51.71001,
+    "gn:longitude":21.71774,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Kale\u0144 Drugi",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125301125 (Sobolew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696406"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052751,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kale\u0144 Drugi",
     "wof:parent_id":1125301125,
     "wof:placetype":"locality",

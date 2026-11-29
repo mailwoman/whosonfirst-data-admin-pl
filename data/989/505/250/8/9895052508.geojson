@@ -9,6 +9,19 @@
     "geom:bbox":"15.55115,51.24215,15.55115,51.24215",
     "geom:latitude":51.24215,
     "geom:longitude":15.55115,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Bozejowice",
+    "gn:country_code":"PL",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695423,
+    "gn:latitude":51.24215,
+    "gn:longitude":15.55115,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Bo\u017cejowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752769 (Gmina Boles\u0142awiec), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695423"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052508,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bo\u017cejowice",
     "wof:parent_id":1477752769,
     "wof:placetype":"locality",

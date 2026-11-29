@@ -9,6 +9,19 @@
     "geom:bbox":"16.26567,51.66577,16.26567,51.66577",
     "geom:latitude":51.66577,
     "geom:longitude":16.26567,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Mileszyn",
+    "gn:country_code":"PL",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952159,
+    "gn:latitude":51.66577,
+    "gn:longitude":16.26567,
+    "gn:modification_date":"2018-09-26",
+    "gn:name":"Mileszyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752007 (P\u0119c\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952159"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053046,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Mileszyn",
     "wof:parent_id":1477752007,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.2033,51.22673,16.2033,51.22673",
     "geom:latitude":51.22673,
     "geom:longitude":16.2033,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0262",
+    "gn:asciiname":"Stare Piekary",
+    "gn:country_code":"PL",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286611,
+    "gn:latitude":51.22673,
+    "gn:longitude":16.2033,
+    "gn:modification_date":"2025-04-10",
+    "gn:name":"Stare Piekary",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371127 (Legnica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286611"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053473,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stare Piekary",
     "wof:parent_id":1125371127,
     "wof:placetype":"locality",

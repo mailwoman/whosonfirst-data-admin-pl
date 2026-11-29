@@ -9,6 +9,19 @@
     "geom:bbox":"17.35838,51.49033,17.35838,51.49033",
     "geom:latitude":51.49033,
     "geom:longitude":17.35838,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Dabrowa",
+    "gn:country_code":"PL",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353344,
+    "gn:latitude":51.49033,
+    "gn:longitude":17.35838,
+    "gn:modification_date":"2025-05-23",
+    "gn:name":"D\u0105browa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752643 (Kro\u015bnice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353344"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053595,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0105browa",
     "wof:parent_id":1477752643,
     "wof:placetype":"locality",

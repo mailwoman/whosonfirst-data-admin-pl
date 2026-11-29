@@ -9,6 +9,19 @@
     "geom:bbox":"19.94448,50.17418,19.94448,50.17418",
     "geom:latitude":50.17418,
     "geom:longitude":19.94448,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1206",
+    "gn:asciiname":"Kozierow",
+    "gn:country_code":"PL",
+    "gn:dem":340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696179,
+    "gn:latitude":50.17418,
+    "gn:longitude":19.94448,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Kozier\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304327 (Micha\u0142owice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696179"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052720,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kozier\u00f3w",
     "wof:parent_id":1125304327,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.65473,51.8489,17.65473,51.8489",
     "geom:latitude":51.8489,
     "geom:longitude":17.65473,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3020",
+    "gn:asciiname":"Sosnica Hauland",
+    "gn:country_code":"PL",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405487,
+    "gn:latitude":51.8489,
+    "gn:longitude":17.65473,
+    "gn:modification_date":"2025-06-24",
+    "gn:name":"Sosnica Hauland",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751603 (Gmina Dobrzyca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405487: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405487"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053627,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sosnica Hauland",
     "wof:parent_id":1477751603,
     "wof:placetype":"locality",

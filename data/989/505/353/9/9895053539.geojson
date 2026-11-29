@@ -9,6 +9,19 @@
     "geom:bbox":"16.85129,51.20913,16.85129,51.20913",
     "geom:latitude":51.20913,
     "geom:longitude":16.85129,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0218",
+    "gn:asciiname":"Pisarzowice",
+    "gn:country_code":"PL",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308907,
+    "gn:latitude":51.20913,
+    "gn:longitude":16.85129,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Pisarzowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125328549 (Mi\u0119kinia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308907"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053539,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Pisarzowice",
     "wof:parent_id":1125328549,
     "wof:placetype":"locality",

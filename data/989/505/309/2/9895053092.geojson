@@ -9,6 +9,19 @@
     "geom:bbox":"16.17023,51.54425,16.17023,51.54425",
     "geom:latitude":51.54425,
     "geom:longitude":16.17023,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Grodowiec",
+    "gn:country_code":"PL",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11964349,
+    "gn:latitude":51.54425,
+    "gn:longitude":16.17023,
+    "gn:modification_date":"2018-11-08",
+    "gn:name":"Grodowiec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751825 (Gr\u0119bocice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11964349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11964349"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053092,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grodowiec",
     "wof:parent_id":1477751825,
     "wof:placetype":"locality",

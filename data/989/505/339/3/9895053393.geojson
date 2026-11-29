@@ -9,6 +9,19 @@
     "geom:bbox":"21.09934,54.17903,21.09934,54.17903",
     "geom:latitude":54.17903,
     "geom:longitude":21.09934,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2808",
+    "gn:asciiname":"Glowbity",
+    "gn:country_code":"PL",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13236958,
+    "gn:latitude":54.17903,
+    "gn:longitude":21.09934,
+    "gn:modification_date":"2025-03-06",
+    "gn:name":"Glowbity",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752901 (Gmina Korsze), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13236958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13236958"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053393,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Glowbity",
     "wof:parent_id":1477752901,
     "wof:placetype":"locality",

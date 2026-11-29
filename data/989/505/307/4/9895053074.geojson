@@ -9,6 +9,19 @@
     "geom:bbox":"16.5055,51.49669,16.5055,51.49669",
     "geom:latitude":51.49669,
     "geom:longitude":16.5055,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0222",
+    "gn:asciiname":"Rajczyn",
+    "gn:country_code":"PL",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952472,
+    "gn:latitude":51.49669,
+    "gn:longitude":16.5055,
+    "gn:modification_date":"2018-09-28",
+    "gn:name":"Rajczyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751219 (Wi\u0144sko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952472"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053074,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rajczyn",
     "wof:parent_id":1477751219,
     "wof:placetype":"locality",

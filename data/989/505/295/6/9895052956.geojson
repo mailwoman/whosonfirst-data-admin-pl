@@ -9,6 +9,19 @@
     "geom:bbox":"16.99353,50.62526,16.99353,50.62526",
     "geom:latitude":50.62526,
     "geom:longitude":16.99353,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0224",
+    "gn:asciiname":"Krzelkow",
+    "gn:country_code":"PL",
+    "gn:dem":219,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704159,
+    "gn:latitude":50.62526,
+    "gn:longitude":16.99353,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Krzelk\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289801 (Gmina Zi\u0119bice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704159"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052956,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Krzelk\u00f3w",
     "wof:parent_id":1125289801,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.39899,50.51714,23.39899,50.51714",
     "geom:latitude":50.51714,
     "geom:longitude":23.39899,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0618",
+    "gn:asciiname":"Tarnawatka-Tartak",
+    "gn:country_code":"PL",
+    "gn:dem":279,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694764,
+    "gn:latitude":50.51714,
+    "gn:longitude":23.39899,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Tarnawatka-Tartak",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125311573 (Tarnawatka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694764"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052334,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Tarnawatka-Tartak",
     "wof:parent_id":1125311573,
     "wof:placetype":"locality",

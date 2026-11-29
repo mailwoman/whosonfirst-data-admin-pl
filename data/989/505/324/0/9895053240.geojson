@@ -9,6 +9,19 @@
     "geom:bbox":"21.51721,54.2319,21.51721,54.2319",
     "geom:latitude":54.2319,
     "geom:longitude":21.51721,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2808",
+    "gn:asciiname":"Wysoka Gora",
+    "gn:country_code":"PL",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440204,
+    "gn:latitude":54.2319,
+    "gn:longitude":21.51721,
+    "gn:modification_date":"2022-02-21",
+    "gn:name":"Wysoka G\u00f3ra",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125347559 (Srokowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440204"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053240,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wysoka G\u00f3ra",
     "wof:parent_id":1125347559,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.59656,51.18483,22.59656,51.18483",
     "geom:latitude":51.18483,
     "geom:longitude":22.59656,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0663",
+    "gn:asciiname":"Dominow",
+    "gn:country_code":"PL",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703898,
+    "gn:latitude":51.18483,
+    "gn:longitude":22.59656,
+    "gn:modification_date":"2017-09-30",
+    "gn:name":"Domin\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125305623 (Lublin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703898: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703898"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052854,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Domin\u00f3w",
     "wof:parent_id":1125305623,
     "wof:placetype":"locality",

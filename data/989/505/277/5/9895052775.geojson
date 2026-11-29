@@ -9,6 +9,19 @@
     "geom:bbox":"23.83982,50.7883,23.83982,50.7883",
     "geom:latitude":50.7883,
     "geom:longitude":23.83982,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0604",
+    "gn:asciiname":"Brodzica",
+    "gn:country_code":"PL",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703524,
+    "gn:latitude":50.7883,
+    "gn:longitude":23.83982,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Brodzica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752239 (Gmina Hrubiesz\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703524"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052775,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brodzica",
     "wof:parent_id":1477752239,
     "wof:placetype":"locality",

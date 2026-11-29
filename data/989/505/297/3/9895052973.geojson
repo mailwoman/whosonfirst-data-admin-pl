@@ -9,6 +9,19 @@
     "geom:bbox":"23.40491,53.64932,23.40491,53.64932",
     "geom:latitude":53.64932,
     "geom:longitude":23.40491,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2011",
+    "gn:asciiname":"Stock",
+    "gn:country_code":"PL",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704195,
+    "gn:latitude":53.64932,
+    "gn:longitude":23.40491,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Stock",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125400881 (Gmina D\u0105browa Bia\u0142ostocka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704195"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052973,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stock",
     "wof:parent_id":1125400881,
     "wof:placetype":"locality",

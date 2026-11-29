@@ -9,6 +9,19 @@
     "geom:bbox":"20.8493,51.8856,20.8493,51.8856",
     "geom:latitude":51.8856,
     "geom:longitude":20.8493,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1406",
+    "gn:asciiname":"Wola Worowska",
+    "gn:country_code":"PL",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696371,
+    "gn:latitude":51.8856,
+    "gn:longitude":20.8493,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Wola Worowska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125310573 (Gmina Gr\u00f3jec), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696371: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696371"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052726,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Worowska",
     "wof:parent_id":1125310573,
     "wof:placetype":"locality",

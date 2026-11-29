@@ -9,6 +9,19 @@
     "geom:bbox":"21.03543,52.48654,21.03543,52.48654",
     "geom:latitude":52.48654,
     "geom:longitude":21.03543,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1408",
+    "gn:asciiname":"Stasi Las",
+    "gn:country_code":"PL",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694794,
+    "gn:latitude":52.48654,
+    "gn:longitude":21.03543,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Stasi Las",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125282391 (Gmina Serock), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694794"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052359,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stasi Las",
     "wof:parent_id":1125282391,
     "wof:placetype":"locality",

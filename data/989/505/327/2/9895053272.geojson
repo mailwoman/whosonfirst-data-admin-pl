@@ -9,6 +9,19 @@
     "geom:bbox":"23.33399,50.34216,23.33399,50.34216",
     "geom:latitude":50.34216,
     "geom:longitude":23.33399,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1809",
+    "gn:asciiname":"Michalce",
+    "gn:country_code":"PL",
+    "gn:dem":277,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514069,
+    "gn:latitude":50.34216,
+    "gn:longitude":23.33399,
+    "gn:modification_date":"2023-02-18",
+    "gn:name":"Michalce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125291983 (Gmina Narol), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514069"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053272,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Michalce",
     "wof:parent_id":1125291983,
     "wof:placetype":"locality",

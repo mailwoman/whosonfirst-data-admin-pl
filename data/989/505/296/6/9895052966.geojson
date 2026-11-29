@@ -9,6 +9,19 @@
     "geom:bbox":"18.14615,51.68623,18.14615,51.68623",
     "geom:latitude":51.68623,
     "geom:longitude":18.14615,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3007",
+    "gn:asciiname":"Stobno Siodme",
+    "gn:country_code":"PL",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704169,
+    "gn:latitude":51.68623,
+    "gn:longitude":18.14615,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Stobno Si\u00f3dme",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752469 (Godziesze Wielkie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704169: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704169"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052966,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stobno Si\u00f3dme",
     "wof:parent_id":1477752469,
     "wof:placetype":"locality",

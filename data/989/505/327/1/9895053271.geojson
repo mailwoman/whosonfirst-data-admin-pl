@@ -9,6 +9,19 @@
     "geom:bbox":"16.93694,51.59941,16.93694,51.59941",
     "geom:latitude":51.59941,
     "geom:longitude":16.93694,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3022",
+    "gn:asciiname":"Sikorzyn",
+    "gn:country_code":"PL",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495170,
+    "gn:latitude":51.59941,
+    "gn:longitude":16.93694,
+    "gn:modification_date":"2022-10-07",
+    "gn:name":"Sikorzyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751417 (Gmina Rawicz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495170"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053271,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sikorzyn",
     "wof:parent_id":1477751417,
     "wof:placetype":"locality",

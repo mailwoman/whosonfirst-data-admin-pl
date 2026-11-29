@@ -9,6 +9,19 @@
     "geom:bbox":"20.47032,52.25991,20.47032,52.25991",
     "geom:latitude":52.25991,
     "geom:longitude":20.47032,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1432",
+    "gn:asciiname":"Kampinos A",
+    "gn:country_code":"PL",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695420,
+    "gn:latitude":52.25991,
+    "gn:longitude":20.47032,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Kampinos A",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125327473 (Kampinos), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695420"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052505,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kampinos A",
     "wof:parent_id":1125327473,
     "wof:placetype":"locality",

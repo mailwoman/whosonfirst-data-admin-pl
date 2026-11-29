@@ -9,6 +9,19 @@
     "geom:bbox":"17.36936,50.66563,17.36936,50.66563",
     "geom:latitude":50.66563,
     "geom:longitude":17.36936,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1607",
+    "gn:asciiname":"Polwiosek",
+    "gn:country_code":"PL",
+    "gn:dem":179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13410789,
+    "gn:latitude":50.66563,
+    "gn:longitude":17.36936,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"P\u00f3\u0142wiosek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125366861 (Skoroszyce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13410789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13410789"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053654,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u00f3\u0142wiosek",
     "wof:parent_id":1125366861,
     "wof:placetype":"locality",

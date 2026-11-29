@@ -9,6 +9,19 @@
     "geom:bbox":"17.73213,52.28071,17.73213,52.28071",
     "geom:latitude":52.28071,
     "geom:longitude":17.73213,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3023",
+    "gn:asciiname":"Koscianki",
+    "gn:country_code":"PL",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175846,
+    "gn:latitude":52.28071,
+    "gn:longitude":17.73213,
+    "gn:modification_date":"2020-07-15",
+    "gn:name":"Ko\u015bcianki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125306275 (Strza\u0142kowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175846"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053203,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ko\u015bcianki",
     "wof:parent_id":1125306275,
     "wof:placetype":"locality",

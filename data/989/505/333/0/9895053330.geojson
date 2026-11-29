@@ -9,6 +9,19 @@
     "geom:bbox":"18.98499,53.53994,18.98499,53.53994",
     "geom:latitude":53.53994,
     "geom:longitude":18.98499,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0406",
+    "gn:asciiname":"Sobotka",
+    "gn:country_code":"PL",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909202,
+    "gn:latitude":53.53994,
+    "gn:longitude":18.98499,
+    "gn:modification_date":"2024-06-30",
+    "gn:name":"Sob\u00f3tka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752869 (Rog\u00f3\u017ano), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909202: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909202"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053330,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sob\u00f3tka",
     "wof:parent_id":1477752869,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.40027,53.1383,15.40027,53.1383",
     "geom:latitude":53.1383,
     "geom:longitude":15.40027,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3202",
+    "gn:asciiname":"Wysokie",
+    "gn:country_code":"PL",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909217,
+    "gn:latitude":53.1383,
+    "gn:longitude":15.40027,
+    "gn:modification_date":"2024-06-30",
+    "gn:name":"Wysokie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125297037 (Gmina Choszczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909217"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053338,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wysokie",
     "wof:parent_id":1125297037,
     "wof:placetype":"locality",

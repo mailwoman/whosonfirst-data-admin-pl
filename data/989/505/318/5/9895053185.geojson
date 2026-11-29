@@ -9,6 +9,19 @@
     "geom:bbox":"17.76464,53.02056,17.76464,53.02056",
     "geom:latitude":53.02056,
     "geom:longitude":17.76464,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0410",
+    "gn:asciiname":"Lachowo",
+    "gn:country_code":"PL",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173181,
+    "gn:latitude":53.02056,
+    "gn:longitude":17.76464,
+    "gn:modification_date":"2020-07-09",
+    "gn:name":"\u0141achowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372385 (Gmina Szubin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173181"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053185,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141achowo",
     "wof:parent_id":1125372385,
     "wof:placetype":"locality",

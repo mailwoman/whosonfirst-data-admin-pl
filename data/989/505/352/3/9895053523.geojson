@@ -9,6 +9,19 @@
     "geom:bbox":"16.39997,51.01735,16.39997,51.01735",
     "geom:latitude":51.01735,
     "geom:longitude":16.39997,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0218",
+    "gn:asciiname":"Lusina",
+    "gn:country_code":"PL",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308759,
+    "gn:latitude":51.01735,
+    "gn:longitude":16.39997,
+    "gn:modification_date":"2025-05-09",
+    "gn:name":"Lusina",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752185 (Udanin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308759: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308759"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053523,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lusina",
     "wof:parent_id":1477752185,
     "wof:placetype":"locality",

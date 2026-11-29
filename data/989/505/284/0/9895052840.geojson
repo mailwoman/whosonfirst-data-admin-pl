@@ -9,6 +9,19 @@
     "geom:bbox":"22.66724,49.99538,22.66724,49.99538",
     "geom:latitude":49.99538,
     "geom:longitude":22.66724,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1804",
+    "gn:asciiname":"Widna Gora",
+    "gn:country_code":"PL",
+    "gn:dem":260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703860,
+    "gn:latitude":49.99538,
+    "gn:longitude":22.66724,
+    "gn:modification_date":"2017-09-29",
+    "gn:name":"Widna G\u00f3ra",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751977 (Paw\u0142osi\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703860"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052840,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Widna G\u00f3ra",
     "wof:parent_id":1477751977,
     "wof:placetype":"locality",

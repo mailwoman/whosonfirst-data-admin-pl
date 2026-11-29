@@ -9,6 +9,19 @@
     "geom:bbox":"16.09942,51.9168,16.09942,51.9168",
     "geom:latitude":51.9168,
     "geom:longitude":16.09942,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0812",
+    "gn:asciiname":"Smieskowo",
+    "gn:country_code":"PL",
+    "gn:dem":61,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175878,
+    "gn:latitude":51.9168,
+    "gn:longitude":16.09942,
+    "gn:modification_date":"2020-07-19",
+    "gn:name":"\u015amieskowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125282343 (Gmina S\u0142awa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175878: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175878"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053209,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u015amieskowo",
     "wof:parent_id":1125282343,
     "wof:placetype":"locality",

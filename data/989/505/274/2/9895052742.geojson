@@ -9,6 +9,19 @@
     "geom:bbox":"18.21752,50.19665,18.21752,50.19665",
     "geom:latitude":50.19665,
     "geom:longitude":18.21752,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1603",
+    "gn:asciiname":"Miejsce Odrzanskie",
+    "gn:country_code":"PL",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696389,
+    "gn:latitude":50.19665,
+    "gn:longitude":18.21752,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Miejsce Odrza\u0144skie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752217 (Cisek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696389"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052742,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Miejsce Odrza\u0144skie",
     "wof:parent_id":1477752217,
     "wof:placetype":"locality",

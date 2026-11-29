@@ -9,6 +9,19 @@
     "geom:bbox":"18.62728,53.36302,18.62728,53.36302",
     "geom:latitude":53.36302,
     "geom:longitude":18.62728,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0404",
+    "gn:asciiname":"Paparzyn",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704149,
+    "gn:latitude":53.36302,
+    "gn:longitude":18.62728,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Paparzyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752133 (Stolno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704149"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052946,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Paparzyn",
     "wof:parent_id":1477752133,
     "wof:placetype":"locality",

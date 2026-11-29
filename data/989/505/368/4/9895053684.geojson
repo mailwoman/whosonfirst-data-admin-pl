@@ -9,6 +9,19 @@
     "geom:bbox":"18.989,52.65654,18.989,52.65654",
     "geom:latitude":52.65654,
     "geom:longitude":18.989,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0418",
+    "gn:asciiname":"Wieniec-Zdroj",
+    "gn:country_code":"PL",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13608980,
+    "gn:latitude":52.65654,
+    "gn:longitude":18.989,
+    "gn:modification_date":"2026-04-15",
+    "gn:name":"Wieniec-Zdr\u00f3j",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125291877 (Gmina Brze\u015b\u0107 Kujawski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13608980: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13608980"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053684,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wieniec-Zdr\u00f3j",
     "wof:parent_id":1125291877,
     "wof:placetype":"locality",

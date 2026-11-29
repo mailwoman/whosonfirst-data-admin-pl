@@ -9,6 +9,19 @@
     "geom:bbox":"17.57504,52.30617,17.57504,52.30617",
     "geom:latitude":52.30617,
     "geom:longitude":17.57504,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3030",
+    "gn:asciiname":"Bierzglinek",
+    "gn:country_code":"PL",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694575,
+    "gn:latitude":52.30617,
+    "gn:longitude":17.57504,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Bierzglinek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125402535 (Gmina Wrze\u015bnia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694575"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052305,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bierzglinek",
     "wof:parent_id":1125402535,
     "wof:placetype":"locality",

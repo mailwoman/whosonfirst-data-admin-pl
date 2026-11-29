@@ -9,6 +9,19 @@
     "geom:bbox":"19.98791,50.00796,19.98791,50.00796",
     "geom:latitude":50.00796,
     "geom:longitude":19.98791,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1261",
+    "gn:asciiname":"Piaski Wielkie",
+    "gn:country_code":"PL",
+    "gn:dem":251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3089196,
+    "gn:latitude":50.00796,
+    "gn:longitude":19.98791,
+    "gn:modification_date":"2010-09-16",
+    "gn:name":"Piaski Wielkie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125342413 (Gmina Krak\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3089196: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3089196"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052259,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Piaski Wielkie",
     "wof:parent_id":1125342413,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.14181,51.90108,17.14181,51.90108",
     "geom:latitude":51.90108,
     "geom:longitude":17.14181,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3004",
+    "gn:asciiname":"Dabrowka",
+    "gn:country_code":"PL",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156312,
+    "gn:latitude":51.90108,
+    "gn:longitude":17.14181,
+    "gn:modification_date":"2020-04-16",
+    "gn:name":"D\u0105br\u00f3wka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125272075 (Gmina Borek Wielkopolski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156312"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053168,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0105br\u00f3wka",
     "wof:parent_id":1125272075,
     "wof:placetype":"locality",

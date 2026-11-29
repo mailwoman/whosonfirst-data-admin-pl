@@ -9,6 +9,19 @@
     "geom:bbox":"16.67634,51.22679,16.67634,51.22679",
     "geom:latitude":51.22679,
     "geom:longitude":16.67634,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0218",
+    "gn:asciiname":"Kobylniki",
+    "gn:country_code":"PL",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308903,
+    "gn:latitude":51.22679,
+    "gn:longitude":16.67634,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Kobylniki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125396931 (Gmina \u015aroda \u015al\u0105ska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308903: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308903"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053536,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kobylniki",
     "wof:parent_id":1125396931,
     "wof:placetype":"locality",

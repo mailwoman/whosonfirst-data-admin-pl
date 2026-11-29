@@ -9,7 +9,20 @@
     "geom:bbox":"16.94754,51.05711,16.94754,51.05711",
     "geom:latitude":51.05711,
     "geom:longitude":16.94754,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0223",
+    "gn:asciiname":"Zabrodzie",
+    "gn:country_code":"PL",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12148811,
+    "gn:latitude":51.05711,
+    "gn:longitude":16.94754,
+    "gn:modification_date":"2020-03-26",
+    "gn:name":"Zabrodzie",
     "gn:population":306,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372921 (Gmina K\u0105ty Wroc\u0142awskie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12148811: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12148811"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895053162,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zabrodzie",
     "wof:parent_id":1125372921,
     "wof:placetype":"locality",

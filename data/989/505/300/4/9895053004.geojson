@@ -9,6 +9,19 @@
     "geom:bbox":"21.58779,50.82074,21.58779,50.82074",
     "geom:latitude":50.82074,
     "geom:longitude":21.58779,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2606",
+    "gn:asciiname":"Stodoly-Kolonie",
+    "gn:country_code":"PL",
+    "gn:dem":192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704229,
+    "gn:latitude":50.82074,
+    "gn:longitude":21.58779,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Stodo\u0142y-Kolonie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324219 (Wojciechowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704229: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704229"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053004,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stodo\u0142y-Kolonie",
     "wof:parent_id":1125324219,
     "wof:placetype":"locality",

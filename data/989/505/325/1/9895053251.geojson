@@ -9,6 +9,19 @@
     "geom:bbox":"16.80599,53.787,16.80599,53.787",
     "geom:latitude":53.787,
     "geom:longitude":16.80599,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3215",
+    "gn:asciiname":"Dolgie",
+    "gn:country_code":"PL",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450997,
+    "gn:latitude":53.787,
+    "gn:longitude":16.80599,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"Do\u0142gie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125338667 (Gmina Bia\u0142y B\u00f3r), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450997: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450997"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053251,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Do\u0142gie",
     "wof:parent_id":1125338667,
     "wof:placetype":"locality",

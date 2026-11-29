@@ -9,6 +9,19 @@
     "geom:bbox":"16.25586,51.0079,16.25586,51.0079",
     "geom:latitude":51.0079,
     "geom:longitude":16.25586,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0205",
+    "gn:asciiname":"Zimnik",
+    "gn:country_code":"PL",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286552,
+    "gn:latitude":51.0079,
+    "gn:longitude":16.25586,
+    "gn:modification_date":"2025-04-09",
+    "gn:name":"Zimnik",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752009 (M\u015bciwoj\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286552: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286552"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053463,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zimnik",
     "wof:parent_id":1477752009,
     "wof:placetype":"locality",

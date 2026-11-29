@@ -9,6 +9,19 @@
     "geom:bbox":"20.43989,52.62525,20.43989,52.62525",
     "geom:latitude":52.62525,
     "geom:longitude":20.43989,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1420",
+    "gn:asciiname":"Strachowko",
+    "gn:country_code":"PL",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704170,
+    "gn:latitude":52.62525,
+    "gn:longitude":20.43989,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Strach\u00f3wko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752681 (Gmina P\u0142o\u0144sk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704170"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052967,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Strach\u00f3wko",
     "wof:parent_id":1477752681,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.88844,52.16088,20.88844,52.16088",
     "geom:latitude":52.16088,
     "geom:longitude":20.88844,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1421",
+    "gn:asciiname":"Michalowice-Wies",
+    "gn:country_code":"PL",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694907,
+    "gn:latitude":52.16088,
+    "gn:longitude":20.88844,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Micha\u0142owice-Wie\u015b",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125412417 (Micha\u0142owice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694907"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052393,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Micha\u0142owice-Wie\u015b",
     "wof:parent_id":1125412417,
     "wof:placetype":"locality",

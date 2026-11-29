@@ -9,6 +9,19 @@
     "geom:bbox":"22.8256,52.97627,22.8256,52.97627",
     "geom:latitude":52.97627,
     "geom:longitude":22.8256,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2002",
+    "gn:asciiname":"Gasowka-Osse",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695713,
+    "gn:latitude":52.97627,
+    "gn:longitude":22.8256,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"G\u0105s\u00f3wka-Osse",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372463 (Gmina \u0141apy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695713: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695713"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052570,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u0105s\u00f3wka-Osse",
     "wof:parent_id":1125372463,
     "wof:placetype":"locality",

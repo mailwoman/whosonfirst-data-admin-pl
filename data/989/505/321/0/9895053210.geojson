@@ -9,6 +9,19 @@
     "geom:bbox":"16.07502,52.52591,16.07502,52.52591",
     "geom:latitude":52.52591,
     "geom:longitude":16.07502,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3014",
+    "gn:asciiname":"Nowa Dabrowa",
+    "gn:country_code":"PL",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175883,
+    "gn:latitude":52.52591,
+    "gn:longitude":16.07502,
+    "gn:modification_date":"2020-07-20",
+    "gn:name":"Nowa D\u0105browa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125414043 (Kwilcz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175883"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053210,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowa D\u0105browa",
     "wof:parent_id":1125414043,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.02933,50.66894,24.02933,50.66894",
     "geom:latitude":50.66894,
     "geom:longitude":24.02933,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0604",
+    "gn:asciiname":"Krylow-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704129,
+    "gn:latitude":50.66894,
+    "gn:longitude":24.02933,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Kry\u0142\u00f3w-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752115 (Mircze), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704129: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704129"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052926,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kry\u0142\u00f3w-Kolonia",
     "wof:parent_id":1477752115,
     "wof:placetype":"locality",

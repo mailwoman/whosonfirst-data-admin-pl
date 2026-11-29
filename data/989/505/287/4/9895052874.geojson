@@ -9,6 +9,19 @@
     "geom:bbox":"20.46418,52.02789,20.46418,52.02789",
     "geom:latitude":52.02789,
     "geom:longitude":20.46418,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1438",
+    "gn:asciiname":"Korytow A",
+    "gn:country_code":"PL",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703950,
+    "gn:latitude":52.02789,
+    "gn:longitude":20.46418,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Koryt\u00f3w A",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125417979 (Radziejowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703950: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703950"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052874,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Koryt\u00f3w A",
     "wof:parent_id":1125417979,
     "wof:placetype":"locality",
