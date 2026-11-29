@@ -9,6 +9,19 @@
     "geom:bbox":"21.11813,53.63919,21.11813,53.63919",
     "geom:latitude":53.63919,
     "geom:longitude":21.11813,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2817",
+    "gn:asciiname":"Marksewo",
+    "gn:country_code":"PL",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703575,
+    "gn:latitude":53.63919,
+    "gn:longitude":21.11813,
+    "gn:modification_date":"2017-09-25",
+    "gn:name":"Marksewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752919 (Gmina Szczytno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703575"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052798,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Marksewo",
     "wof:parent_id":1477752919,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.37358,50.76285,23.37358,50.76285",
     "geom:latitude":50.76285,
     "geom:longitude":23.37358,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Kolonia Sitno",
+    "gn:country_code":"PL",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695913,
+    "gn:latitude":50.76285,
+    "gn:longitude":23.37358,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Kolonia Sitno",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125296527 (Sitno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695913: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695913"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052622,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kolonia Sitno",
     "wof:parent_id":1125296527,
     "wof:placetype":"locality",

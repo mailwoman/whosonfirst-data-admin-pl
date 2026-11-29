@@ -9,6 +9,19 @@
     "geom:bbox":"20.86613,52.27782,20.86613,52.27782",
     "geom:latitude":52.27782,
     "geom:longitude":20.86613,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1432",
+    "gn:asciiname":"Klaudyn",
+    "gn:country_code":"PL",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":769127,
+    "gn:latitude":52.27782,
+    "gn:longitude":20.86613,
+    "gn:modification_date":"2010-09-19",
+    "gn:name":"Klaudyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370853 (Stare Babice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 769127: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/769127"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052244,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Klaudyn",
     "wof:parent_id":1125370853,
     "wof:placetype":"locality",

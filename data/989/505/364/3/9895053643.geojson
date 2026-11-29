@@ -9,6 +9,19 @@
     "geom:bbox":"16.45524,50.63118,16.45524,50.63118",
     "geom:latitude":50.63118,
     "geom:longitude":16.45524,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0208",
+    "gn:asciiname":"Eule",
+    "gn:country_code":"PL",
+    "gn:dem":538,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405858,
+    "gn:latitude":50.63118,
+    "gn:longitude":16.45524,
+    "gn:modification_date":"2025-07-10",
+    "gn:name":"Eule",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304201 (Gmina Nowa Ruda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405858"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053643,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Eule",
     "wof:parent_id":1125304201,
     "wof:placetype":"locality",

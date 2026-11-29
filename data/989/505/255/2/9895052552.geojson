@@ -9,6 +9,19 @@
     "geom:bbox":"20.88977,51.14535,20.88977,51.14535",
     "geom:latitude":51.14535,
     "geom:longitude":20.88977,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2610",
+    "gn:asciiname":"Lipowe Pole Skarbowe",
+    "gn:country_code":"PL",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695695,
+    "gn:latitude":51.14535,
+    "gn:longitude":20.88977,
+    "gn:modification_date":"2017-09-27",
+    "gn:name":"Lipowe Pole Skarbowe",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324807 (Skar\u017cysko Ko\u015bcielne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695695"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052552,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lipowe Pole Skarbowe",
     "wof:parent_id":1125324807,
     "wof:placetype":"locality",

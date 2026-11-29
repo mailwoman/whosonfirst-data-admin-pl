@@ -9,6 +9,19 @@
     "geom:bbox":"16.72873,50.54228,16.72873,50.54228",
     "geom:latitude":50.54228,
     "geom:longitude":16.72873,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0224",
+    "gn:asciiname":"Hartha",
+    "gn:country_code":"PL",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405857,
+    "gn:latitude":50.54228,
+    "gn:longitude":16.72873,
+    "gn:modification_date":"2025-07-10",
+    "gn:name":"Hartha",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125391397 (Gmina Bardo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405857: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405857"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053642,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Hartha",
     "wof:parent_id":1125391397,
     "wof:placetype":"locality",

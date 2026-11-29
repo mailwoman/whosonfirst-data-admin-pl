@@ -9,6 +9,19 @@
     "geom:bbox":"17.63836,52.8016,17.63836,52.8016",
     "geom:latitude":52.8016,
     "geom:longitude":17.63836,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0419",
+    "gn:asciiname":"Kaczkowko",
+    "gn:country_code":"PL",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12036253,
+    "gn:latitude":52.8016,
+    "gn:longitude":17.63836,
+    "gn:modification_date":"2019-04-06",
+    "gn:name":"Kaczk\u00f3wko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304149 (Gmina \u017bnin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12036253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12036253"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053144,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kaczk\u00f3wko",
     "wof:parent_id":1125304149,
     "wof:placetype":"locality",

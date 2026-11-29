@@ -9,6 +9,19 @@
     "geom:bbox":"22.26534,50.93864,22.26534,50.93864",
     "geom:latitude":50.93864,
     "geom:longitude":22.26534,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0607",
+    "gn:asciiname":"Lasy",
+    "gn:country_code":"PL",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703945,
+    "gn:latitude":50.93864,
+    "gn:longitude":22.26534,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Lasy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752259 (Gmina Kra\u015bnik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703945"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052870,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lasy",
     "wof:parent_id":1477752259,
     "wof:placetype":"locality",

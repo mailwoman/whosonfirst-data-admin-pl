@@ -9,7 +9,20 @@
     "geom:bbox":"19.06694,49.93272,19.06694,49.93272",
     "geom:latitude":49.93272,
     "geom:longitude":19.06694,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"2402",
+    "gn:asciiname":"Bestwinka",
+    "gn:country_code":"PL",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3103655,
+    "gn:latitude":49.93272,
+    "gn:longitude":19.06694,
+    "gn:modification_date":"2010-09-06",
+    "gn:name":"Bestwinka",
     "gn:population":1541,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752101 (Bestwina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3103655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3103655"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895052278,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bestwinka",
     "wof:parent_id":1477752101,
     "wof:placetype":"locality",

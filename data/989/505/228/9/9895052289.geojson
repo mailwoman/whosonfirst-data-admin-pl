@@ -9,6 +9,19 @@
     "geom:bbox":"18.82121,53.01489,18.82121,53.01489",
     "geom:latitude":53.01489,
     "geom:longitude":18.82121,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0415",
+    "gn:asciiname":"Glogowo",
+    "gn:country_code":"PL",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694553,
+    "gn:latitude":53.01489,
+    "gn:longitude":18.82121,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"G\u0142ogowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125290563 (Obrowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694553: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694553"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052289,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u0142ogowo",
     "wof:parent_id":1125290563,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"21.12173,52.5211,21.12173,52.5211",
     "geom:latitude":52.5211,
     "geom:longitude":21.12173,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1408",
+    "gn:asciiname":"Kania Nowa",
+    "gn:country_code":"PL",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694765,
+    "gn:latitude":52.5211,
+    "gn:longitude":21.12173,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Kania Nowa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125282391 (Gmina Serock), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694765: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694765"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052335,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kania Nowa",
     "wof:parent_id":1125282391,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.91508,51.48721,16.91508,51.48721",
     "geom:latitude":51.48721,
     "geom:longitude":16.91508,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Zmigrodek",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695108,
+    "gn:latitude":51.48721,
+    "gn:longitude":16.91508,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"\u017bmigr\u00f3dek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125376439 (Gmina \u017bmigr\u00f3d), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695108: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695108"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052454,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u017bmigr\u00f3dek",
     "wof:parent_id":1125376439,
     "wof:placetype":"locality",

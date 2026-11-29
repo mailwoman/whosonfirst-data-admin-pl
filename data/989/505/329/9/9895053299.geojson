@@ -9,6 +9,19 @@
     "geom:bbox":"16.16531,53.95346,16.16531,53.95346",
     "geom:latitude":53.95346,
     "geom:longitude":16.16531,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3201",
+    "gn:asciiname":"Modrolas",
+    "gn:country_code":"PL",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909156,
+    "gn:latitude":53.95346,
+    "gn:longitude":16.16531,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Modrolas",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125290341 (Gmina Tychowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909156: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909156"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053299,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Modrolas",
     "wof:parent_id":1125290341,
     "wof:placetype":"locality",

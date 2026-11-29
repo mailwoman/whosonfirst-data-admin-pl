@@ -9,6 +9,19 @@
     "geom:bbox":"16.81469,50.2876,16.81469,50.2876",
     "geom:latitude":50.2876,
     "geom:longitude":16.81469,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0208",
+    "gn:asciiname":"Rogozka",
+    "gn:country_code":"PL",
+    "gn:dem":710,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448337,
+    "gn:latitude":50.2876,
+    "gn:longitude":16.81469,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Rog\u00f3\u017cka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125356757 (Gmina Stronie \u015al\u0105skie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448337: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448337"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053674,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rog\u00f3\u017cka",
     "wof:parent_id":1125356757,
     "wof:placetype":"locality",

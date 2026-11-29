@@ -9,6 +9,19 @@
     "geom:bbox":"16.19378,53.61234,16.19378,53.61234",
     "geom:latitude":53.61234,
     "geom:longitude":16.19378,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3203",
+    "gn:asciiname":"Drahimek",
+    "gn:country_code":"PL",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118911,
+    "gn:latitude":53.61234,
+    "gn:longitude":16.19378,
+    "gn:modification_date":"2024-11-14",
+    "gn:name":"Drahimek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752315 (Gmina Czaplinek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118911: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118911"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053368,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Drahimek",
     "wof:parent_id":1477752315,
     "wof:placetype":"locality",

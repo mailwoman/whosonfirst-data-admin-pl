@@ -9,6 +9,19 @@
     "geom:bbox":"22.41365,51.03003,22.41365,51.03003",
     "geom:latitude":51.03003,
     "geom:longitude":22.41365,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0609",
+    "gn:asciiname":"Kolonia Kielczewice Dolne",
+    "gn:country_code":"PL",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703535,
+    "gn:latitude":51.03003,
+    "gn:longitude":22.41365,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Kolonia Kie\u0142czewice Dolne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752293 (Strzy\u017cewice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703535"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052786,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kolonia Kie\u0142czewice Dolne",
     "wof:parent_id":1477752293,
     "wof:placetype":"locality",

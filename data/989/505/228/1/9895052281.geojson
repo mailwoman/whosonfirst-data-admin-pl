@@ -9,6 +9,19 @@
     "geom:bbox":"19.44348,51.72243,19.44348,51.72243",
     "geom:latitude":51.72243,
     "geom:longitude":19.44348,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1061",
+    "gn:asciiname":"Nad Nerem",
+    "gn:country_code":"PL",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8426295,
+    "gn:latitude":51.72243,
+    "gn:longitude":19.44348,
+    "gn:modification_date":"2012-11-27",
+    "gn:name":"Nad Nerem",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125329169 (Gmina \u0141\u00f3d\u017a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8426295: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8426295"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052281,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nad Nerem",
     "wof:parent_id":1125329169,
     "wof:placetype":"locality",

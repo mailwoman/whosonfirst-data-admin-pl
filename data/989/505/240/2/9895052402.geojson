@@ -9,6 +9,19 @@
     "geom:bbox":"19.98615,53.19282,19.98615,53.19282",
     "geom:latitude":53.19282,
     "geom:longitude":19.98615,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2803",
+    "gn:asciiname":"Stare Dlutowo",
+    "gn:country_code":"PL",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694919,
+    "gn:latitude":53.19282,
+    "gn:longitude":19.98615,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Stare D\u0142utowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125291929 (Gmina Lidzbark), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694919"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052402,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stare D\u0142utowo",
     "wof:parent_id":1125291929,
     "wof:placetype":"locality",

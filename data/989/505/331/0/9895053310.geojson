@@ -9,6 +9,19 @@
     "geom:bbox":"16.64856,54.01615,16.64856,54.01615",
     "geom:latitude":54.01615,
     "geom:longitude":16.64856,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3209",
+    "gn:asciiname":"Gorawino",
+    "gn:country_code":"PL",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909174,
+    "gn:latitude":54.01615,
+    "gn:longitude":16.64856,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"G\u00f3rawino",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125311327 (Gmina Bobolice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909174"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053310,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u00f3rawino",
     "wof:parent_id":1125311327,
     "wof:placetype":"locality",

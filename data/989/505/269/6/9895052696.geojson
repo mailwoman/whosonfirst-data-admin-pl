@@ -9,6 +9,19 @@
     "geom:bbox":"17.60516,53.71175,17.60516,53.71175",
     "geom:latitude":53.71175,
     "geom:longitude":17.60516,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2202",
+    "gn:asciiname":"Klawkowo",
+    "gn:country_code":"PL",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696155,
+    "gn:latitude":53.71175,
+    "gn:longitude":17.60516,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Klawkowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125312149 (Gmina Chojnice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696155"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052696,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Klawkowo",
     "wof:parent_id":1125312149,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.02502,51.14054,16.02502,51.14054",
     "geom:latitude":51.14054,
     "geom:longitude":16.02502,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0226",
+    "gn:asciiname":"Rzymowka",
+    "gn:country_code":"PL",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286599,
+    "gn:latitude":51.14054,
+    "gn:longitude":16.02502,
+    "gn:modification_date":"2025-04-10",
+    "gn:name":"Rzym\u00f3wka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125401137 (Gmina Z\u0142otoryja), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286599: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286599"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053466,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rzym\u00f3wka",
     "wof:parent_id":1125401137,
     "wof:placetype":"locality",

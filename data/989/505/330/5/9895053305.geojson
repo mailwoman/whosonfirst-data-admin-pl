@@ -9,6 +9,19 @@
     "geom:bbox":"19.30221,53.93016,19.30221,53.93016",
     "geom:latitude":53.93016,
     "geom:longitude":19.30221,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2216",
+    "gn:asciiname":"Litewki",
+    "gn:country_code":"PL",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909167,
+    "gn:latitude":53.93016,
+    "gn:longitude":19.30221,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Litewki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751191 (Gmina Dzierzgo\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909167"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053305,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Litewki",
     "wof:parent_id":1477751191,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.24951,51.2003,16.24951,51.2003",
     "geom:latitude":51.2003,
     "geom:longitude":16.24951,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0209",
+    "gn:asciiname":"Ziemnice",
+    "gn:country_code":"PL",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703936,
+    "gn:latitude":51.2003,
+    "gn:longitude":16.24951,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Ziemnice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752451 (Kunice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703936: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703936"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052861,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ziemnice",
     "wof:parent_id":1477752451,
     "wof:placetype":"locality",

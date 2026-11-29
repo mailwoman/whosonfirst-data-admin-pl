@@ -9,6 +9,19 @@
     "geom:bbox":"19.45106,54.16823,19.45106,54.16823",
     "geom:latitude":54.16823,
     "geom:longitude":19.45106,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2861",
+    "gn:asciiname":"Elblag-Debica",
+    "gn:country_code":"PL",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13237081,
+    "gn:latitude":54.16823,
+    "gn:longitude":19.45106,
+    "gn:modification_date":"2025-03-10",
+    "gn:name":"Elbl\u0105g-D\u0119bica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125294901 (Gmina Elbl\u0105g), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13237081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13237081"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053396,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Elbl\u0105g-D\u0119bica",
     "wof:parent_id":1125294901,
     "wof:placetype":"locality",

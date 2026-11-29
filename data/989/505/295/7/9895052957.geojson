@@ -9,6 +9,19 @@
     "geom:bbox":"14.93935,52.65691,14.93935,52.65691",
     "geom:latitude":52.65691,
     "geom:longitude":14.93935,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"Bialczyk",
+    "gn:country_code":"PL",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704160,
+    "gn:latitude":52.65691,
+    "gn:longitude":14.93935,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Bia\u0142czyk",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125297473 (Gmina Witnica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704160"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052957,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bia\u0142czyk",
     "wof:parent_id":1125297473,
     "wof:placetype":"locality",

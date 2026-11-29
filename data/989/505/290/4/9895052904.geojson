@@ -9,6 +9,19 @@
     "geom:bbox":"19.68175,52.81672,19.68175,52.81672",
     "geom:latitude":52.81672,
     "geom:longitude":19.68175,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1427",
+    "gn:asciiname":"Gorzewo",
+    "gn:country_code":"PL",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704001,
+    "gn:latitude":52.81672,
+    "gn:longitude":19.68175,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Gorzewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125306739 (Gmina Sierpc), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704001"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052904,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gorzewo",
     "wof:parent_id":1125306739,
     "wof:placetype":"locality",

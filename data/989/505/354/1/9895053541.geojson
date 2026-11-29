@@ -9,6 +9,19 @@
     "geom:bbox":"16.99431,51.18313,16.99431,51.18313",
     "geom:latitude":51.18313,
     "geom:longitude":16.99431,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0264",
+    "gn:asciiname":"Weidenhof",
+    "gn:country_code":"PL",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308913,
+    "gn:latitude":51.18313,
+    "gn:longitude":16.99431,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Weidenhof",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125280577 (Wroc\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308913: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308913"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053541,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Weidenhof",
     "wof:parent_id":1125280577,
     "wof:placetype":"locality",

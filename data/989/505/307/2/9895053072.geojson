@@ -9,6 +9,19 @@
     "geom:bbox":"16.49267,51.50892,16.49267,51.50892",
     "geom:latitude":51.50892,
     "geom:longitude":16.49267,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Smolne",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952240,
+    "gn:latitude":51.50892,
+    "gn:longitude":16.49267,
+    "gn:modification_date":"2018-09-27",
+    "gn:name":"Smolne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125393637 (Jemielno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952240: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952240"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053072,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Smolne",
     "wof:parent_id":1125393637,
     "wof:placetype":"locality",

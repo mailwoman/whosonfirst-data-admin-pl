@@ -9,6 +9,19 @@
     "geom:bbox":"16.15427,51.6394,16.15427,51.6394",
     "geom:latitude":51.6394,
     "geom:longitude":16.15427,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Bytnik",
+    "gn:country_code":"PL",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952168,
+    "gn:latitude":51.6394,
+    "gn:longitude":16.15427,
+    "gn:modification_date":"2018-09-26",
+    "gn:name":"Bytnik",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751353 (Gmina G\u0142og\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952168: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952168"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053055,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bytnik",
     "wof:parent_id":1477751353,
     "wof:placetype":"locality",

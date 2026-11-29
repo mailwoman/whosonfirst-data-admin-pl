@@ -9,6 +9,19 @@
     "geom:bbox":"18.1029,52.83675,18.1029,52.83675",
     "geom:latitude":52.83675,
     "geom:longitude":18.1029,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Lacko",
+    "gn:country_code":"PL",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173198,
+    "gn:latitude":52.83675,
+    "gn:longitude":18.1029,
+    "gn:modification_date":"2020-07-10",
+    "gn:name":"\u0141\u0105cko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125291857 (Gmina Pako\u015b\u0107), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173198: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173198"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053191,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141\u0105cko",
     "wof:parent_id":1125291857,
     "wof:placetype":"locality",

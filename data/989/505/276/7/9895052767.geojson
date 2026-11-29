@@ -9,6 +9,19 @@
     "geom:bbox":"21.82953,50.60075,21.82953,50.60075",
     "geom:latitude":50.60075,
     "geom:longitude":21.82953,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1820",
+    "gn:asciiname":"Poreby Furmanskie",
+    "gn:country_code":"PL",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703516,
+    "gn:latitude":50.60075,
+    "gn:longitude":21.82953,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Por\u0119by Furma\u0144skie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125365451 (Gr\u0119b\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703516: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703516"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052767,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Por\u0119by Furma\u0144skie",
     "wof:parent_id":1125365451,
     "wof:placetype":"locality",

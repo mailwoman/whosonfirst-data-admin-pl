@@ -9,6 +9,19 @@
     "geom:bbox":"19.013,52.52975,19.013,52.52975",
     "geom:latitude":52.52975,
     "geom:longitude":19.013,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0418",
+    "gn:asciiname":"Pustki Smilowskie",
+    "gn:country_code":"PL",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12402349,
+    "gn:latitude":52.52975,
+    "gn:longitude":19.013,
+    "gn:modification_date":"2022-01-13",
+    "gn:name":"Pustki \u015ami\u0142owskie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288969 (Choce\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12402349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12402349"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053236,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Pustki \u015ami\u0142owskie",
     "wof:parent_id":1125288969,
     "wof:placetype":"locality",

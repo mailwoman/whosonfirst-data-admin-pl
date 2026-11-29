@@ -9,6 +9,19 @@
     "geom:bbox":"23.2384,50.68868,23.2384,50.68868",
     "geom:latitude":50.68868,
     "geom:longitude":23.2384,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Skokowka",
+    "gn:country_code":"PL",
+    "gn:dem":215,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694792,
+    "gn:latitude":50.68868,
+    "gn:longitude":23.2384,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Skok\u00f3wka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752855 (Gmina Zamo\u015b\u0107), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694792: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694792"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052357,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Skok\u00f3wka",
     "wof:parent_id":1477752855,
     "wof:placetype":"locality",

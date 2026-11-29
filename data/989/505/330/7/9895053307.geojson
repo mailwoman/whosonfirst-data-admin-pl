@@ -9,6 +9,19 @@
     "geom:bbox":"15.72933,54.04992,15.72933,54.04992",
     "geom:latitude":54.04992,
     "geom:longitude":15.72933,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3208",
+    "gn:asciiname":"Poblocie Male",
+    "gn:country_code":"PL",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909169,
+    "gn:latitude":54.04992,
+    "gn:longitude":15.72933,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Pob\u0142ocie Ma\u0142e",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125365435 (Gmina Go\u015bcino), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909169: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909169"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053307,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Pob\u0142ocie Ma\u0142e",
     "wof:parent_id":1125365435,
     "wof:placetype":"locality",

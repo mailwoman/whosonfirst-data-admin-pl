@@ -9,6 +9,19 @@
     "geom:bbox":"18.57074,52.09235,18.57074,52.09235",
     "geom:latitude":52.09235,
     "geom:longitude":18.57074,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3027",
+    "gn:asciiname":"Brudzyn",
+    "gn:country_code":"PL",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3102501,
+    "gn:latitude":52.09235,
+    "gn:longitude":18.57074,
+    "gn:modification_date":"2015-09-05",
+    "gn:name":"Brudzyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125364627 (Brudzew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3102501: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3102501"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052276,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brudzyn",
     "wof:parent_id":1125364627,
     "wof:placetype":"locality",

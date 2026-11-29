@@ -9,6 +9,19 @@
     "geom:bbox":"16.4751,52.9216,16.4751,52.9216",
     "geom:latitude":52.9216,
     "geom:longitude":16.4751,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3002",
+    "gn:asciiname":"Bukowiec",
+    "gn:country_code":"PL",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13285553,
+    "gn:latitude":52.9216,
+    "gn:longitude":16.4751,
+    "gn:modification_date":"2025-04-03",
+    "gn:name":"Bukowiec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752837 (Gmina Czarnk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13285553: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13285553"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053445,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bukowiec",
     "wof:parent_id":1477752837,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"21.92579,50.04788,21.92579,50.04788",
     "geom:latitude":50.04788,
     "geom:longitude":21.92579,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1863",
+    "gn:asciiname":"Przybyszowka",
+    "gn:country_code":"PL",
+    "gn:dem":227,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":761085,
+    "gn:latitude":50.04788,
+    "gn:longitude":21.92579,
+    "gn:modification_date":"2010-11-28",
+    "gn:name":"Przybysz\u00f3wka",
     "gn:population":2000,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125389309 (Rzesz\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 761085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/761085"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895052238,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Przybysz\u00f3wka",
     "wof:parent_id":1125389309,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.35104,51.74155,17.35104,51.74155",
     "geom:latitude":51.74155,
     "geom:longitude":17.35104,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3012",
+    "gn:asciiname":"Starygrod",
+    "gn:country_code":"PL",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12172921,
+    "gn:latitude":51.74155,
+    "gn:longitude":17.35104,
+    "gn:modification_date":"2020-06-25",
+    "gn:name":"Starygr\u00f3d",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125303249 (Gmina Kobylin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12172921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12172921"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053177,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Starygr\u00f3d",
     "wof:parent_id":1125303249,
     "wof:placetype":"locality",

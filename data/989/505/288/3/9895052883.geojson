@@ -9,6 +9,19 @@
     "geom:bbox":"17.01396,50.57024,17.01396,50.57024",
     "geom:latitude":50.57024,
     "geom:longitude":17.01396,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0224",
+    "gn:asciiname":"Biernacice",
+    "gn:country_code":"PL",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703959,
+    "gn:latitude":50.57024,
+    "gn:longitude":17.01396,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Biernacice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289801 (Gmina Zi\u0119bice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703959: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703959"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052883,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Biernacice",
     "wof:parent_id":1125289801,
     "wof:placetype":"locality",

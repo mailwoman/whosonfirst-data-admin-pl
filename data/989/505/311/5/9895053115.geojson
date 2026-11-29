@@ -9,6 +9,19 @@
     "geom:bbox":"16.1496,51.56939,16.1496,51.56939",
     "geom:latitude":51.56939,
     "geom:longitude":16.1496,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Swinino",
+    "gn:country_code":"PL",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978159,
+    "gn:latitude":51.56939,
+    "gn:longitude":16.1496,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"\u015awinino",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751825 (Gr\u0119bocice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978159"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053115,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u015awinino",
     "wof:parent_id":1477751825,
     "wof:placetype":"locality",

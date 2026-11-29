@@ -9,6 +9,19 @@
     "geom:bbox":"19.305,52.22491,19.305,52.22491",
     "geom:latitude":52.22491,
     "geom:longitude":19.305,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1002",
+    "gn:asciiname":"Wozniakow",
+    "gn:country_code":"PL",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695415,
+    "gn:latitude":52.22491,
+    "gn:longitude":19.305,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Wo\u017aniak\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304941 (Gmina Kutno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695415: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695415"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052500,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wo\u017aniak\u00f3w",
     "wof:parent_id":1125304941,
     "wof:placetype":"locality",

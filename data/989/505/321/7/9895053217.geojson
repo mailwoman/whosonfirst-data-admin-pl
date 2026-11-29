@@ -9,6 +9,19 @@
     "geom:bbox":"16.86656,51.869,16.86656,51.869",
     "geom:latitude":51.869,
     "geom:longitude":16.86656,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3013",
+    "gn:asciiname":"Brylewo",
+    "gn:country_code":"PL",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175926,
+    "gn:latitude":51.869,
+    "gn:longitude":16.86656,
+    "gn:modification_date":"2020-07-27",
+    "gn:name":"Brylewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288787 (Krzemieniewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175926: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175926"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053217,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brylewo",
     "wof:parent_id":1125288787,
     "wof:placetype":"locality",

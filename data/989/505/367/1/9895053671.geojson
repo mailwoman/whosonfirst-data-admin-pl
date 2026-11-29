@@ -9,6 +9,19 @@
     "geom:bbox":"16.70972,50.19237,16.70972,50.19237",
     "geom:latitude":50.19237,
     "geom:longitude":16.70972,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0208",
+    "gn:asciiname":"Gajnik",
+    "gn:country_code":"PL",
+    "gn:dem":470,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448334,
+    "gn:latitude":50.19237,
+    "gn:longitude":16.70972,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Gajnik",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125343267 (Gmina Mi\u0119dzylesie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448334"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053671,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gajnik",
     "wof:parent_id":1125343267,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.49117,51.48186,16.49117,51.48186",
     "geom:latitude":51.48186,
     "geom:longitude":16.49117,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0222",
+    "gn:asciiname":"Dabie",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952473,
+    "gn:latitude":51.48186,
+    "gn:longitude":16.49117,
+    "gn:modification_date":"2018-09-28",
+    "gn:name":"D\u0105bie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751219 (Wi\u0144sko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952473"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053075,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0105bie",
     "wof:parent_id":1477751219,
     "wof:placetype":"locality",

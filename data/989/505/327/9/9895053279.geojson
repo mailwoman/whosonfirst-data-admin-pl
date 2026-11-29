@@ -9,6 +9,19 @@
     "geom:bbox":"18.1682,54.79693,18.1682,54.79693",
     "geom:latitude":54.79693,
     "geom:longitude":18.1682,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2211",
+    "gn:asciiname":"Parszczyce",
+    "gn:country_code":"PL",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12624901,
+    "gn:latitude":54.79693,
+    "gn:longitude":18.1682,
+    "gn:modification_date":"2023-10-23",
+    "gn:name":"Parszczyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125417989 (Krokowa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12624901: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12624901"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053279,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Parszczyce",
     "wof:parent_id":1125417989,
     "wof:placetype":"locality",

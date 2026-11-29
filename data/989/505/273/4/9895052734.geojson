@@ -9,6 +9,19 @@
     "geom:bbox":"23.46251,51.66393,23.46251,51.66393",
     "geom:latitude":51.66393,
     "geom:longitude":23.46251,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0619",
+    "gn:asciiname":"Zaswiatycze",
+    "gn:country_code":"PL",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696381,
+    "gn:latitude":51.66393,
+    "gn:longitude":23.46251,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Za\u015bwiatycze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751161 (Hanna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696381"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052734,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Za\u015bwiatycze",
     "wof:parent_id":1477751161,
     "wof:placetype":"locality",

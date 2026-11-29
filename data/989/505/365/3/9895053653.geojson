@@ -9,6 +9,19 @@
     "geom:bbox":"17.08305,50.68946,17.08305,50.68946",
     "geom:latitude":50.68946,
     "geom:longitude":17.08305,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0217",
+    "gn:asciiname":"Dobroszow",
+    "gn:country_code":"PL",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408353,
+    "gn:latitude":50.68946,
+    "gn:longitude":17.08305,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Dobrosz\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752559 (Przeworno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408353: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408353"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053653,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dobrosz\u00f3w",
     "wof:parent_id":1477752559,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.48897,50.68673,17.48897,50.68673",
     "geom:latitude":50.68673,
     "geom:longitude":17.48897,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1601",
+    "gn:asciiname":"Glebocko",
+    "gn:country_code":"PL",
+    "gn:dem":158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13412328,
+    "gn:latitude":50.68673,
+    "gn:longitude":17.48897,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"G\u0142\u0119bocko",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372189 (Gmina Grodk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13412328: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13412328"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053655,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u0142\u0119bocko",
     "wof:parent_id":1125372189,
     "wof:placetype":"locality",

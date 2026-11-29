@@ -9,6 +9,19 @@
     "geom:bbox":"16.60584,50.64573,16.60584,50.64573",
     "geom:latitude":50.64573,
     "geom:longitude":16.60584,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0202",
+    "gn:asciiname":"Neu Bielau",
+    "gn:country_code":"PL",
+    "gn:dem":421,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405859,
+    "gn:latitude":50.64573,
+    "gn:longitude":16.60584,
+    "gn:modification_date":"2025-07-10",
+    "gn:name":"Neu Bielau",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752887 (Gmina Dzier\u017coni\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405859"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053644,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Neu Bielau",
     "wof:parent_id":1477752887,
     "wof:placetype":"locality",

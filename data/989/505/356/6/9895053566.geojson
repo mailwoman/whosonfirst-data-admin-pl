@@ -9,6 +9,19 @@
     "geom:bbox":"16.80545,51.4001,16.80545,51.4001",
     "geom:latitude":51.4001,
     "geom:longitude":16.80545,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Ligota Strupinska",
+    "gn:country_code":"PL",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353295,
+    "gn:latitude":51.4001,
+    "gn:longitude":16.80545,
+    "gn:modification_date":"2025-05-22",
+    "gn:name":"Ligota Strupi\u0144ska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125379093 (Gmina Prusice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353295: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353295"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053566,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ligota Strupi\u0144ska",
     "wof:parent_id":1125379093,
     "wof:placetype":"locality",

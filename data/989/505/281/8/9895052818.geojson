@@ -9,6 +9,19 @@
     "geom:bbox":"17.94788,51.28162,17.94788,51.28162",
     "geom:latitude":51.28162,
     "geom:longitude":17.94788,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3008",
+    "gn:asciiname":"Chojecin-Szum",
+    "gn:country_code":"PL",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703684,
+    "gn:latitude":51.28162,
+    "gn:longitude":17.94788,
+    "gn:modification_date":"2017-09-26",
+    "gn:name":"Choj\u0119cin-Szum",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125302257 (Bralin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703684: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703684"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052818,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Choj\u0119cin-Szum",
     "wof:parent_id":1125302257,
     "wof:placetype":"locality",

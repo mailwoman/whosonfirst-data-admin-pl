@@ -9,6 +9,19 @@
     "geom:bbox":"17.3785,52.0091,17.3785,52.0091",
     "geom:latitude":52.0091,
     "geom:longitude":17.3785,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3006",
+    "gn:asciiname":"Bielejewo",
+    "gn:country_code":"PL",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12149361,
+    "gn:latitude":52.0091,
+    "gn:longitude":17.3785,
+    "gn:modification_date":"2020-04-09",
+    "gn:name":"Bielejewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752719 (Gmina Jaraczewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12149361: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12149361"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053163,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bielejewo",
     "wof:parent_id":1477752719,
     "wof:placetype":"locality",

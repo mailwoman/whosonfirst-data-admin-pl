@@ -9,6 +9,19 @@
     "geom:bbox":"20.80528,52.03118,20.80528,52.03118",
     "geom:latitude":52.03118,
     "geom:longitude":20.80528,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1421",
+    "gn:asciiname":"Wola Krakowianska",
+    "gn:country_code":"PL",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13192726,
+    "gn:latitude":52.03118,
+    "gn:longitude":20.80528,
+    "gn:modification_date":"2025-02-13",
+    "gn:name":"Wola Krakowia\u0144ska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125347727 (Nadarzyn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13192726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13192726"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053384,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Krakowia\u0144ska",
     "wof:parent_id":1125347727,
     "wof:placetype":"locality",

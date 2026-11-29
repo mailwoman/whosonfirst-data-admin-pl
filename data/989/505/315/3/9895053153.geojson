@@ -9,6 +9,19 @@
     "geom:bbox":"20.29498,52.36047,20.29498,52.36047",
     "geom:latitude":52.36047,
     "geom:longitude":20.29498,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1428",
+    "gn:asciiname":"Wilcze Sladowskie",
+    "gn:country_code":"PL",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12104250,
+    "gn:latitude":52.36047,
+    "gn:longitude":20.29498,
+    "gn:modification_date":"2019-11-13",
+    "gn:name":"Wilcze \u015aladowskie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125302089 (Broch\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12104250: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12104250"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053153,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wilcze \u015aladowskie",
     "wof:parent_id":1125302089,
     "wof:placetype":"locality",

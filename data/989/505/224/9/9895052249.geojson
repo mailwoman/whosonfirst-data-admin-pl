@@ -9,6 +9,19 @@
     "geom:bbox":"20.01881,50.11287,20.01881,50.11287",
     "geom:latitude":50.11287,
     "geom:longitude":20.01881,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1206",
+    "gn:asciiname":"Batowice",
+    "gn:country_code":"PL",
+    "gn:dem":240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":776309,
+    "gn:latitude":50.11287,
+    "gn:longitude":20.01881,
+    "gn:modification_date":"2010-09-10",
+    "gn:name":"Batowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125366317 (Zielonki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 776309: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/776309"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052249,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Batowice",
     "wof:parent_id":1125366317,
     "wof:placetype":"locality",

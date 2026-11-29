@@ -9,6 +9,19 @@
     "geom:bbox":"20.09301,51.62089,20.09301,51.62089",
     "geom:latitude":51.62089,
     "geom:longitude":20.09301,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1016",
+    "gn:asciiname":"Nowy Olszowiec",
+    "gn:country_code":"PL",
+    "gn:dem":182,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704227,
+    "gn:latitude":51.62089,
+    "gn:longitude":20.09301,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Nowy Olszowiec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375689 (Lubochnia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704227: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704227"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053002,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowy Olszowiec",
     "wof:parent_id":1125375689,
     "wof:placetype":"locality",

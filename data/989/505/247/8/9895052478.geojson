@@ -9,6 +9,19 @@
     "geom:bbox":"15.56385,51.03778,15.56385,51.03778",
     "geom:latitude":51.03778,
     "geom:longitude":15.56385,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0212",
+    "gn:asciiname":"Plawna Gorna",
+    "gn:country_code":"PL",
+    "gn:dem":346,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695183,
+    "gn:latitude":51.03778,
+    "gn:longitude":15.56385,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"P\u0142awna G\u00f3rna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125302171 (Gmina Lubomierz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695183: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695183"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052478,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u0142awna G\u00f3rna",
     "wof:parent_id":1125302171,
     "wof:placetype":"locality",

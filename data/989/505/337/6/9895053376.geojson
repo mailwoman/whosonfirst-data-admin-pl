@@ -9,6 +9,19 @@
     "geom:bbox":"18.78034,53.66998,18.78034,53.66998",
     "geom:latitude":53.66998,
     "geom:longitude":18.78034,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2207",
+    "gn:asciiname":"Wisliny",
+    "gn:country_code":"PL",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118920,
+    "gn:latitude":53.66998,
+    "gn:longitude":18.78034,
+    "gn:modification_date":"2024-11-14",
+    "gn:name":"Wi\u015bliny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752671 (Sadlinki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118920: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118920"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053376,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wi\u015bliny",
     "wof:parent_id":1477752671,
     "wof:placetype":"locality",

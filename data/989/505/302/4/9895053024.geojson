@@ -9,6 +9,19 @@
     "geom:bbox":"17.83034,51.70177,17.83034,51.70177",
     "geom:latitude":51.70177,
     "geom:longitude":17.83034,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3017",
+    "gn:asciiname":"Michalkow",
+    "gn:country_code":"PL",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746480,
+    "gn:latitude":51.70177,
+    "gn:longitude":17.83034,
+    "gn:modification_date":"2017-10-13",
+    "gn:name":"Micha\u0142k\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125409171 (Gmina Ostr\u00f3w Wielkopolski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746480: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746480"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053024,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Micha\u0142k\u00f3w",
     "wof:parent_id":1125409171,
     "wof:placetype":"locality",

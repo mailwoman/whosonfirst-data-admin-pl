@@ -9,6 +9,19 @@
     "geom:bbox":"16.7336,51.40023,16.7336,51.40023",
     "geom:latitude":51.40023,
     "geom:longitude":16.7336,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0222",
+    "gn:asciiname":"Warzegowo",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353293,
+    "gn:latitude":51.40023,
+    "gn:longitude":16.7336,
+    "gn:modification_date":"2025-05-22",
+    "gn:name":"Warz\u0119gowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370457 (Gmina Wo\u0142\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353293: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353293"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053565,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Warz\u0119gowo",
     "wof:parent_id":1125370457,
     "wof:placetype":"locality",

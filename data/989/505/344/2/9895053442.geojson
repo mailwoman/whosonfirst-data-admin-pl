@@ -9,6 +9,19 @@
     "geom:bbox":"15.91278,52.82833,15.91278,52.82833",
     "geom:latitude":52.82833,
     "geom:longitude":15.91278,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3002",
+    "gn:asciiname":"Pelcza",
+    "gn:country_code":"PL",
+    "gn:dem":28,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13285044,
+    "gn:latitude":52.82833,
+    "gn:longitude":15.91278,
+    "gn:modification_date":"2025-04-03",
+    "gn:name":"Pe\u0142cza",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125286879 (Drawsko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13285044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13285044"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053442,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Pe\u0142cza",
     "wof:parent_id":1125286879,
     "wof:placetype":"locality",

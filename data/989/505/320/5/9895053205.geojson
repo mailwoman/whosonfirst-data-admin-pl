@@ -9,6 +9,19 @@
     "geom:bbox":"18.29914,52.61461,18.29914,52.61461",
     "geom:latitude":52.61461,
     "geom:longitude":18.29914,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Baranowo",
+    "gn:country_code":"PL",
+    "gn:dem":87,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175869,
+    "gn:latitude":52.61461,
+    "gn:longitude":18.29914,
+    "gn:modification_date":"2020-07-19",
+    "gn:name":"Baranowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370931 (Gmina Kruszwica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175869: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175869"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053205,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Baranowo",
     "wof:parent_id":1125370931,
     "wof:placetype":"locality",

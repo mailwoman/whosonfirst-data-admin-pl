@@ -9,6 +9,19 @@
     "geom:bbox":"15.73906,52.84129,15.73906,52.84129",
     "geom:latitude":52.84129,
     "geom:longitude":15.73906,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0806",
+    "gn:asciiname":"Gleboczek",
+    "gn:country_code":"PL",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13285864,
+    "gn:latitude":52.84129,
+    "gn:longitude":15.73906,
+    "gn:modification_date":"2025-04-04",
+    "gn:name":"G\u0142\u0119boczek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125416091 (Stare Kurowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13285864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13285864"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053448,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u0142\u0119boczek",
     "wof:parent_id":1125416091,
     "wof:placetype":"locality",

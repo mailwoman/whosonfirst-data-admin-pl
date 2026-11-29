@@ -9,6 +9,19 @@
     "geom:bbox":"17.78463,54.54842,17.78463,54.54842",
     "geom:latitude":54.54842,
     "geom:longitude":17.78463,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2208",
+    "gn:asciiname":"Mosty",
+    "gn:country_code":"PL",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703890,
+    "gn:latitude":54.54842,
+    "gn:longitude":17.78463,
+    "gn:modification_date":"2017-09-30",
+    "gn:name":"Mosty",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752805 (Gmina Nowa Wie\u015b L\u0119borska), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703890: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703890"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052850,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Mosty",
     "wof:parent_id":1477752805,
     "wof:placetype":"locality",

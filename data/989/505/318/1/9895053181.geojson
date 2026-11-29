@@ -9,6 +9,19 @@
     "geom:bbox":"18.35546,52.74874,18.35546,52.74874",
     "geom:latitude":52.74874,
     "geom:longitude":18.35546,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0407",
+    "gn:asciiname":"Dulsk",
+    "gn:country_code":"PL",
+    "gn:dem":100,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173177,
+    "gn:latitude":52.74874,
+    "gn:longitude":18.35546,
+    "gn:modification_date":"2020-07-09",
+    "gn:name":"Dulsk",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752001 (Gmina Inowroc\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173177"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053181,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dulsk",
     "wof:parent_id":1477752001,
     "wof:placetype":"locality",

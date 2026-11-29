@@ -9,6 +9,19 @@
     "geom:bbox":"18.02728,50.29965,18.02728,50.29965",
     "geom:latitude":50.29965,
     "geom:longitude":18.02728,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1603",
+    "gn:asciiname":"Urbanowice",
+    "gn:country_code":"PL",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703738,
+    "gn:latitude":50.29965,
+    "gn:longitude":18.02728,
+    "gn:modification_date":"2017-09-27",
+    "gn:name":"Urbanowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324403 (Paw\u0142owiczki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703738: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703738"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052830,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Urbanowice",
     "wof:parent_id":1125324403,
     "wof:placetype":"locality",

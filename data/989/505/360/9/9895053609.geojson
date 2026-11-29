@@ -9,6 +9,19 @@
     "geom:bbox":"17.44796,51.51694,17.44796,51.51694",
     "geom:latitude":51.51694,
     "geom:longitude":17.44796,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Henrykowice",
+    "gn:country_code":"PL",
+    "gn:dem":112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353975,
+    "gn:latitude":51.51694,
+    "gn:longitude":17.44796,
+    "gn:modification_date":"2025-06-06",
+    "gn:name":"Henrykowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125303695 (Gmina Milicz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353975: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353975"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053609,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Henrykowice",
     "wof:parent_id":1125303695,
     "wof:placetype":"locality",

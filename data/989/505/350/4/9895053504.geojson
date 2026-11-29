@@ -9,6 +9,19 @@
     "geom:bbox":"16.15977,51.705,16.15977,51.705",
     "geom:latitude":51.705,
     "geom:longitude":16.15977,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Krzekotow",
+    "gn:country_code":"PL",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308428,
+    "gn:latitude":51.705,
+    "gn:longitude":16.15977,
+    "gn:modification_date":"2025-05-02",
+    "gn:name":"Krzekot\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751353 (Gmina G\u0142og\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308428"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053504,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Krzekot\u00f3w",
     "wof:parent_id":1477751353,
     "wof:placetype":"locality",

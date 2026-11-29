@@ -9,6 +9,19 @@
     "geom:bbox":"18.17177,54.43513,18.17177,54.43513",
     "geom:latitude":54.43513,
     "geom:longitude":18.17177,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2215",
+    "gn:asciiname":"Lebienska Huta",
+    "gn:country_code":"PL",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695149,
+    "gn:latitude":54.43513,
+    "gn:longitude":18.17177,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"\u0141ebie\u0144ska Huta",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125300441 (Szemud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695149"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052476,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141ebie\u0144ska Huta",
     "wof:parent_id":1125300441,
     "wof:placetype":"locality",

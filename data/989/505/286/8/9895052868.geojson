@@ -9,6 +9,19 @@
     "geom:bbox":"22.95241,54.03853,22.95241,54.03853",
     "geom:latitude":54.03853,
     "geom:longitude":22.95241,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2012",
+    "gn:asciiname":"Plociczno-Osiedle",
+    "gn:country_code":"PL",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703943,
+    "gn:latitude":54.03853,
+    "gn:longitude":22.95241,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"P\u0142ociczno-Osiedle",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125341367 (Gmina Suwa\u0142ki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703943: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703943"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052868,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u0142ociczno-Osiedle",
     "wof:parent_id":1125341367,
     "wof:placetype":"locality",

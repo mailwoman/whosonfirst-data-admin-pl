@@ -9,6 +9,19 @@
     "geom:bbox":"15.32404,51.77448,15.32404,51.77448",
     "geom:latitude":51.77448,
     "geom:longitude":15.32404,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0809",
+    "gn:asciiname":"Dragowina",
+    "gn:country_code":"PL",
+    "gn:dem":106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696164,
+    "gn:latitude":51.77448,
+    "gn:longitude":15.32404,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Dr\u0105gowina",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350609 (Gmina Nowogr\u00f3d Bobrza\u0144ski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696164"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052705,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dr\u0105gowina",
     "wof:parent_id":1125350609,
     "wof:placetype":"locality",

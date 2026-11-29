@@ -9,6 +9,19 @@
     "geom:bbox":"14.96552,51.86558,14.96552,51.86558",
     "geom:latitude":51.86558,
     "geom:longitude":14.96552,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0811",
+    "gn:asciiname":"Tymienice",
+    "gn:country_code":"PL",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308623,
+    "gn:latitude":51.86558,
+    "gn:longitude":14.96552,
+    "gn:modification_date":"2025-05-08",
+    "gn:name":"Tymienice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125291937 (Gmina Lubsko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308623: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308623"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053512,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Tymienice",
     "wof:parent_id":1125291937,
     "wof:placetype":"locality",

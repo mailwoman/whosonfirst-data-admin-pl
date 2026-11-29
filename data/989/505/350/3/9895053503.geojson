@@ -9,6 +9,19 @@
     "geom:bbox":"16.06613,51.72278,16.06613,51.72278",
     "geom:latitude":51.72278,
     "geom:longitude":16.06613,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Moszowice",
+    "gn:country_code":"PL",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308427,
+    "gn:latitude":51.72278,
+    "gn:longitude":16.06613,
+    "gn:modification_date":"2025-05-02",
+    "gn:name":"Moszowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752067 (Kotla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308427"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053503,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Moszowice",
     "wof:parent_id":1477752067,
     "wof:placetype":"locality",

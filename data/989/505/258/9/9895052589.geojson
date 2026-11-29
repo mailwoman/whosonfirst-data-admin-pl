@@ -9,6 +9,19 @@
     "geom:bbox":"23.21051,50.64206,23.21051,50.64206",
     "geom:latitude":50.64206,
     "geom:longitude":23.21051,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Lipsko-Polesie",
+    "gn:country_code":"PL",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695733,
+    "gn:latitude":50.64206,
+    "gn:longitude":23.21051,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Lipsko-Polesie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752855 (Gmina Zamo\u015b\u0107), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695733: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695733"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052589,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lipsko-Polesie",
     "wof:parent_id":1477752855,
     "wof:placetype":"locality",

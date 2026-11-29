@@ -9,6 +9,19 @@
     "geom:bbox":"15.31546,52.70031,15.31546,52.70031",
     "geom:latitude":52.70031,
     "geom:longitude":15.31546,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"Osiedle Poznanskie",
+    "gn:country_code":"PL",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694588,
+    "gn:latitude":52.70031,
+    "gn:longitude":15.31546,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Osiedle Pozna\u0144skie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370985 (Deszczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694588: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694588"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052313,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Osiedle Pozna\u0144skie",
     "wof:parent_id":1125370985,
     "wof:placetype":"locality",

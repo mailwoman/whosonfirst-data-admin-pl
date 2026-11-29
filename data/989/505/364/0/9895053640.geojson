@@ -9,6 +9,19 @@
     "geom:bbox":"17.32863,50.49006,17.32863,50.49006",
     "geom:latitude":50.49006,
     "geom:longitude":17.32863,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1607",
+    "gn:asciiname":"Maehrengasse",
+    "gn:country_code":"PL",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405853,
+    "gn:latitude":50.49006,
+    "gn:longitude":17.32863,
+    "gn:modification_date":"2025-07-10",
+    "gn:name":"M\u00e4hrengasse",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125344861 (Gmina Nysa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405853: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405853"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053640,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"M\u00e4hrengasse",
     "wof:parent_id":1125344861,
     "wof:placetype":"locality",

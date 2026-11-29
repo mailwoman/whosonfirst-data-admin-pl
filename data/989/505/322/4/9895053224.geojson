@@ -9,6 +9,19 @@
     "geom:bbox":"20.55802,51.96386,20.55802,51.96386",
     "geom:latitude":51.96386,
     "geom:longitude":20.55802,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1438",
+    "gn:asciiname":"Badowo-Msciska",
+    "gn:country_code":"PL",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12188838,
+    "gn:latitude":51.96386,
+    "gn:longitude":20.55802,
+    "gn:modification_date":"2020-10-05",
+    "gn:name":"Badowo-M\u015bciska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371963 (Gmina Mszczon\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12188838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12188838"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053224,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Badowo-M\u015bciska",
     "wof:parent_id":1125371963,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.342,50.68295,23.342,50.68295",
     "geom:latitude":50.68295,
     "geom:longitude":23.342,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Labunki Pierwsze",
+    "gn:country_code":"PL",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694769,
+    "gn:latitude":50.68295,
+    "gn:longitude":23.342,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"\u0141abu\u0144ki Pierwsze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125397545 (\u0141abunie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694769"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052339,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141abu\u0144ki Pierwsze",
     "wof:parent_id":1125397545,
     "wof:placetype":"locality",

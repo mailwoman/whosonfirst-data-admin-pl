@@ -9,6 +9,19 @@
     "geom:bbox":"20.85051,52.25037,20.85051,52.25037",
     "geom:latitude":52.25037,
     "geom:longitude":20.85051,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1432",
+    "gn:asciiname":"Babice",
+    "gn:country_code":"PL",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":8604838,
+    "gn:latitude":52.25037,
+    "gn:longitude":20.85051,
+    "gn:modification_date":"2013-09-04",
+    "gn:name":"Babice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370853 (Stare Babice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8604838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8604838"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052282,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Babice",
     "wof:parent_id":1125370853,
     "wof:placetype":"locality",

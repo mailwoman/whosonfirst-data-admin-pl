@@ -9,6 +9,19 @@
     "geom:bbox":"18.46604,54.57435,18.46604,54.57435",
     "geom:latitude":54.57435,
     "geom:longitude":18.46604,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2211",
+    "gn:asciiname":"Suchy Dwor",
+    "gn:country_code":"PL",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694574,
+    "gn:latitude":54.57435,
+    "gn:longitude":18.46604,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Suchy Dw\u00f3r",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125332971 (Kosakowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694574"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052304,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Suchy Dw\u00f3r",
     "wof:parent_id":1125332971,
     "wof:placetype":"locality",

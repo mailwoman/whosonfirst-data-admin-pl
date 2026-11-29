@@ -9,6 +9,19 @@
     "geom:bbox":"16.07467,51.70451,16.07467,51.70451",
     "geom:latitude":51.70451,
     "geom:longitude":16.07467,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Sobczyce",
+    "gn:country_code":"PL",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696167,
+    "gn:latitude":51.70451,
+    "gn:longitude":16.07467,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Sobczyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752067 (Kotla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696167"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052708,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sobczyce",
     "wof:parent_id":1477752067,
     "wof:placetype":"locality",

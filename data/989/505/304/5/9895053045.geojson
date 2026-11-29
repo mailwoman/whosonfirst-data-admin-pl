@@ -9,6 +9,19 @@
     "geom:bbox":"16.29554,51.64912,16.29554,51.64912",
     "geom:latitude":51.64912,
     "geom:longitude":16.29554,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Wietszyce",
+    "gn:country_code":"PL",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952158,
+    "gn:latitude":51.64912,
+    "gn:longitude":16.29554,
+    "gn:modification_date":"2018-09-26",
+    "gn:name":"Wietszyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752007 (P\u0119c\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952158: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952158"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053045,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wietszyce",
     "wof:parent_id":1477752007,
     "wof:placetype":"locality",

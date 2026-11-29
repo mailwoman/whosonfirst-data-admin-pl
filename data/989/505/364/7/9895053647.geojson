@@ -9,6 +9,19 @@
     "geom:bbox":"16.47701,50.68261,16.47701,50.68261",
     "geom:latitude":50.68261,
     "geom:longitude":16.47701,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0221",
+    "gn:asciiname":"Gorzkow Stary",
+    "gn:country_code":"PL",
+    "gn:dem":985,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405901,
+    "gn:latitude":50.68261,
+    "gn:longitude":16.47701,
+    "gn:modification_date":"2025-07-11",
+    "gn:name":"Gorzk\u00f3w Stary",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125411591 (Walim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405901: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405901"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053647,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gorzk\u00f3w Stary",
     "wof:parent_id":1125411591,
     "wof:placetype":"locality",

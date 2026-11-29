@@ -9,6 +9,19 @@
     "geom:bbox":"22.74648,49.98172,22.74648,49.98172",
     "geom:latitude":49.98172,
     "geom:longitude":22.74648,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1804",
+    "gn:asciiname":"Tuczempy",
+    "gn:country_code":"PL",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":756630,
+    "gn:latitude":49.98172,
+    "gn:longitude":22.74648,
+    "gn:modification_date":"2015-09-05",
+    "gn:name":"Tuczempy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125292911 (Gmina Jaros\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 756630: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/756630"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052236,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Tuczempy",
     "wof:parent_id":1125292911,
     "wof:placetype":"locality",

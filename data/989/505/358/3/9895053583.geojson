@@ -9,6 +9,19 @@
     "geom:bbox":"16.67743,51.44856,16.67743,51.44856",
     "geom:latitude":51.44856,
     "geom:longitude":16.67743,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0222",
+    "gn:asciiname":"Rudawa",
+    "gn:country_code":"PL",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353330,
+    "gn:latitude":51.44856,
+    "gn:longitude":16.67743,
+    "gn:modification_date":"2025-05-23",
+    "gn:name":"Rudawa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751219 (Wi\u0144sko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353330"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053583,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rudawa",
     "wof:parent_id":1477751219,
     "wof:placetype":"locality",

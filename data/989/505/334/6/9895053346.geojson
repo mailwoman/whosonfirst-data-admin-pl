@@ -9,6 +9,19 @@
     "geom:bbox":"15.64572,53.24187,15.64572,53.24187",
     "geom:latitude":53.24187,
     "geom:longitude":15.64572,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3202",
+    "gn:asciiname":"Krasnik",
+    "gn:country_code":"PL",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118734,
+    "gn:latitude":53.24187,
+    "gn:longitude":15.64572,
+    "gn:modification_date":"2024-11-04",
+    "gn:name":"Kra\u015bnik",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125278485 (Gmina Recz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118734: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118734"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053346,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kra\u015bnik",
     "wof:parent_id":1125278485,
     "wof:placetype":"locality",

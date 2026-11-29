@@ -9,6 +9,19 @@
     "geom:bbox":"16.21568,51.61158,16.21568,51.61158",
     "geom:latitude":51.61158,
     "geom:longitude":16.21568,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0216",
+    "gn:asciiname":"Bucze",
+    "gn:country_code":"PL",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952152,
+    "gn:latitude":51.61158,
+    "gn:longitude":16.21568,
+    "gn:modification_date":"2018-09-26",
+    "gn:name":"Bucze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751825 (Gr\u0119bocice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952152"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053042,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bucze",
     "wof:parent_id":1477751825,
     "wof:placetype":"locality",

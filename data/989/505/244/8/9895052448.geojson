@@ -9,6 +9,19 @@
     "geom:bbox":"20.68387,52.03895,20.68387,52.03895",
     "geom:latitude":52.03895,
     "geom:longitude":20.68387,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1405",
+    "gn:asciiname":"Wycinki Osowskie",
+    "gn:country_code":"PL",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695102,
+    "gn:latitude":52.03895,
+    "gn:longitude":20.68387,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Wycinki Osowskie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125382183 (\u017babia Wola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695102"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052448,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wycinki Osowskie",
     "wof:parent_id":1125382183,
     "wof:placetype":"locality",

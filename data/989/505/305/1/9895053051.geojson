@@ -9,6 +9,19 @@
     "geom:bbox":"16.23627,51.6828,16.23627,51.6828",
     "geom:latitude":51.6828,
     "geom:longitude":16.23627,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Golkowice",
+    "gn:country_code":"PL",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952164,
+    "gn:latitude":51.6828,
+    "gn:longitude":16.23627,
+    "gn:modification_date":"2018-09-26",
+    "gn:name":"Golkowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752007 (P\u0119c\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952164"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053051,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Golkowice",
     "wof:parent_id":1477752007,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.31895,51.62361,17.31895,51.62361",
     "geom:latitude":51.62361,
     "geom:longitude":17.31895,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0213",
+    "gn:asciiname":"Guzowice",
+    "gn:country_code":"PL",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405483,
+    "gn:latitude":51.62361,
+    "gn:longitude":17.31895,
+    "gn:modification_date":"2025-06-24",
+    "gn:name":"Guzowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752641 (Cieszk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405483: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405483"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053623,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Guzowice",
     "wof:parent_id":1477752641,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.82708,53.99016,15.82708,53.99016",
     "geom:latitude":53.99016,
     "geom:longitude":15.82708,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3201",
+    "gn:asciiname":"Garnki",
+    "gn:country_code":"PL",
+    "gn:dem":25,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909151,
+    "gn:latitude":53.99016,
+    "gn:longitude":15.82708,
+    "gn:modification_date":"2024-06-28",
+    "gn:name":"Garnki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752625 (Gmina Karlino), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909151"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053297,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Garnki",
     "wof:parent_id":1477752625,
     "wof:placetype":"locality",

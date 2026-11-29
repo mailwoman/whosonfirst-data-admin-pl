@@ -9,6 +9,19 @@
     "geom:bbox":"15.46525,52.37763,15.46525,52.37763",
     "geom:latitude":52.37763,
     "geom:longitude":15.46525,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0803",
+    "gn:asciiname":"Hochwalde",
+    "gn:country_code":"PL",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264681,
+    "gn:latitude":52.37763,
+    "gn:longitude":15.46525,
+    "gn:modification_date":"2025-03-26",
+    "gn:name":"Hochwalde",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125319683 (Gmina Mi\u0119dzyrzecz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264681: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264681"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053435,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Hochwalde",
     "wof:parent_id":1125319683,
     "wof:placetype":"locality",

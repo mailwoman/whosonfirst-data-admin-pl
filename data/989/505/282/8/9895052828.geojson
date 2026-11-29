@@ -9,6 +9,19 @@
     "geom:bbox":"23.05665,53.15408,23.05665,53.15408",
     "geom:latitude":53.15408,
     "geom:longitude":23.05665,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2002",
+    "gn:asciiname":"Porosly-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703736,
+    "gn:latitude":53.15408,
+    "gn:longitude":23.05665,
+    "gn:modification_date":"2017-09-27",
+    "gn:name":"Poros\u0142y-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125290721 (Gmina Choroszcz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703736"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052828,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Poros\u0142y-Kolonia",
     "wof:parent_id":1125290721,
     "wof:placetype":"locality",

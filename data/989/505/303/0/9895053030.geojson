@@ -9,6 +9,19 @@
     "geom:bbox":"20.77699,52.14507,20.77699,52.14507",
     "geom:latitude":52.14507,
     "geom:longitude":20.77699,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1421",
+    "gn:asciiname":"Helenowek",
+    "gn:country_code":"PL",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11789610,
+    "gn:latitude":52.14507,
+    "gn:longitude":20.77699,
+    "gn:modification_date":"2017-12-22",
+    "gn:name":"Helen\u00f3wek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125314715 (Gmina Brwin\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11789610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11789610"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053030,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Helen\u00f3wek",
     "wof:parent_id":1125314715,
     "wof:placetype":"locality",

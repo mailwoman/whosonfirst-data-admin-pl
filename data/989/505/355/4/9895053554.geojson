@@ -9,6 +9,19 @@
     "geom:bbox":"16.89864,51.27185,16.89864,51.27185",
     "geom:latitude":51.27185,
     "geom:longitude":16.89864,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Sorgau",
+    "gn:country_code":"PL",
+    "gn:dem":137,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13326599,
+    "gn:latitude":51.27185,
+    "gn:longitude":16.89864,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Sorgau",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125283101 (Gmina Oborniki \u015al\u0105skie), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13326599: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13326599"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053554,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sorgau",
     "wof:parent_id":1125283101,
     "wof:placetype":"locality",

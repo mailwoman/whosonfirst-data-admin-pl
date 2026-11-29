@@ -9,6 +9,19 @@
     "geom:bbox":"20.53868,53.76556,20.53868,53.76556",
     "geom:latitude":53.76556,
     "geom:longitude":20.53868,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2814",
+    "gn:asciiname":"Ostrzeszewo",
+    "gn:country_code":"PL",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696178,
+    "gn:latitude":53.76556,
+    "gn:longitude":20.53868,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Ostrzeszewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125309701 (Purda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696178"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052719,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ostrzeszewo",
     "wof:parent_id":1125309701,
     "wof:placetype":"locality",

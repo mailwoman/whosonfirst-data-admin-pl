@@ -9,6 +9,19 @@
     "geom:bbox":"18.90635,52.21671,18.90635,52.21671",
     "geom:latitude":52.21671,
     "geom:longitude":18.90635,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3009",
+    "gn:asciiname":"Krzewata",
+    "gn:country_code":"PL",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695930,
+    "gn:latitude":52.21671,
+    "gn:longitude":18.90635,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Krzewata",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350617 (Olsz\u00f3wka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695930: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695930"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052634,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Krzewata",
     "wof:parent_id":1125350617,
     "wof:placetype":"locality",

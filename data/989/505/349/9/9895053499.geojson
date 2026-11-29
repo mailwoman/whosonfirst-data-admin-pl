@@ -9,6 +9,19 @@
     "geom:bbox":"14.99475,51.69541,14.99475,51.69541",
     "geom:latitude":51.69541,
     "geom:longitude":14.99475,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0811",
+    "gn:asciiname":"Jaryszow",
+    "gn:country_code":"PL",
+    "gn:dem":133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308411,
+    "gn:latitude":51.69541,
+    "gn:longitude":14.99475,
+    "gn:modification_date":"2025-05-02",
+    "gn:name":"Jarysz\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125379239 (Gmina Jasie\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308411"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053499,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Jarysz\u00f3w",
     "wof:parent_id":1125379239,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.31428,49.42284,20.31428,49.42284",
     "geom:latitude":49.42284,
     "geom:longitude":20.31428,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1211",
+    "gn:asciiname":"Niedzica-Zamek",
+    "gn:country_code":"PL",
+    "gn:dem":550,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696172,
+    "gn:latitude":49.42284,
+    "gn:longitude":20.31428,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Niedzica-Zamek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751375 (\u0141apsze Ni\u017cne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696172"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052713,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Niedzica-Zamek",
     "wof:parent_id":1477751375,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.09772,49.90186,20.09772,49.90186",
     "geom:latitude":49.90186,
     "geom:longitude":20.09772,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1209",
+    "gn:asciiname":"Dziekanowice",
+    "gn:country_code":"PL",
+    "gn:dem":285,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":772724,
+    "gn:latitude":49.90186,
+    "gn:longitude":20.09772,
+    "gn:modification_date":"2019-02-22",
+    "gn:name":"Dziekanowice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125283159 (Gmina Dobczyce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 772724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/772724"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052246,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dziekanowice",
     "wof:parent_id":1125283159,
     "wof:placetype":"locality",

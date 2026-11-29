@@ -9,6 +9,19 @@
     "geom:bbox":"15.0537,51.08775,15.0537,51.08775",
     "geom:latitude":51.08775,
     "geom:longitude":15.0537,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0225",
+    "gn:asciiname":"Mala Wies Dolna",
+    "gn:country_code":"PL",
+    "gn:dem":208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286592,
+    "gn:latitude":51.08775,
+    "gn:longitude":15.0537,
+    "gn:modification_date":"2025-04-10",
+    "gn:name":"Ma\u0142a Wie\u015b Dolna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752041 (Sulik\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286592: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286592"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053464,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ma\u0142a Wie\u015b Dolna",
     "wof:parent_id":1477752041,
     "wof:placetype":"locality",

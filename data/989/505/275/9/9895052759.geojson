@@ -9,6 +9,19 @@
     "geom:bbox":"18.30408,51.22635,18.30408,51.22635",
     "geom:latitude":51.22635,
     "geom:longitude":18.30408,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1018",
+    "gn:asciiname":"Radostow Pierwszy",
+    "gn:country_code":"PL",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703507,
+    "gn:latitude":51.22635,
+    "gn:longitude":18.30408,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Radost\u00f3w Pierwszy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125366303 (Czastary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703507"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052759,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Radost\u00f3w Pierwszy",
     "wof:parent_id":1125366303,
     "wof:placetype":"locality",

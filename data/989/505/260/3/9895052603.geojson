@@ -9,6 +9,19 @@
     "geom:bbox":"17.16365,51.86987,17.16365,51.86987",
     "geom:latitude":51.86987,
     "geom:longitude":17.16365,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3004",
+    "gn:asciiname":"Szelejewo Pierwsze",
+    "gn:country_code":"PL",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695887,
+    "gn:latitude":51.86987,
+    "gn:longitude":17.16365,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Szelejewo Pierwsze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288989 (Piaski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695887: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695887"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052603,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Szelejewo Pierwsze",
     "wof:parent_id":1125288989,
     "wof:placetype":"locality",

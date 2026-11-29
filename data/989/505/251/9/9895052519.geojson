@@ -9,6 +9,19 @@
     "geom:bbox":"22.8562,50.47193,22.8562,50.47193",
     "geom:latitude":50.47193,
     "geom:longitude":22.8562,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0602",
+    "gn:asciiname":"Aleksandrow Czwarty",
+    "gn:country_code":"PL",
+    "gn:dem":224,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695456,
+    "gn:latitude":50.47193,
+    "gn:longitude":22.8562,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Aleksandr\u00f3w Czwarty",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125385729 (Aleksandr\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695456: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695456"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052519,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Aleksandr\u00f3w Czwarty",
     "wof:parent_id":1125385729,
     "wof:placetype":"locality",

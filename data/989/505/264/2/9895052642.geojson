@@ -9,6 +9,19 @@
     "geom:bbox":"15.71586,51.27811,15.71586,51.27811",
     "geom:latitude":51.27811,
     "geom:longitude":15.71586,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0201",
+    "gn:asciiname":"Szczytnica",
+    "gn:country_code":"PL",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695944,
+    "gn:latitude":51.27811,
+    "gn:longitude":15.71586,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Szczytnica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752771 (Warta Boles\u0142awiecka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695944"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052642,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Szczytnica",
     "wof:parent_id":1477752771,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"17.89819,50.72858,17.89819,50.72858",
     "geom:latitude":50.72858,
     "geom:longitude":17.89819,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1609",
+    "gn:asciiname":"Czarnowasy",
+    "gn:country_code":"PL",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3101128,
+    "gn:latitude":50.72858,
+    "gn:longitude":17.89819,
+    "gn:modification_date":"2010-09-20",
+    "gn:name":"Czarnow\u0105sy",
     "gn:population":3108,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125386205 (Opole), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3101128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3101128"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895052274,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Czarnow\u0105sy",
     "wof:parent_id":1125386205,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.78523,51.87162,17.78523,51.87162",
     "geom:latitude":51.87162,
     "geom:longitude":17.78523,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3020",
+    "gn:asciiname":"Folusz",
+    "gn:country_code":"PL",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703910,
+    "gn:latitude":51.87162,
+    "gn:longitude":17.78523,
+    "gn:modification_date":"2017-09-30",
+    "gn:name":"Folusz",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752441 (Gmina Pleszew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703910"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052857,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Folusz",
     "wof:parent_id":1477752441,
     "wof:placetype":"locality",

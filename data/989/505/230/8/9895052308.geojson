@@ -9,6 +9,19 @@
     "geom:bbox":"20.02893,49.974,20.02893,49.974",
     "geom:latitude":49.974,
     "geom:longitude":20.02893,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1219",
+    "gn:asciiname":"Grabowki",
+    "gn:country_code":"PL",
+    "gn:dem":336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694579,
+    "gn:latitude":49.974,
+    "gn:longitude":20.02893,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Grab\u00f3wki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125388531 (Gmina Wieliczka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694579"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052308,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grab\u00f3wki",
     "wof:parent_id":1125388531,
     "wof:placetype":"locality",

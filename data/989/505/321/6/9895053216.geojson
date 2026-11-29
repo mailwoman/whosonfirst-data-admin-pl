@@ -9,6 +9,19 @@
     "geom:bbox":"17.35115,52.30485,17.35115,52.30485",
     "geom:latitude":52.30485,
     "geom:longitude":17.35115,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3025",
+    "gn:asciiname":"Chlapowo",
+    "gn:country_code":"PL",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12175921,
+    "gn:latitude":52.30485,
+    "gn:longitude":17.35115,
+    "gn:modification_date":"2020-07-26",
+    "gn:name":"Ch\u0142apowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125362969 (Dominowo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12175921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12175921"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053216,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ch\u0142apowo",
     "wof:parent_id":1125362969,
     "wof:placetype":"locality",

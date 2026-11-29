@@ -9,6 +9,19 @@
     "geom:bbox":"17.9749,53.38496,17.9749,53.38496",
     "geom:latitude":53.38496,
     "geom:longitude":17.9749,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0416",
+    "gn:asciiname":"Wielonek",
+    "gn:country_code":"PL",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173182,
+    "gn:latitude":53.38496,
+    "gn:longitude":17.9749,
+    "gn:modification_date":"2020-07-09",
+    "gn:name":"Wielonek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125362995 (Lubiewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173182: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173182"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053186,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wielonek",
     "wof:parent_id":1125362995,
     "wof:placetype":"locality",

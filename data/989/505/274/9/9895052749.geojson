@@ -9,6 +9,19 @@
     "geom:bbox":"16.51035,51.74438,16.51035,51.74438",
     "geom:latitude":51.74438,
     "geom:longitude":16.51035,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Witoszyce",
+    "gn:country_code":"PL",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696403,
+    "gn:latitude":51.74438,
+    "gn:longitude":16.51035,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Witoszyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125402539 (Gmina G\u00f3ra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696403: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696403"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052749,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Witoszyce",
     "wof:parent_id":1125402539,
     "wof:placetype":"locality",

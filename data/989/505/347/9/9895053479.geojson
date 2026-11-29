@@ -9,6 +9,19 @@
     "geom:bbox":"16.25889,51.30023,16.25889,51.30023",
     "geom:latitude":51.30023,
     "geom:longitude":16.25889,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Buczynka",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308071,
+    "gn:latitude":51.30023,
+    "gn:longitude":16.25889,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Buczynka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752981 (Gmina Lubin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308071"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053479,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Buczynka",
     "wof:parent_id":1477752981,
     "wof:placetype":"locality",

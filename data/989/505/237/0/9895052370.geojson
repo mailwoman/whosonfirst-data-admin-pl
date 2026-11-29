@@ -9,6 +9,19 @@
     "geom:bbox":"18.00316,53.0253,18.00316,53.0253",
     "geom:latitude":53.0253,
     "geom:longitude":18.00316,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0403",
+    "gn:asciiname":"Olimpin",
+    "gn:country_code":"PL",
+    "gn:dem":68,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694866,
+    "gn:latitude":53.0253,
+    "gn:longitude":18.00316,
+    "gn:modification_date":"2020-07-10",
+    "gn:name":"Olimpin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751991 (Nowa Wie\u015b Wielka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694866: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694866"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052370,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Olimpin",
     "wof:parent_id":1477751991,
     "wof:placetype":"locality",

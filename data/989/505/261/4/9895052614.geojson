@@ -9,6 +9,19 @@
     "geom:bbox":"18.18113,50.57242,18.18113,50.57242",
     "geom:latitude":50.57242,
     "geom:longitude":18.18113,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1611",
+    "gn:asciiname":"Ligota Czamborowa",
+    "gn:country_code":"PL",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695900,
+    "gn:latitude":50.57242,
+    "gn:longitude":18.18113,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Ligota Czamborowa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289399 (Izbicko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695900"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052614,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ligota Czamborowa",
     "wof:parent_id":1125289399,
     "wof:placetype":"locality",

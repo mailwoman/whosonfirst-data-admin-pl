@@ -9,6 +9,19 @@
     "geom:bbox":"22.24617,50.27984,22.24617,50.27984",
     "geom:latitude":50.27984,
     "geom:longitude":22.24617,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1808",
+    "gn:asciiname":"Zastawna Gora",
+    "gn:country_code":"PL",
+    "gn:dem":186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13192719,
+    "gn:latitude":50.27984,
+    "gn:longitude":22.24617,
+    "gn:modification_date":"2025-02-12",
+    "gn:name":"Zastawna G\u00f3ra",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125290797 (Gmina Nowa Sarzyna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13192719: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13192719"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053383,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zastawna G\u00f3ra",
     "wof:parent_id":1125290797,
     "wof:placetype":"locality",

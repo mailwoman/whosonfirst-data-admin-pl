@@ -9,6 +9,19 @@
     "geom:bbox":"17.91668,52.29255,17.91668,52.29255",
     "geom:latitude":52.29255,
     "geom:longitude":17.91668,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3023",
+    "gn:asciiname":"Koszuty Male",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703930,
+    "gn:latitude":52.29255,
+    "gn:longitude":17.91668,
+    "gn:modification_date":"2017-09-30",
+    "gn:name":"Koszuty Ma\u0142e",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752821 (Gmina S\u0142upca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703930: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703930"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052858,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Koszuty Ma\u0142e",
     "wof:parent_id":1477752821,
     "wof:placetype":"locality",

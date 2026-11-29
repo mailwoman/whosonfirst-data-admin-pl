@@ -9,6 +9,19 @@
     "geom:bbox":"15.73981,53.73068,15.73981,53.73068",
     "geom:latitude":53.73068,
     "geom:longitude":15.73981,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3216",
+    "gn:asciiname":"Polchleb",
+    "gn:country_code":"PL",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450987,
+    "gn:latitude":53.73068,
+    "gn:longitude":15.73981,
+    "gn:modification_date":"2022-04-12",
+    "gn:name":"P\u00f3\u0142chleb",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752953 (Brze\u017cno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450987"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053243,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u00f3\u0142chleb",
     "wof:parent_id":1477752953,
     "wof:placetype":"locality",

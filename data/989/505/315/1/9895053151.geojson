@@ -9,7 +9,20 @@
     "geom:bbox":"19.65062,51.45739,19.65062,51.45739",
     "geom:latitude":51.45739,
     "geom:longitude":19.65062,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1010",
+    "gn:asciiname":"Wola Bykowska",
+    "gn:country_code":"PL",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12088665,
+    "gn:latitude":51.45739,
+    "gn:longitude":19.65062,
+    "gn:modification_date":"2019-09-12",
+    "gn:name":"Wola Bykowska",
     "gn:population":200,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125354173 (Grabica), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12088665: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12088665"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895053151,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Bykowska",
     "wof:parent_id":1125354173,
     "wof:placetype":"locality",

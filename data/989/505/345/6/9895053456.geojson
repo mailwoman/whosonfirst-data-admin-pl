@@ -9,6 +9,19 @@
     "geom:bbox":"15.26878,51.03137,15.26878,51.03137",
     "geom:latitude":51.03137,
     "geom:longitude":15.26878,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0210",
+    "gn:asciiname":"Baworowa",
+    "gn:country_code":"PL",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286521,
+    "gn:latitude":51.03137,
+    "gn:longitude":15.26878,
+    "gn:modification_date":"2025-04-08",
+    "gn:name":"Baworowa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125303549 (Gmina Le\u015bna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286521: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286521"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053456,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Baworowa",
     "wof:parent_id":1125303549,
     "wof:placetype":"locality",

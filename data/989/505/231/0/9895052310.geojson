@@ -9,6 +9,19 @@
     "geom:bbox":"20.92681,52.02942,20.92681,52.02942",
     "geom:latitude":52.02942,
     "geom:longitude":20.92681,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"Baszkowka",
+    "gn:country_code":"PL",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694581,
+    "gn:latitude":52.02942,
+    "gn:longitude":20.92681,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Baszk\u00f3wka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125342079 (Gmina Piaseczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694581: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694581"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052310,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Baszk\u00f3wka",
     "wof:parent_id":1125342079,
     "wof:placetype":"locality",

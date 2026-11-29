@@ -9,6 +9,19 @@
     "geom:bbox":"17.62177,51.22766,17.62177,51.22766",
     "geom:latitude":51.22766,
     "geom:longitude":17.62177,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Dziadow Most",
+    "gn:country_code":"PL",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308978,
+    "gn:latitude":51.22766,
+    "gn:longitude":17.62177,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Dziad\u00f3w Most",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751281 (Dziadowa K\u0142oda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308978: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308978"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053545,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dziad\u00f3w Most",
     "wof:parent_id":1477751281,
     "wof:placetype":"locality",

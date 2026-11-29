@@ -9,6 +9,19 @@
     "geom:bbox":"19.40199,53.6589,19.40199,53.6589",
     "geom:latitude":53.6589,
     "geom:longitude":19.40199,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2807",
+    "gn:asciiname":"Babiety Wielkie",
+    "gn:country_code":"PL",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13237117,
+    "gn:latitude":53.6589,
+    "gn:longitude":19.40199,
+    "gn:modification_date":"2025-03-11",
+    "gn:name":"Babiety Wielkie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125365365 (Gmina Susz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13237117: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13237117"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053403,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Babiety Wielkie",
     "wof:parent_id":1125365365,
     "wof:placetype":"locality",

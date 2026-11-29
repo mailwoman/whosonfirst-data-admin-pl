@@ -9,6 +9,19 @@
     "geom:bbox":"20.97209,54.24704,20.97209,54.24704",
     "geom:latitude":54.24704,
     "geom:longitude":20.97209,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2801",
+    "gn:asciiname":"Rygarby",
+    "gn:country_code":"PL",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13236955,
+    "gn:latitude":54.24704,
+    "gn:longitude":20.97209,
+    "gn:modification_date":"2025-03-06",
+    "gn:name":"Rygarby",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125373109 (Gmina S\u0119popol), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13236955: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13236955"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053391,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rygarby",
     "wof:parent_id":1125373109,
     "wof:placetype":"locality",

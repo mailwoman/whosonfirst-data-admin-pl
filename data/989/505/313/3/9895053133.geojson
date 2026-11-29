@@ -9,6 +9,19 @@
     "geom:bbox":"20.54114,51.93257,20.54114,51.93257",
     "geom:latitude":51.93257,
     "geom:longitude":20.54114,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1438",
+    "gn:asciiname":"Badowo Klody",
+    "gn:country_code":"PL",
+    "gn:dem":200,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12021929,
+    "gn:latitude":51.93257,
+    "gn:longitude":20.54114,
+    "gn:modification_date":"2019-01-14",
+    "gn:name":"Badowo K\u0142ody",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371963 (Gmina Mszczon\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12021929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12021929"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053133,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Badowo K\u0142ody",
     "wof:parent_id":1125371963,
     "wof:placetype":"locality",

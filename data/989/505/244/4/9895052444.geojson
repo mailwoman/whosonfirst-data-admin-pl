@@ -9,6 +9,19 @@
     "geom:bbox":"22.52034,50.68575,22.52034,50.68575",
     "geom:latitude":50.68575,
     "geom:longitude":22.52034,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0605",
+    "gn:asciiname":"Krzemien Drugi",
+    "gn:country_code":"PL",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695098,
+    "gn:latitude":50.68575,
+    "gn:longitude":22.52034,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Krzemie\u0144 Drugi",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372711 (Dzwola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695098: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695098"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052444,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Krzemie\u0144 Drugi",
     "wof:parent_id":1125372711,
     "wof:placetype":"locality",

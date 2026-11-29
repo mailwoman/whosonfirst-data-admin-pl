@@ -9,6 +9,19 @@
     "geom:bbox":"16.27633,51.19613,16.27633,51.19613",
     "geom:latitude":51.19613,
     "geom:longitude":16.27633,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0209",
+    "gn:asciiname":"Grzybiany",
+    "gn:country_code":"PL",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694782,
+    "gn:latitude":51.19613,
+    "gn:longitude":16.27633,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Grzybiany",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752451 (Kunice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694782"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052351,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grzybiany",
     "wof:parent_id":1477752451,
     "wof:placetype":"locality",

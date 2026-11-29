@@ -9,6 +9,19 @@
     "geom:bbox":"21.23937,51.05756,21.23937,51.05756",
     "geom:latitude":51.05756,
     "geom:longitude":21.23937,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2611",
+    "gn:asciiname":"Kutery",
+    "gn:country_code":"PL",
+    "gn:dem":240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12022075,
+    "gn:latitude":51.05756,
+    "gn:longitude":21.23937,
+    "gn:modification_date":"2019-01-17",
+    "gn:name":"Kutery",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125363455 (Brody), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12022075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12022075"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053134,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kutery",
     "wof:parent_id":1125363455,
     "wof:placetype":"locality",

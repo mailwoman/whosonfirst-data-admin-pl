@@ -9,6 +9,19 @@
     "geom:bbox":"18.41606,53.46603,18.41606,53.46603",
     "geom:latitude":53.46603,
     "geom:longitude":18.41606,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0414",
+    "gn:asciiname":"Male Bedlenki",
+    "gn:country_code":"PL",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12534804,
+    "gn:latitude":53.46603,
+    "gn:longitude":18.41606,
+    "gn:modification_date":"2023-06-04",
+    "gn:name":"Ma\u0142e Bedlenki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751699 (Je\u017cewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12534804: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12534804"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053277,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ma\u0142e Bedlenki",
     "wof:parent_id":1477751699,
     "wof:placetype":"locality",

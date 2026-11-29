@@ -9,6 +9,19 @@
     "geom:bbox":"19.08166,52.90176,19.08166,52.90176",
     "geom:latitude":52.90176,
     "geom:longitude":19.08166,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0408",
+    "gn:asciiname":"Sumin",
+    "gn:country_code":"PL",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704010,
+    "gn:latitude":52.90176,
+    "gn:longitude":19.08166,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Sumin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125301105 (Kik\u00f3\u0142), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704010"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052913,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sumin",
     "wof:parent_id":1125301105,
     "wof:placetype":"locality",

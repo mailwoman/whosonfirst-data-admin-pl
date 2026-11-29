@@ -9,6 +9,19 @@
     "geom:bbox":"18.63653,53.17307,18.63653,53.17307",
     "geom:latitude":53.17307,
     "geom:longitude":18.63653,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0415",
+    "gn:asciiname":"Struzal",
+    "gn:country_code":"PL",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519703,
+    "gn:latitude":53.17307,
+    "gn:longitude":18.63653,
+    "gn:modification_date":"2023-04-04",
+    "gn:name":"Stru\u017cal",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751727 (Gmina Che\u0142m\u017ca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519703"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053274,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stru\u017cal",
     "wof:parent_id":1477751727,
     "wof:placetype":"locality",

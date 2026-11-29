@@ -9,6 +9,19 @@
     "geom:bbox":"22.91014,51.32857,22.91014,51.32857",
     "geom:latitude":51.32857,
     "geom:longitude":22.91014,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0610",
+    "gn:asciiname":"Stara Wies-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":166,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703995,
+    "gn:latitude":51.32857,
+    "gn:longitude":22.91014,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Stara Wie\u015b-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751941 (Gmina \u0141\u0119czna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703995: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703995"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052898,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stara Wie\u015b-Kolonia",
     "wof:parent_id":1477751941,
     "wof:placetype":"locality",

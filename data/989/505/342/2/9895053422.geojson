@@ -9,6 +9,19 @@
     "geom:bbox":"15.28186,52.63712,15.28186,52.63712",
     "geom:latitude":52.63712,
     "geom:longitude":15.28186,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0801",
+    "gn:asciiname":"Orzelec",
+    "gn:country_code":"PL",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264385,
+    "gn:latitude":52.63712,
+    "gn:longitude":15.28186,
+    "gn:modification_date":"2025-03-18",
+    "gn:name":"Orzelec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370985 (Deszczno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264385"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053422,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Orzelec",
     "wof:parent_id":1125370985,
     "wof:placetype":"locality",

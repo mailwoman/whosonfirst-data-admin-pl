@@ -9,6 +9,19 @@
     "geom:bbox":"15.42309,51.00012,15.42309,51.00012",
     "geom:latitude":51.00012,
     "geom:longitude":15.42309,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0212",
+    "gn:asciiname":"Proszowka",
+    "gn:country_code":"PL",
+    "gn:dem":384,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704166,
+    "gn:latitude":51.00012,
+    "gn:longitude":15.42309,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Prosz\u00f3wka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375843 (Gmina Gryf\u00f3w \u015al\u0105ski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704166"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052963,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Prosz\u00f3wka",
     "wof:parent_id":1125375843,
     "wof:placetype":"locality",

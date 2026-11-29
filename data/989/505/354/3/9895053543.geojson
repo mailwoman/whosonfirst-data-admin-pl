@@ -9,6 +9,19 @@
     "geom:bbox":"17.06472,51.21938,17.06472,51.21938",
     "geom:latitude":51.21938,
     "geom:longitude":17.06472,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0220",
+    "gn:asciiname":"Malin",
+    "gn:country_code":"PL",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308919,
+    "gn:latitude":51.21938,
+    "gn:longitude":17.06472,
+    "gn:modification_date":"2025-05-15",
+    "gn:name":"Malin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125421913 (Wisznia Ma\u0142a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308919: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308919"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053543,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Malin",
     "wof:parent_id":1125421913,
     "wof:placetype":"locality",

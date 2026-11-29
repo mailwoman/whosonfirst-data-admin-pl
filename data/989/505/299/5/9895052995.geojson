@@ -9,6 +9,19 @@
     "geom:bbox":"18.14813,51.05327,18.14813,51.05327",
     "geom:latitude":51.05327,
     "geom:longitude":18.14813,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1604",
+    "gn:asciiname":"Roznow",
+    "gn:country_code":"PL",
+    "gn:dem":192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704218,
+    "gn:latitude":51.05327,
+    "gn:longitude":18.14813,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Ro\u017cn\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125276703 (Gmina Wo\u0142czyn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704218"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052995,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ro\u017cn\u00f3w",
     "wof:parent_id":1125276703,
     "wof:placetype":"locality",

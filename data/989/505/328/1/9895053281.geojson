@@ -9,6 +9,19 @@
     "geom:bbox":"20.63278,53.00858,20.63278,53.00858",
     "geom:latitude":53.00858,
     "geom:longitude":20.63278,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1402",
+    "gn:asciiname":"Humiecino Klary",
+    "gn:country_code":"PL",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640754,
+    "gn:latitude":53.00858,
+    "gn:longitude":20.63278,
+    "gn:modification_date":"2023-12-06",
+    "gn:name":"Humi\u0119cino Klary",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350453 (Grudusk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640754"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053281,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Humi\u0119cino Klary",
     "wof:parent_id":1125350453,
     "wof:placetype":"locality",

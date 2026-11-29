@@ -9,6 +9,19 @@
     "geom:bbox":"21.30773,52.2034,21.30773,52.2034",
     "geom:latitude":52.2034,
     "geom:longitude":21.30773,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1417",
+    "gn:asciiname":"Michalowek",
+    "gn:country_code":"PL",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747861,
+    "gn:latitude":52.2034,
+    "gn:longitude":21.30773,
+    "gn:modification_date":"2017-10-22",
+    "gn:name":"Micha\u0142\u00f3wek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125408349 (Wi\u0105zowna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747861: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747861"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053026,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Micha\u0142\u00f3wek",
     "wof:parent_id":1125408349,
     "wof:placetype":"locality",

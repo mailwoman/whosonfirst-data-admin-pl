@@ -9,6 +9,19 @@
     "geom:bbox":"21.56088,51.15195,21.56088,51.15195",
     "geom:latitude":51.15195,
     "geom:longitude":21.56088,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1409",
+    "gn:asciiname":"Krepa Gorna",
+    "gn:country_code":"PL",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704226,
+    "gn:latitude":51.15195,
+    "gn:longitude":21.56088,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Kr\u0119pa G\u00f3rna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752155 (Gmina Lipsko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704226"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053001,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kr\u0119pa G\u00f3rna",
     "wof:parent_id":1477752155,
     "wof:placetype":"locality",

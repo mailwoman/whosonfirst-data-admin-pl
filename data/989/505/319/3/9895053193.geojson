@@ -9,6 +9,19 @@
     "geom:bbox":"18.01416,53.05527,18.01416,53.05527",
     "geom:latitude":53.05527,
     "geom:longitude":18.01416,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0403",
+    "gn:asciiname":"Stryszek",
+    "gn:country_code":"PL",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12173201,
+    "gn:latitude":53.05527,
+    "gn:longitude":18.01416,
+    "gn:modification_date":"2020-07-10",
+    "gn:name":"Stryszek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752233 (Bia\u0142e B\u0142ota), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12173201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12173201"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053193,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stryszek",
     "wof:parent_id":1477752233,
     "wof:placetype":"locality",

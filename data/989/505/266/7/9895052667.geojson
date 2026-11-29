@@ -9,6 +9,19 @@
     "geom:bbox":"20.74013,53.56952,20.74013,53.56952",
     "geom:latitude":53.56952,
     "geom:longitude":20.74013,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2817",
+    "gn:asciiname":"Burdag",
+    "gn:country_code":"PL",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696061,
+    "gn:latitude":53.56952,
+    "gn:longitude":20.74013,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Burd\u0105g",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125343243 (Jedwabno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696061: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696061"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052667,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Burd\u0105g",
     "wof:parent_id":1125343243,
     "wof:placetype":"locality",

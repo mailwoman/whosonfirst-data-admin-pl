@@ -9,6 +9,19 @@
     "geom:bbox":"17.48942,51.36907,17.48942,51.36907",
     "geom:latitude":51.36907,
     "geom:longitude":17.48942,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Moszyce",
+    "gn:country_code":"PL",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695455,
+    "gn:latitude":51.36907,
+    "gn:longitude":17.48942,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Moszyce",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751759 (Gmina Twardog\u00f3ra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695455"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052518,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Moszyce",
     "wof:parent_id":1477751759,
     "wof:placetype":"locality",

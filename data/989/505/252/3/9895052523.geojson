@@ -9,6 +9,19 @@
     "geom:bbox":"20.62554,51.80973,20.62554,51.80973",
     "geom:latitude":51.80973,
     "geom:longitude":20.62554,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1406",
+    "gn:asciiname":"Wilkow Pierwszy",
+    "gn:country_code":"PL",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695460,
+    "gn:latitude":51.80973,
+    "gn:longitude":20.62554,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Wilk\u00f3w Pierwszy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751387 (B\u0142\u0119d\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695460: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695460"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052523,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wilk\u00f3w Pierwszy",
     "wof:parent_id":1477751387,
     "wof:placetype":"locality",

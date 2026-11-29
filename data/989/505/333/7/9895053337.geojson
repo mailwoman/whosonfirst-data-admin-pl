@@ -9,6 +9,19 @@
     "geom:bbox":"18.4809,53.00034,18.4809,53.00034",
     "geom:latitude":53.00034,
     "geom:longitude":18.4809,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0415",
+    "gn:asciiname":"Regencia",
+    "gn:country_code":"PL",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909216,
+    "gn:latitude":53.00034,
+    "gn:longitude":18.4809,
+    "gn:modification_date":"2024-06-30",
+    "gn:name":"Regencia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304787 (Wielka Nieszawka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909216: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909216"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053337,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Regencia",
     "wof:parent_id":1125304787,
     "wof:placetype":"locality",

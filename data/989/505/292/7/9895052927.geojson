@@ -9,6 +9,19 @@
     "geom:bbox":"20.09562,50.45996,20.09562,50.45996",
     "geom:latitude":50.45996,
     "geom:longitude":20.09562,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1208",
+    "gn:asciiname":"Glogowiany-Wrzosy",
+    "gn:country_code":"PL",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704130,
+    "gn:latitude":50.45996,
+    "gn:longitude":20.09562,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"G\u0142ogowiany-Wrzosy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125344135 (Ksi\u0105\u017c Wielki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704130"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052927,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u0142ogowiany-Wrzosy",
     "wof:parent_id":1125344135,
     "wof:placetype":"locality",

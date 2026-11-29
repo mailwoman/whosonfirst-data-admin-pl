@@ -9,6 +9,19 @@
     "geom:bbox":"16.36659,50.67893,16.36659,50.67893",
     "geom:latitude":50.67893,
     "geom:longitude":16.36659,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0221",
+    "gn:asciiname":"Jedlinka Gorna",
+    "gn:country_code":"PL",
+    "gn:dem":480,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405900,
+    "gn:latitude":50.67893,
+    "gn:longitude":16.36659,
+    "gn:modification_date":"2025-07-11",
+    "gn:name":"Jedlinka Gorna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371969 (Gmina G\u0142uszyca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405900"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053646,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Jedlinka Gorna",
     "wof:parent_id":1125371969,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.03675,49.36969,20.03675,49.36969",
     "geom:latitude":49.36969,
     "geom:longitude":20.03675,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1217",
+    "gn:asciiname":"Gliczarow Dolny",
+    "gn:country_code":"PL",
+    "gn:dem":770,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703745,
+    "gn:latitude":49.36969,
+    "gn:longitude":20.03675,
+    "gn:modification_date":"2017-09-27",
+    "gn:name":"Gliczar\u00f3w Dolny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125306313 (Bia\u0142y Dunajec), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703745: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703745"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052836,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gliczar\u00f3w Dolny",
     "wof:parent_id":1125306313,
     "wof:placetype":"locality",

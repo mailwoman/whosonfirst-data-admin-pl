@@ -9,6 +9,19 @@
     "geom:bbox":"18.2101,50.60819,18.2101,50.60819",
     "geom:latitude":50.60819,
     "geom:longitude":18.2101,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1611",
+    "gn:asciiname":"Borycz",
+    "gn:country_code":"PL",
+    "gn:dem":181,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696385,
+    "gn:latitude":50.60819,
+    "gn:longitude":18.2101,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Borycz",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125289399 (Izbicko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696385"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052738,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Borycz",
     "wof:parent_id":1125289399,
     "wof:placetype":"locality",

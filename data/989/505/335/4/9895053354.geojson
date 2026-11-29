@@ -9,6 +9,19 @@
     "geom:bbox":"16.60948,53.2677,16.60948,53.2677",
     "geom:latitude":53.2677,
     "geom:longitude":16.60948,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3217",
+    "gn:asciiname":"Wiesiolka",
+    "gn:country_code":"PL",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118757,
+    "gn:latitude":53.2677,
+    "gn:longitude":16.60948,
+    "gn:modification_date":"2024-11-05",
+    "gn:name":"Wiesio\u0142ka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752005 (Gmina Wa\u0142cz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118757: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118757"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053354,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wiesio\u0142ka",
     "wof:parent_id":1477752005,
     "wof:placetype":"locality",

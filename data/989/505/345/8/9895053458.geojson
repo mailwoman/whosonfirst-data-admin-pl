@@ -9,6 +9,19 @@
     "geom:bbox":"15.64323,51.044,15.64323,51.044",
     "geom:latitude":51.044,
     "geom:longitude":15.64323,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0212",
+    "gn:asciiname":"Marczow",
+    "gn:country_code":"PL",
+    "gn:dem":282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286540,
+    "gn:latitude":51.044,
+    "gn:longitude":15.64323,
+    "gn:modification_date":"2025-04-09",
+    "gn:name":"Marcz\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125290235 (Gmina Wle\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286540: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286540"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053458,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Marcz\u00f3w",
     "wof:parent_id":1125290235,
     "wof:placetype":"locality",

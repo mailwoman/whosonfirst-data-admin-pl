@@ -9,6 +9,19 @@
     "geom:bbox":"18.18186,52.2391,18.18186,52.2391",
     "geom:latitude":52.2391,
     "geom:longitude":18.18186,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3010",
+    "gn:asciiname":"Krasnica-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703743,
+    "gn:latitude":52.2391,
+    "gn:longitude":18.18186,
+    "gn:modification_date":"2017-09-27",
+    "gn:name":"Kra\u015bnica-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125410545 (Gmina Golina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703743"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052834,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kra\u015bnica-Kolonia",
     "wof:parent_id":1125410545,
     "wof:placetype":"locality",

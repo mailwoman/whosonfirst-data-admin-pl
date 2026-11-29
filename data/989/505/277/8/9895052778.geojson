@@ -9,6 +9,19 @@
     "geom:bbox":"18.62002,50.77821,18.62002,50.77821",
     "geom:latitude":50.77821,
     "geom:longitude":18.62002,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"2407",
+    "gn:asciiname":"Molna",
+    "gn:country_code":"PL",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703527,
+    "gn:latitude":50.77821,
+    "gn:longitude":18.62002,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Molna",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751797 (Ciasna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703527: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703527"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052778,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Molna",
     "wof:parent_id":1477751797,
     "wof:placetype":"locality",

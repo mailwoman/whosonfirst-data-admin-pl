@@ -9,6 +9,19 @@
     "geom:bbox":"14.67439,51.83768,14.67439,51.83768",
     "geom:latitude":51.83768,
     "geom:longitude":14.67439,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0802",
+    "gn:asciiname":"Brzozow",
+    "gn:country_code":"PL",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13308611,
+    "gn:latitude":51.83768,
+    "gn:longitude":14.67439,
+    "gn:modification_date":"2025-05-08",
+    "gn:name":"Brzoz\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751521 (Gmina Gubin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308611: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308611"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053511,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brzoz\u00f3w",
     "wof:parent_id":1477751521,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.21751,54.10508,17.21751,54.10508",
     "geom:latitude":54.10508,
     "geom:longitude":17.21751,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2201",
+    "gn:asciiname":"Podgorze",
+    "gn:country_code":"PL",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909191,
+    "gn:latitude":54.10508,
+    "gn:longitude":17.21751,
+    "gn:modification_date":"2024-07-24",
+    "gn:name":"Podg\u00f3rze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752299 (Ko\u0142czyg\u0142owy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909191: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909191"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053322,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Podg\u00f3rze",
     "wof:parent_id":1477752299,
     "wof:placetype":"locality",

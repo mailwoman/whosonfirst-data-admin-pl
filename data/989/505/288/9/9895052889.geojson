@@ -9,6 +9,19 @@
     "geom:bbox":"18.04062,51.66401,18.04062,51.66401",
     "geom:latitude":51.66401,
     "geom:longitude":18.04062,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3017",
+    "gn:asciiname":"Wielopole",
+    "gn:country_code":"PL",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703980,
+    "gn:latitude":51.66401,
+    "gn:longitude":18.04062,
+    "gn:modification_date":"2017-10-01",
+    "gn:name":"Wielopole",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125298551 (Gmina Nowe Skalmierzyce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703980: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703980"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052889,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wielopole",
     "wof:parent_id":1125298551,
     "wof:placetype":"locality",

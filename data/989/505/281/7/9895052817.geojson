@@ -9,6 +9,19 @@
     "geom:bbox":"19.36675,51.89276,19.36675,51.89276",
     "geom:latitude":51.89276,
     "geom:longitude":19.36675,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"Lucmierz-Osrodek",
+    "gn:country_code":"PL",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703683,
+    "gn:latitude":51.89276,
+    "gn:longitude":19.36675,
+    "gn:modification_date":"2017-09-26",
+    "gn:name":"Lu\u0107mierz-O\u015brodek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125281947 (Gmina Zgierz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703683"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052817,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lu\u0107mierz-O\u015brodek",
     "wof:parent_id":1125281947,
     "wof:placetype":"locality",

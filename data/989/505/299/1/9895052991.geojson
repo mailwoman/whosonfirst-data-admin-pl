@@ -9,6 +9,19 @@
     "geom:bbox":"20.03881,51.10764,20.03881,51.10764",
     "geom:latitude":51.10764,
     "geom:longitude":20.03881,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2605",
+    "gn:asciiname":"Czermno-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704213,
+    "gn:latitude":51.10764,
+    "gn:longitude":20.03881,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Czermno-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125294909 (Fa\u0142k\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704213: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704213"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052991,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Czermno-Kolonia",
     "wof:parent_id":1125294909,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.94151,51.73955,22.94151,51.73955",
     "geom:latitude":51.73955,
     "geom:longitude":22.94151,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0613",
+    "gn:asciiname":"Rudno Pierwsze",
+    "gn:country_code":"PL",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696378,
+    "gn:latitude":51.73955,
+    "gn:longitude":22.94151,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Rudno Pierwsze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125350623 (Milan\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696378"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052731,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Rudno Pierwsze",
     "wof:parent_id":1125350623,
     "wof:placetype":"locality",

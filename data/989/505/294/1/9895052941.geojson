@@ -9,6 +9,19 @@
     "geom:bbox":"19.59476,51.8776,19.59476,51.8776",
     "geom:latitude":51.8776,
     "geom:longitude":19.59476,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"Sosnowiec-Pienki",
+    "gn:country_code":"PL",
+    "gn:dem":171,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704144,
+    "gn:latitude":51.8776,
+    "gn:longitude":19.59476,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Sosnowiec-Pie\u0144ki",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125282469 (Gmina Stryk\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704144: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704144"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052941,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Sosnowiec-Pie\u0144ki",
     "wof:parent_id":1125282469,
     "wof:placetype":"locality",

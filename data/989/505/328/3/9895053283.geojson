@@ -9,6 +9,19 @@
     "geom:bbox":"17.46754,54.60852,17.46754,54.60852",
     "geom:latitude":54.60852,
     "geom:longitude":17.46754,
+    "gn:admin1_code":"82",
+    "gn:admin2_code":"2212",
+    "gn:asciiname":"Przebedowo Slupskie",
+    "gn:country_code":"PL",
+    "gn:dem":51,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902567,
+    "gn:latitude":54.60852,
+    "gn:longitude":17.46754,
+    "gn:modification_date":"2024-05-22",
+    "gn:name":"Przeb\u0119dowo S\u0142upskie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125376943 (G\u0142\u00f3wczyce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902567: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902567"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053283,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Przeb\u0119dowo S\u0142upskie",
     "wof:parent_id":1125376943,
     "wof:placetype":"locality",

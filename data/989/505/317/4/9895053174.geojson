@@ -9,6 +9,19 @@
     "geom:bbox":"16.45,51.78043,16.45,51.78043",
     "geom:latitude":51.78043,
     "geom:longitude":16.45,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0204",
+    "gn:asciiname":"Nowa Wioska",
+    "gn:country_code":"PL",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12172801,
+    "gn:latitude":51.78043,
+    "gn:longitude":16.45,
+    "gn:modification_date":"2020-06-23",
+    "gn:name":"Nowa Wioska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125402539 (Gmina G\u00f3ra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12172801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12172801"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053174,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowa Wioska",
     "wof:parent_id":1125402539,
     "wof:placetype":"locality",

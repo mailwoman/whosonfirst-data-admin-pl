@@ -9,6 +9,19 @@
     "geom:bbox":"19.91212,50.15731,19.91212,50.15731",
     "geom:latitude":50.15731,
     "geom:longitude":19.91212,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1206",
+    "gn:asciiname":"Garliczka",
+    "gn:country_code":"PL",
+    "gn:dem":300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625505,
+    "gn:latitude":50.15731,
+    "gn:longitude":19.91212,
+    "gn:modification_date":"2023-10-30",
+    "gn:name":"Garliczka",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125366317 (Zielonki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625505: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625505"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053280,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Garliczka",
     "wof:parent_id":1125366317,
     "wof:placetype":"locality",

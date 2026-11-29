@@ -9,6 +9,19 @@
     "geom:bbox":"20.47581,50.85757,20.47581,50.85757",
     "geom:latitude":50.85757,
     "geom:longitude":20.47581,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2604",
+    "gn:asciiname":"Zagorze",
+    "gn:country_code":"PL",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703989,
+    "gn:latitude":50.85757,
+    "gn:longitude":20.47581,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Zag\u00f3rze",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371299 (Piekosz\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703989"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052892,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zag\u00f3rze",
     "wof:parent_id":1125371299,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.31424,52.26745,20.31424,52.26745",
     "geom:latitude":52.26745,
     "geom:longitude":20.31424,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1428",
+    "gn:asciiname":"Dzieglewo",
+    "gn:country_code":"PL",
+    "gn:dem":81,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704237,
+    "gn:latitude":52.26745,
+    "gn:longitude":20.31424,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Dzi\u0119glewo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125319697 (Gmina Sochaczew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704237: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704237"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053010,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dzi\u0119glewo",
     "wof:parent_id":1125319697,
     "wof:placetype":"locality",

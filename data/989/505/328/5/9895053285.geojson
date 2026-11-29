@@ -9,6 +9,19 @@
     "geom:bbox":"16.14479,53.68404,16.14479,53.68404",
     "geom:latitude":53.68404,
     "geom:longitude":16.14479,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3216",
+    "gn:asciiname":"Czarnkowie",
+    "gn:country_code":"PL",
+    "gn:dem":201,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909098,
+    "gn:latitude":53.68404,
+    "gn:longitude":16.14479,
+    "gn:modification_date":"2024-06-26",
+    "gn:name":"Czarnkowie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752591 (Gmina Po\u0142czyn-Zdr\u00f3j), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909098: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909098"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053285,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Czarnkowie",
     "wof:parent_id":1477752591,
     "wof:placetype":"locality",

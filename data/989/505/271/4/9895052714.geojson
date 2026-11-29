@@ -9,6 +9,19 @@
     "geom:bbox":"22.81835,51.36053,22.81835,51.36053",
     "geom:latitude":51.36053,
     "geom:longitude":22.81835,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0610",
+    "gn:asciiname":"Zezulin Nizszy",
+    "gn:country_code":"PL",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696173,
+    "gn:latitude":51.36053,
+    "gn:longitude":22.81835,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Zezulin Ni\u017cszy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125328591 (Ludwin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696173"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052714,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zezulin Ni\u017cszy",
     "wof:parent_id":1125328591,
     "wof:placetype":"locality",

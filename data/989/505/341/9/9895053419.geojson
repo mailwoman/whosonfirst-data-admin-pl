@@ -9,6 +9,19 @@
     "geom:bbox":"15.07172,52.60003,15.07172,52.60003",
     "geom:latitude":52.60003,
     "geom:longitude":15.07172,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0807",
+    "gn:asciiname":"Lukomin",
+    "gn:country_code":"PL",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13264379,
+    "gn:latitude":52.60003,
+    "gn:longitude":15.07172,
+    "gn:modification_date":"2025-03-18",
+    "gn:name":"\u0141ukomin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125376583 (Krzeszyce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13264379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13264379"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053419,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141ukomin",
     "wof:parent_id":1125376583,
     "wof:placetype":"locality",

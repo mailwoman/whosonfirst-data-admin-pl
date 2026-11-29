@@ -9,6 +9,19 @@
     "geom:bbox":"17.98646,51.90234,17.98646,51.90234",
     "geom:latitude":51.90234,
     "geom:longitude":17.98646,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3007",
+    "gn:asciiname":"Jankow Pierwszy",
+    "gn:country_code":"PL",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696045,
+    "gn:latitude":51.90234,
+    "gn:longitude":17.98646,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Jank\u00f3w Pierwszy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304747 (Blizan\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696045: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696045"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052654,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Jank\u00f3w Pierwszy",
     "wof:parent_id":1125304747,
     "wof:placetype":"locality",

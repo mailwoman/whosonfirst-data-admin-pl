@@ -9,6 +9,19 @@
     "geom:bbox":"15.8876,50.83765,15.8876,50.83765",
     "geom:latitude":50.83765,
     "geom:longitude":15.8876,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0206",
+    "gn:asciiname":"Struznica",
+    "gn:country_code":"PL",
+    "gn:dem":494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405754,
+    "gn:latitude":50.83765,
+    "gn:longitude":15.8876,
+    "gn:modification_date":"2025-07-04",
+    "gn:name":"Stru\u017cnica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304369 (Mys\u0142akowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405754"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053637,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stru\u017cnica",
     "wof:parent_id":1125304369,
     "wof:placetype":"locality",

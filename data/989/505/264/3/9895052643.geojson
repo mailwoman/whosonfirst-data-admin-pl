@@ -9,6 +9,19 @@
     "geom:bbox":"18.94429,52.65731,18.94429,52.65731",
     "geom:latitude":52.65731,
     "geom:longitude":18.94429,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0418",
+    "gn:asciiname":"Wieniec-Zalesie",
+    "gn:country_code":"PL",
+    "gn:dem":72,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695945,
+    "gn:latitude":52.65731,
+    "gn:longitude":18.94429,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"Wieniec-Zalesie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125291877 (Gmina Brze\u015b\u0107 Kujawski), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695945"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052643,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wieniec-Zalesie",
     "wof:parent_id":1125291877,
     "wof:placetype":"locality",

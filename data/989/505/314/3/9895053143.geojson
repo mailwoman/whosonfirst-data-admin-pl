@@ -9,6 +9,19 @@
     "geom:bbox":"17.83974,52.85811,17.83974,52.85811",
     "geom:latitude":52.85811,
     "geom:longitude":17.83974,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0419",
+    "gn:asciiname":"Wartenberg",
+    "gn:country_code":"PL",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12036252,
+    "gn:latitude":52.85811,
+    "gn:longitude":17.83974,
+    "gn:modification_date":"2019-04-06",
+    "gn:name":"Wartenberg",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304149 (Gmina \u017bnin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12036252: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12036252"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053143,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wartenberg",
     "wof:parent_id":1125304149,
     "wof:placetype":"locality",

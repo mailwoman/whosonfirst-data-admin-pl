@@ -9,6 +9,19 @@
     "geom:bbox":"14.73438,52.38183,14.73438,52.38183",
     "geom:latitude":52.38183,
     "geom:longitude":14.73438,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0805",
+    "gn:asciiname":"Sulow",
+    "gn:country_code":"PL",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11807451,
+    "gn:latitude":52.38183,
+    "gn:longitude":14.73438,
+    "gn:modification_date":"2018-01-14",
+    "gn:name":"Su\u0142\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125394991 (Gmina Rzepin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11807451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11807451"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053031,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Su\u0142\u00f3w",
     "wof:parent_id":1125394991,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.0572,51.65752,16.0572,51.65752",
     "geom:latitude":51.65752,
     "geom:longitude":16.0572,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0203",
+    "gn:asciiname":"Brzostow",
+    "gn:country_code":"PL",
+    "gn:dem":101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978192,
+    "gn:latitude":51.65752,
+    "gn:longitude":16.0572,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"Brzost\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304163 (Gmina G\u0142og\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978192: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978192"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053125,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brzost\u00f3w",
     "wof:parent_id":1125304163,
     "wof:placetype":"locality",

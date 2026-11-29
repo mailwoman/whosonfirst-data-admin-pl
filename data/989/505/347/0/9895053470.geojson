@@ -9,6 +9,19 @@
     "geom:bbox":"15.94919,51.23352,15.94919,51.23352",
     "geom:latitude":51.23352,
     "geom:longitude":15.94919,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0209",
+    "gn:asciiname":"Budziwojow",
+    "gn:country_code":"PL",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286608,
+    "gn:latitude":51.23352,
+    "gn:longitude":15.94919,
+    "gn:modification_date":"2025-04-10",
+    "gn:name":"Budziwoj\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752603 (Gmina Chojn\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286608"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053470,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Budziwoj\u00f3w",
     "wof:parent_id":1477752603,
     "wof:placetype":"locality",

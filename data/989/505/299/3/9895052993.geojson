@@ -9,6 +9,19 @@
     "geom:bbox":"21.21168,51.15364,21.21168,51.15364",
     "geom:latitude":51.15364,
     "geom:longitude":21.21168,
+    "gn:admin1_code":"78",
+    "gn:admin2_code":"1425",
+    "gn:asciiname":"Kolonia Seredzice",
+    "gn:country_code":"PL",
+    "gn:dem":197,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704216,
+    "gn:latitude":51.15364,
+    "gn:longitude":21.21168,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Kolonia Seredzice",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125278409 (Gmina I\u0142\u017ca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704216: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704216"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052993,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kolonia Seredzice",
     "wof:parent_id":1125278409,
     "wof:placetype":"locality",

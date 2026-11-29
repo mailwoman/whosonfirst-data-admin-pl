@@ -9,6 +9,19 @@
     "geom:bbox":"17.98513,51.3083,17.98513,51.3083",
     "geom:latitude":51.3083,
     "geom:longitude":17.98513,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3008",
+    "gn:asciiname":"Hanulin",
+    "gn:country_code":"PL",
+    "gn:dem":173,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694880,
+    "gn:latitude":51.3083,
+    "gn:longitude":17.98513,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Hanulin",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752839 (Gmina K\u0119pno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694880"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052383,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Hanulin",
     "wof:parent_id":1477752839,
     "wof:placetype":"locality",

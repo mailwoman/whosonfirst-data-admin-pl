@@ -9,6 +9,19 @@
     "geom:bbox":"20.16008,50.00142,20.16008,50.00142",
     "geom:latitude":50.00142,
     "geom:longitude":20.16008,
+    "gn:admin1_code":"77",
+    "gn:admin2_code":"1219",
+    "gn:asciiname":"Zakrzowiec",
+    "gn:country_code":"PL",
+    "gn:dem":210,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695457,
+    "gn:latitude":50.00142,
+    "gn:longitude":20.16008,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Zakrzowiec",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752479 (Gmina Niepo\u0142omice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695457: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695457"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052520,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zakrzowiec",
     "wof:parent_id":1477752479,
     "wof:placetype":"locality",

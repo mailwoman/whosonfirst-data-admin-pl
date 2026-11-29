@@ -9,6 +9,19 @@
     "geom:bbox":"16.47151,51.48122,16.47151,51.48122",
     "geom:latitude":51.48122,
     "geom:longitude":16.47151,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0222",
+    "gn:asciiname":"Budkow",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952474,
+    "gn:latitude":51.48122,
+    "gn:longitude":16.47151,
+    "gn:modification_date":"2018-09-28",
+    "gn:name":"Budk\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751219 (Wi\u0144sko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952474: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952474"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053076,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Budk\u00f3w",
     "wof:parent_id":1477751219,
     "wof:placetype":"locality",

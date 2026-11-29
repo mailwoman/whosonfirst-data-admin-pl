@@ -9,6 +9,19 @@
     "geom:bbox":"18.97905,51.61943,18.97905,51.61943",
     "geom:latitude":51.61943,
     "geom:longitude":18.97905,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1019",
+    "gn:asciiname":"Wymyslow",
+    "gn:country_code":"PL",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704219,
+    "gn:latitude":51.61943,
+    "gn:longitude":18.97905,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Wymys\u0142\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751837 (Gmina Zdu\u0144ska Wola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704219: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704219"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052996,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wymys\u0142\u00f3w",
     "wof:parent_id":1477751837,
     "wof:placetype":"locality",

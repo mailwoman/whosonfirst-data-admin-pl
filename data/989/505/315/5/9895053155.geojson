@@ -9,6 +9,19 @@
     "geom:bbox":"22.56191,54.00075,22.56191,54.00075",
     "geom:latitude":54.00075,
     "geom:longitude":22.56191,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2813",
+    "gn:asciiname":"Lipkowo",
+    "gn:country_code":"PL",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":12110766,
+    "gn:latitude":54.00075,
+    "gn:longitude":22.56191,
+    "gn:modification_date":"2019-12-20",
+    "gn:name":"Lipkowo",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125370867 (Gmina Olecko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12110766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12110766"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053155,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lipkowo",
     "wof:parent_id":1125370867,
     "wof:placetype":"locality",

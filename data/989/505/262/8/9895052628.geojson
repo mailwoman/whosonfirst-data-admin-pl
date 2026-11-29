@@ -9,6 +9,19 @@
     "geom:bbox":"17.92196,52.94274,17.92196,52.94274",
     "geom:latitude":52.94274,
     "geom:longitude":17.92196,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0419",
+    "gn:asciiname":"Labiszyn-Wies",
+    "gn:country_code":"PL",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695923,
+    "gn:latitude":52.94274,
+    "gn:longitude":17.92196,
+    "gn:modification_date":"2017-09-20",
+    "gn:name":"\u0141abiszyn-Wie\u015b",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125367799 (Gmina \u0141abiszyn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695923"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052628,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u0141abiszyn-Wie\u015b",
     "wof:parent_id":1125367799,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.06608,51.02542,22.06608,51.02542",
     "geom:latitude":51.02542,
     "geom:longitude":22.06608,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0607",
+    "gn:asciiname":"Boby-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704004,
+    "gn:latitude":51.02542,
+    "gn:longitude":22.06608,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Boby-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125288737 (Gmina Urz\u0119d\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704004"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052907,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Boby-Kolonia",
     "wof:parent_id":1125288737,
     "wof:placetype":"locality",

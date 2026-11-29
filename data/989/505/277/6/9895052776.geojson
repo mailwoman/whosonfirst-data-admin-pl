@@ -9,6 +9,19 @@
     "geom:bbox":"21.7216,50.18426,21.7216,50.18426",
     "geom:latitude":50.18426,
     "geom:longitude":21.7216,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1806",
+    "gn:asciiname":"Huta Przedborska",
+    "gn:country_code":"PL",
+    "gn:dem":239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703525,
+    "gn:latitude":50.18426,
+    "gn:longitude":21.7216,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Huta Przedborska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125392081 (Gmina Kolbuszowa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703525"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052776,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Huta Przedborska",
     "wof:parent_id":1125392081,
     "wof:placetype":"locality",

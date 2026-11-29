@@ -9,6 +9,19 @@
     "geom:bbox":"16.33485,51.41828,16.33485,51.41828",
     "geom:latitude":51.41828,
     "geom:longitude":16.33485,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Dabrowa Srodkowa",
+    "gn:country_code":"PL",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11978145,
+    "gn:latitude":51.41828,
+    "gn:longitude":16.33485,
+    "gn:modification_date":"2018-11-09",
+    "gn:name":"D\u0105browa \u015arodkowa",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752983 (Gmina \u015acinawa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11978145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11978145"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053104,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"D\u0105browa \u015arodkowa",
     "wof:parent_id":1477752983,
     "wof:placetype":"locality",

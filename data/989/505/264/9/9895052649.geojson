@@ -9,6 +9,19 @@
     "geom:bbox":"20.05576,51.60629,20.05576,51.60629",
     "geom:latitude":51.60629,
     "geom:longitude":20.05576,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1016",
+    "gn:asciiname":"Lubochnia Dworska",
+    "gn:country_code":"PL",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696040,
+    "gn:latitude":51.60629,
+    "gn:longitude":20.05576,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Lubochnia Dworska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125375689 (Lubochnia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696040: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696040"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052649,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Lubochnia Dworska",
     "wof:parent_id":1125375689,
     "wof:placetype":"locality",

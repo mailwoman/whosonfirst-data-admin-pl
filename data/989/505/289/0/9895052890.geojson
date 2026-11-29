@@ -9,6 +9,19 @@
     "geom:bbox":"18.6341,52.60644,18.6341,52.60644",
     "geom:latitude":52.60644,
     "geom:longitude":18.6341,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0411",
+    "gn:asciiname":"Plowce Drugie",
+    "gn:country_code":"PL",
+    "gn:dem":88,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703987,
+    "gn:latitude":52.60644,
+    "gn:longitude":18.6341,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"P\u0142owce Drugie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751627 (Gmina Radziej\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703987"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052890,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u0142owce Drugie",
     "wof:parent_id":1477751627,
     "wof:placetype":"locality",

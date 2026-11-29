@@ -9,6 +9,19 @@
     "geom:bbox":"22.82041,50.90244,22.82041,50.90244",
     "geom:latitude":50.90244,
     "geom:longitude":22.82041,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0606",
+    "gn:asciiname":"Zolkiew-Kolonia",
+    "gn:country_code":"PL",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696171,
+    "gn:latitude":50.90244,
+    "gn:longitude":22.82041,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"\u017b\u00f3\u0142kiew-Kolonia",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324137 (\u017b\u00f3\u0142kiewka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696171: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696171"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052712,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"\u017b\u00f3\u0142kiew-Kolonia",
     "wof:parent_id":1125324137,
     "wof:placetype":"locality",

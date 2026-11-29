@@ -9,6 +9,19 @@
     "geom:bbox":"17.04377,51.11456,17.04377,51.11456",
     "geom:latitude":51.11456,
     "geom:longitude":17.04377,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0264",
+    "gn:asciiname":"Ostrow Tumski",
+    "gn:country_code":"PL",
+    "gn:dem":119,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11839967,
+    "gn:latitude":51.11456,
+    "gn:longitude":17.04377,
+    "gn:modification_date":"2018-04-08",
+    "gn:name":"Ostr\u00f3w Tumski",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125280577 (Wroc\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11839967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11839967"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053034,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ostr\u00f3w Tumski",
     "wof:parent_id":1125280577,
     "wof:placetype":"locality",

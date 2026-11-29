@@ -9,6 +9,19 @@
     "geom:bbox":"20.27862,51.83321,20.27862,51.83321",
     "geom:latitude":51.83321,
     "geom:longitude":20.27862,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1013",
+    "gn:asciiname":"Nowy Kurzeszyn",
+    "gn:country_code":"PL",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704203,
+    "gn:latitude":51.83321,
+    "gn:longitude":20.27862,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Nowy Kurzeszyn",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751835 (Gmina Rawa Mazowiecka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704203"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052981,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowy Kurzeszyn",
     "wof:parent_id":1477751835,
     "wof:placetype":"locality",

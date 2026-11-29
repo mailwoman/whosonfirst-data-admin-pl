@@ -9,6 +9,19 @@
     "geom:bbox":"23.78008,52.90279,23.78008,52.90279",
     "geom:latitude":52.90279,
     "geom:longitude":23.78008,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2005",
+    "gn:asciiname":"Tarnopol",
+    "gn:country_code":"PL",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695400,
+    "gn:latitude":52.90279,
+    "gn:longitude":23.78008,
+    "gn:modification_date":"2017-09-17",
+    "gn:name":"Tarnopol",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125398689 (Narewka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695400"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052485,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Tarnopol",
     "wof:parent_id":1125398689,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.8575,53.05535,17.8575,53.05535",
     "geom:latitude":53.05535,
     "geom:longitude":17.8575,
+    "gn:admin1_code":"73",
+    "gn:admin2_code":"0410",
+    "gn:asciiname":"Male Rudy",
+    "gn:country_code":"PL",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696160,
+    "gn:latitude":53.05535,
+    "gn:longitude":17.8575,
+    "gn:modification_date":"2017-09-22",
+    "gn:name":"Ma\u0142e Rudy",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125372385 (Gmina Szubin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696160: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696160"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052701,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Ma\u0142e Rudy",
     "wof:parent_id":1125372385,
     "wof:placetype":"locality",

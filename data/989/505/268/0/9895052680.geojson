@@ -9,6 +9,19 @@
     "geom:bbox":"23.06545,53.18336,23.06545,53.18336",
     "geom:latitude":53.18336,
     "geom:longitude":23.06545,
+    "gn:admin1_code":"81",
+    "gn:admin2_code":"2002",
+    "gn:asciiname":"Dobrzyniewo Fabryczne",
+    "gn:country_code":"PL",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696080,
+    "gn:latitude":53.18336,
+    "gn:longitude":23.06545,
+    "gn:modification_date":"2017-09-21",
+    "gn:name":"Dobrzyniewo Fabryczne",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752089 (Dobrzyniewo Du\u017ce), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696080: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696080"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052680,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Dobrzyniewo Fabryczne",
     "wof:parent_id":1477752089,
     "wof:placetype":"locality",

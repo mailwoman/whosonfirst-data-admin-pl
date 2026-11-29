@@ -9,6 +9,19 @@
     "geom:bbox":"17.45134,51.41964,17.45134,51.41964",
     "geom:latitude":51.41964,
     "geom:longitude":17.45134,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Nowa Wies Goszczanska",
+    "gn:country_code":"PL",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13192399,
+    "gn:latitude":51.41964,
+    "gn:longitude":17.45134,
+    "gn:modification_date":"2025-01-28",
+    "gn:name":"Nowa Wie\u015b Goszcza\u0144ska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751759 (Gmina Twardog\u00f3ra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13192399: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13192399"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053381,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowa Wie\u015b Goszcza\u0144ska",
     "wof:parent_id":1477751759,
     "wof:placetype":"locality",

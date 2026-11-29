@@ -9,6 +9,19 @@
     "geom:bbox":"19.24959,51.58171,19.24959,51.58171",
     "geom:latitude":51.58171,
     "geom:longitude":19.24959,
+    "gn:admin1_code":"74",
+    "gn:admin2_code":"1008",
+    "gn:asciiname":"Kolonia Ldzan",
+    "gn:country_code":"PL",
+    "gn:dem":180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704200,
+    "gn:latitude":51.58171,
+    "gn:longitude":19.24959,
+    "gn:modification_date":"2017-10-04",
+    "gn:name":"Kolonia Ldza\u0144",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125373435 (Dobro\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704200"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052978,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Kolonia Ldza\u0144",
     "wof:parent_id":1125373435,
     "wof:placetype":"locality",

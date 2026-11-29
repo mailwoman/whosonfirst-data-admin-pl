@@ -9,6 +9,19 @@
     "geom:bbox":"17.7323,50.78702,17.7323,50.78702",
     "geom:latitude":50.78702,
     "geom:longitude":17.7323,
+    "gn:admin1_code":"79",
+    "gn:admin2_code":"1609",
+    "gn:asciiname":"Zawada",
+    "gn:country_code":"PL",
+    "gn:dem":136,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13448319,
+    "gn:latitude":50.78702,
+    "gn:longitude":17.7323,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Zawada",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752617 (Popiel\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13448319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13448319"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053658,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zawada",
     "wof:parent_id":1477752617,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"18.75143,50.528,18.75143,50.528",
     "geom:latitude":50.528,
     "geom:longitude":18.75143,
+    "gn:admin1_code":"83",
+    "gn:admin2_code":"2413",
+    "gn:asciiname":"Nowa Wies Tworoska",
+    "gn:country_code":"PL",
+    "gn:dem":254,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694762,
+    "gn:latitude":50.528,
+    "gn:longitude":18.75143,
+    "gn:modification_date":"2017-09-13",
+    "gn:name":"Nowa Wie\u015b Tworoska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125324301 (Twor\u00f3g), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694762: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694762"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052332,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Nowa Wie\u015b Tworoska",
     "wof:parent_id":1125324301,
     "wof:placetype":"locality",

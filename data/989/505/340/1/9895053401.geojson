@@ -9,6 +9,19 @@
     "geom:bbox":"21.62138,54.1466,21.62138,54.1466",
     "geom:latitude":54.1466,
     "geom:longitude":21.62138,
+    "gn:admin1_code":"85",
+    "gn:admin2_code":"2819",
+    "gn:asciiname":"Stawiska",
+    "gn:country_code":"PL",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13237115,
+    "gn:latitude":54.1466,
+    "gn:longitude":21.62138,
+    "gn:modification_date":"2025-03-11",
+    "gn:name":"Stawiska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125371977 (Gmina W\u0119gorzewo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13237115: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13237115"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053401,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Stawiska",
     "wof:parent_id":1125371977,
     "wof:placetype":"locality",

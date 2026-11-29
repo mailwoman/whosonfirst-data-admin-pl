@@ -9,6 +9,19 @@
     "geom:bbox":"15.36811,51.10271,15.36811,51.10271",
     "geom:latitude":51.10271,
     "geom:longitude":15.36811,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0210",
+    "gn:asciiname":"Radostow Gorny",
+    "gn:country_code":"PL",
+    "gn:dem":283,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286597,
+    "gn:latitude":51.10271,
+    "gn:longitude":15.36811,
+    "gn:modification_date":"2025-04-10",
+    "gn:name":"Radost\u00f3w G\u00f3rny",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752457 (Gmina Luba\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286597"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053465,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Radost\u00f3w G\u00f3rny",
     "wof:parent_id":1477752457,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.97075,51.07716,16.97075,51.07716",
     "geom:latitude":51.07716,
     "geom:longitude":16.97075,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0264",
+    "gn:asciiname":"Oporow",
+    "gn:country_code":"PL",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3090042,
+    "gn:latitude":51.07716,
+    "gn:longitude":16.97075,
+    "gn:modification_date":"2012-11-19",
+    "gn:name":"Opor\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125280577 (Wroc\u0142aw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3090042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3090042"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052261,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Opor\u00f3w",
     "wof:parent_id":1125280577,
     "wof:placetype":"locality",

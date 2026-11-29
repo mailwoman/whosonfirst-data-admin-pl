@@ -9,6 +9,19 @@
     "geom:bbox":"14.89398,53.33526,14.89398,53.33526",
     "geom:latitude":53.33526,
     "geom:longitude":14.89398,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3214",
+    "gn:asciiname":"Jeczydol",
+    "gn:country_code":"PL",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696395,
+    "gn:latitude":53.33526,
+    "gn:longitude":14.89398,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"J\u0119czyd\u00f3\u0142",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752095 (Kobylanka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696395"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052746,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"J\u0119czyd\u00f3\u0142",
     "wof:parent_id":1477752095,
     "wof:placetype":"locality",

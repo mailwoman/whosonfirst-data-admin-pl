@@ -9,6 +9,19 @@
     "geom:bbox":"23.10699,51.2328,23.10699,51.2328",
     "geom:latitude":51.2328,
     "geom:longitude":23.10699,
+    "gn:admin1_code":"75",
+    "gn:admin2_code":"0603",
+    "gn:asciiname":"Wola Korybutowa Druga",
+    "gn:country_code":"PL",
+    "gn:dem":170,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704138,
+    "gn:latitude":51.2328,
+    "gn:longitude":23.10699,
+    "gn:modification_date":"2017-10-03",
+    "gn:name":"Wola Korybutowa Druga",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752015 (Gmina Siedliszcze), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704138"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052935,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Wola Korybutowa Druga",
     "wof:parent_id":1477752015,
     "wof:placetype":"locality",

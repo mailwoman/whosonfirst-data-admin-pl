@@ -9,6 +9,19 @@
     "geom:bbox":"15.68745,51.837,15.68745,51.837",
     "geom:latitude":51.837,
     "geom:longitude":15.68745,
+    "gn:admin1_code":"76",
+    "gn:admin2_code":"0804",
+    "gn:asciiname":"Zakecie",
+    "gn:country_code":"PL",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696379,
+    "gn:latitude":51.837,
+    "gn:longitude":15.68745,
+    "gn:modification_date":"2017-09-23",
+    "gn:name":"Zak\u0119cie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125305963 (Gmina Oty\u0144), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696379"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052732,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Zak\u0119cie",
     "wof:parent_id":1125305963,
     "wof:placetype":"locality",

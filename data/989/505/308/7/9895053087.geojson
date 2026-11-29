@@ -9,6 +9,19 @@
     "geom:bbox":"16.28706,51.50877,16.28706,51.50877",
     "geom:latitude":51.50877,
     "geom:longitude":16.28706,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0211",
+    "gn:asciiname":"Brodow",
+    "gn:country_code":"PL",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952487,
+    "gn:latitude":51.50877,
+    "gn:longitude":16.28706,
+    "gn:modification_date":"2018-09-28",
+    "gn:name":"Brod\u00f3w",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752029 (Rudna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952487: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952487"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053087,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Brod\u00f3w",
     "wof:parent_id":1477752029,
     "wof:placetype":"locality",

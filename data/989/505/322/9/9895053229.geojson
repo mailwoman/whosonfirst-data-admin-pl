@@ -9,6 +9,19 @@
     "geom:bbox":"22.00079,50.38789,22.00079,50.38789",
     "geom:latitude":50.38789,
     "geom:longitude":22.00079,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"1818",
+    "gn:asciiname":"Cisow-Las",
+    "gn:country_code":"PL",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12206771,
+    "gn:latitude":50.38789,
+    "gn:longitude":22.00079,
+    "gn:modification_date":"2020-12-30",
+    "gn:name":"Cis\u00f3w-Las",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125304759 (Bojan\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12206771: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12206771"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053229,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Cis\u00f3w-Las",
     "wof:parent_id":1125304759,
     "wof:placetype":"locality",

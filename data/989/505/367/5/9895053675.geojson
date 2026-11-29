@@ -9,6 +9,19 @@
     "geom:bbox":"16.7609,50.24717,16.7609,50.24717",
     "geom:latitude":50.24717,
     "geom:longitude":16.7609,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0208",
+    "gn:asciiname":"Szklary",
+    "gn:country_code":"PL",
+    "gn:dem":788,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13512445,
+    "gn:latitude":50.24717,
+    "gn:longitude":16.7609,
+    "gn:modification_date":"2025-08-18",
+    "gn:name":"Szklary",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125414763 (Gmina Bystrzyca K\u0142odzka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13512445: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13512445"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053675,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Szklary",
     "wof:parent_id":1125414763,
     "wof:placetype":"locality",

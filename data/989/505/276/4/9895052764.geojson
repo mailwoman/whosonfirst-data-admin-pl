@@ -9,6 +9,19 @@
     "geom:bbox":"17.40994,51.09263,17.40994,51.09263",
     "geom:latitude":51.09263,
     "geom:longitude":17.40994,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0215",
+    "gn:asciiname":"Gredzina",
+    "gn:country_code":"PL",
+    "gn:dem":131,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703512,
+    "gn:latitude":51.09263,
+    "gn:longitude":17.40994,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Gr\u0119dzina",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751311 (Gmina Jelcz-Laskowice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703512"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052764,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gr\u0119dzina",
     "wof:parent_id":1477751311,
     "wof:placetype":"locality",

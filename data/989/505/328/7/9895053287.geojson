@@ -9,6 +9,19 @@
     "geom:bbox":"16.41563,53.70962,16.41563,53.70962",
     "geom:latitude":53.70962,
     "geom:longitude":16.41563,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3215",
+    "gn:asciiname":"Grabiazek",
+    "gn:country_code":"PL",
+    "gn:dem":175,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909100,
+    "gn:latitude":53.70962,
+    "gn:longitude":16.41563,
+    "gn:modification_date":"2024-06-26",
+    "gn:name":"Grabi\u0105\u017cek",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125410527 (Gmina Barwice), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909100"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053287,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Grabi\u0105\u017cek",
     "wof:parent_id":1125410527,
     "wof:placetype":"locality",

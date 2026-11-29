@@ -9,6 +9,19 @@
     "geom:bbox":"17.64331,52.33623,17.64331,52.33623",
     "geom:latitude":52.33623,
     "geom:longitude":17.64331,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3030",
+    "gn:asciiname":"Gutowo Wielkie",
+    "gn:country_code":"PL",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703520,
+    "gn:latitude":52.33623,
+    "gn:longitude":17.64331,
+    "gn:modification_date":"2017-09-24",
+    "gn:name":"Gutowo Wielkie",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125402535 (Gmina Wrze\u015bnia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703520"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052771,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Gutowo Wielkie",
     "wof:parent_id":1125402535,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.58405,51.37995,17.58405,51.37995",
     "geom:latitude":51.37995,
     "geom:longitude":17.58405,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"0214",
+    "gn:asciiname":"Bukowina Sycowska",
+    "gn:country_code":"PL",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695696,
+    "gn:latitude":51.37995,
+    "gn:longitude":17.58405,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Bukowina Sycowska",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125386673 (Gmina Mi\u0119dzyb\u00f3rz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695696: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695696"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052553,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Bukowina Sycowska",
     "wof:parent_id":1125386673,
     "wof:placetype":"locality",

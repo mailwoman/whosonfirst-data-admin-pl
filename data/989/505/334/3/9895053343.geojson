@@ -9,7 +9,20 @@
     "geom:bbox":"16.27888,54.24954,16.27888,54.24954",
     "geom:latitude":54.24954,
     "geom:longitude":16.27888,
+    "gn:admin1_code":"87",
+    "gn:admin2_code":"3209",
+    "gn:asciiname":"Skibienko",
+    "gn:country_code":"PL",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13100505,
+    "gn:latitude":54.24954,
+    "gn:longitude":16.27888,
+    "gn:modification_date":"2024-10-09",
+    "gn:name":"Skibienko",
     "gn:population":35,
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125311289 (Gmina Sian\u00f3w), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100505: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100505"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895053343,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"Skibienko",
     "wof:parent_id":1125311289,
     "wof:placetype":"locality",

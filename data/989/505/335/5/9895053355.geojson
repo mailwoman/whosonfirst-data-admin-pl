@@ -9,6 +9,19 @@
     "geom:bbox":"16.79196,53.30358,16.79196,53.30358",
     "geom:latitude":53.30358,
     "geom:longitude":16.79196,
+    "gn:admin1_code":"86",
+    "gn:admin2_code":"3031",
+    "gn:asciiname":"Plytnica",
+    "gn:country_code":"PL",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118758,
+    "gn:latitude":53.30358,
+    "gn:longitude":16.79196,
+    "gn:modification_date":"2024-11-05",
+    "gn:name":"P\u0142ytnica",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477752321 (Tarn\u00f3wka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118758: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118758"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895053355,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"P\u0142ytnica",
     "wof:parent_id":1477752321,
     "wof:placetype":"locality",

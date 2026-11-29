@@ -9,6 +9,19 @@
     "geom:bbox":"20.82969,50.85903,20.82969,50.85903",
     "geom:latitude":50.85903,
     "geom:longitude":20.82969,
+    "gn:admin1_code":"84",
+    "gn:admin2_code":"2604",
+    "gn:asciiname":"Gorno-Parcele",
+    "gn:country_code":"PL",
+    "gn:dem":290,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695693,
+    "gn:latitude":50.85903,
+    "gn:longitude":20.82969,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"G\u00f3rno-Parcele",
+    "gn:timezone":"Europe/Warsaw",
     "iso:country":"PL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1477751855 (G\u00f3rno), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695693"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895052550,
-    "wof:lastmodified":1795735000,
+    "wof:lastmodified":1795933053,
     "wof:name":"G\u00f3rno-Parcele",
     "wof:parent_id":1477751855,
     "wof:placetype":"locality",
