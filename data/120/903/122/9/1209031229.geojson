@@ -28,6 +28,12 @@
     "lbl:bbox":"20.59638,51.83251,20.63638,51.87251",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244895596441: \"14038b6b-eea0-48f7-818a-df85888aae38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762536
+        "gn:id":762536,
+        "ovtr:id":"14038b6b-eea0-48f7-818a-df85888aae38"
     },
     "wof:country":"PL",
     "wof:geomhash":"d1b964cc44df034eae5307b7b8d3b4ba",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209031229,
-    "wof:lastmodified":1570022004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pawlowice",
     "wof:parent_id":1125371963,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.09211,50.44474,20.13211,50.48474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963329858084: \"7bef5a8c-93d0-4023-bc8a-73c7fad0afa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":772088,
+        "ovtr:id":"7bef5a8c-93d0-4023-bc8a-73c7fad0afa1",
         "wk:page":"G%C5%82ogowiany"
     },
     "wof:country":"PL",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1277102873,
-    "wof:lastmodified":1570019535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glogowiany",
     "wof:parent_id":1125344135,
     "wof:placetype":"locality",

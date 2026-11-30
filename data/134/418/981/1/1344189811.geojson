@@ -28,6 +28,12 @@
     "lbl:bbox":"22.27195,52.11106,22.31195,52.15106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279129744800: \"c783a202-12bd-4be4-96f6-4695aaa259aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":776134
+        "gn:id":776134,
+        "ovtr:id":"c783a202-12bd-4be4-96f6-4695aaa259aa"
     },
     "wof:country":"PL",
     "wof:geomhash":"7b22880dd116ba3f9ce695a589254ff9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344189811,
-    "wof:lastmodified":1570011662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bialki",
     "wof:parent_id":1477751701,
     "wof:placetype":"locality",

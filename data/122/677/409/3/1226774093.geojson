@@ -28,6 +28,12 @@
     "lbl:bbox":"18.6353,50.98004,18.6753,51.02004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804768885828: \"8005a47e-f340-48d5-98ce-a9e23187b376\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -131,7 +137,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7535809
+        "gn:id":7535809,
+        "ovtr:id":"8005a47e-f340-48d5-98ce-a9e23187b376"
     },
     "wof:country":"PL",
     "wof:geomhash":"1c8e67ded5675c2a661c0a51c064b24e",
@@ -146,7 +153,7 @@
         }
     ],
     "wof:id":1226774093,
-    "wof:lastmodified":1570052091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brzeziny",
     "wof:parent_id":1477751399,
     "wof:placetype":"locality",

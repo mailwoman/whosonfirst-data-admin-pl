@@ -28,6 +28,12 @@
     "lbl:bbox":"21.76607,52.63553,21.80607,52.67553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397908374929: \"6a278311-6eb0-44b4-adaa-7fa38e745113\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755723
+        "gn:id":755723,
+        "ovtr:id":"6a278311-6eb0-44b4-adaa-7fa38e745113"
     },
     "wof:country":"PL",
     "wof:geomhash":"9924310e818b956eab2ffbc7b19f9277",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225872723,
-    "wof:lastmodified":1570050282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wilcogeby",
     "wof:parent_id":1125285203,
     "wof:placetype":"locality",

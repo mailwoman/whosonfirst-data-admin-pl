@@ -28,6 +28,12 @@
     "lbl:bbox":"18.43052,51.84136,18.47052,51.88136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953057995935: \"0a494be5-71f6-495d-bda8-cefe582c54ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092428
+        "gn:id":3092428,
+        "ovtr:id":"0a494be5-71f6-495d-bda8-cefe582c54ce"
     },
     "wof:country":"PL",
     "wof:geomhash":"65af12b2f7612462337fd0d176815bf5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242605267,
-    "wof:lastmodified":1570042002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malgow",
     "wof:parent_id":1477752473,
     "wof:placetype":"locality",

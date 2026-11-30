@@ -28,6 +28,12 @@
     "lbl:bbox":"19.60789,51.84062,19.64789,51.88062",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384797530110: \"add5590d-e7aa-44e5-8a11-73dfdc72345c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3103669
+        "gn:id":3103669,
+        "ovtr:id":"add5590d-e7aa-44e5-8a11-73dfdc72345c"
     },
     "wof:country":"PL",
     "wof:geomhash":"73d76a7c2a5bc0b03070ea8fc317987e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326956323,
-    "wof:lastmodified":1570006273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bertolin",
     "wof:parent_id":1125282469,
     "wof:placetype":"locality",

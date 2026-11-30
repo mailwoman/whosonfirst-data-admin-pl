@@ -15,6 +15,16 @@
     "lbl:longitude":19.066665,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752237 name=Wnocnawek language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of 'W\u0142oc\u0142awek' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752237 name=Wocawek language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of 'W\u0142oc\u0142awek' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":52.654749,
     "mps:longitude":19.058959,
     "mz:hierarchy_label":1,
@@ -180,14 +190,10 @@
         "\u0412\u043b\u043e\u0446\u043b\u0430\u0432\u0435\u043a"
     ],
     "name:pol_x_colloquial":[
-        "Wloclawek",
-        "Wnocnawek"
+        "Wloclawek"
     ],
     "name:pol_x_preferred":[
         "W\u0142oc\u0142awek"
-    ],
-    "name:pol_x_variant":[
-        "Wocawek"
     ],
     "name:por_x_preferred":[
         "W\u0142oc\u0142awek"
@@ -334,7 +340,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854500,
+    "wof:lastmodified":1796066469,
     "wof:name":"W\u0142oc\u0142awek",
     "wof:parent_id":1125324799,
     "wof:placetype":"locality",

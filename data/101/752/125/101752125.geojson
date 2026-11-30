@@ -15,6 +15,13 @@
     "lbl:longitude":19.275912,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3097333: \"Jaworzno\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3097333"
+        }
+    ],
     "mps:latitude":50.196251,
     "mps:longitude":19.268659,
     "mz:hierarchy_label":1,
@@ -399,7 +406,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3097326,
+        "gn:id":3097333,
         "gp:id":497326,
         "pl-gugik:jpt_kod_je":"246801_1",
         "qs_pg:id":953686,
@@ -431,7 +438,7 @@
         }
     ],
     "wof:id":101752125,
-    "wof:lastmodified":1690854503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaworzno",
     "wof:parent_id":1125326759,
     "wof:placetype":"locality",

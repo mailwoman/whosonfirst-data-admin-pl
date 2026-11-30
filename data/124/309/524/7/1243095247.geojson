@@ -28,6 +28,12 @@
     "lbl:bbox":"20.55237,53.01722,20.59237,53.05722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742469385036: \"488bf3b8-7cff-4839-bc34-ded8a71f458a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":767754
+        "gn:id":767754,
+        "ovtr:id":"488bf3b8-7cff-4839-bc34-ded8a71f458a"
     },
     "wof:country":"PL",
     "wof:geomhash":"45b6cd8ba4d6cd76fe13dfc6a8af8cf9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243095247,
-    "wof:lastmodified":1570040824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozly Janowo",
     "wof:parent_id":1125304795,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"17.61381,52.1339,17.65381,52.1739",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380625520143: \"5f18360a-85e4-46db-8bd9-f5f5d80a3b59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085085
+        "gn:id":3085085,
+        "ovtr:id":"5f18360a-85e4-46db-8bd9-f5f5d80a3b59"
     },
     "wof:country":"PL",
     "wof:geomhash":"969bd953cc07c4cc6464bc5dcca83463",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276261955,
-    "wof:lastmodified":1570016701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Splawie",
     "wof:parent_id":1125324237,
     "wof:placetype":"locality",

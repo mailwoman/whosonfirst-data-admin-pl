@@ -28,6 +28,12 @@
     "lbl:bbox":"22.01375,52.72366,22.05375,52.76366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111294111993: \"a1de2a29-2576-4269-aa16-44bf07cc82b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":773436
+        "gn:id":773436,
+        "ovtr:id":"a1de2a29-2576-4269-aa16-44bf07cc82b6"
     },
     "wof:country":"PL",
     "wof:geomhash":"42615f86c94272a3fe4706b3fd448c70",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243580579,
-    "wof:lastmodified":1570043020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danilowo",
     "wof:parent_id":1125326675,
     "wof:placetype":"locality",

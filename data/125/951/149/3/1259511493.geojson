@@ -28,6 +28,12 @@
     "lbl:bbox":"16.2445,50.87565,16.2845,50.91565",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196077952342: \"0c174b2f-aa83-4896-9065-75598f7504da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085893
+        "gn:id":3085893,
+        "ovtr:id":"0c174b2f-aa83-4896-9065-75598f7504da"
     },
     "wof:country":"PL",
     "wof:geomhash":"45e7bae0a04bfaacb7560fbf2301460f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259511493,
-    "wof:lastmodified":1570047751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siodikowice",
     "wof:parent_id":1477752389,
     "wof:placetype":"locality",

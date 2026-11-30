@@ -15,6 +15,16 @@
     "lbl:longitude":19.702881,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752235 name=Pnock language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of 'P\u0142ock' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752235 name=Pock language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of 'P\u0142ock' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":52.553964,
     "mps:longitude":19.702881,
     "mz:hierarchy_label":1,
@@ -183,14 +193,10 @@
         "\u041f\u043b\u043e\u0446\u043a"
     ],
     "name:pol_x_colloquial":[
-        "Plock",
-        "Pnock"
+        "Plock"
     ],
     "name:pol_x_preferred":[
         "P\u0142ock"
-    ],
-    "name:pol_x_variant":[
-        "Pock"
     ],
     "name:por_x_preferred":[
         "P\u0142ock"
@@ -338,7 +344,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854484,
+    "wof:lastmodified":1796066469,
     "wof:name":"P\u0142ock",
     "wof:parent_id":1125278761,
     "wof:placetype":"locality",

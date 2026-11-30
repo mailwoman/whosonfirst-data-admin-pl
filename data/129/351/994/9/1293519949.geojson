@@ -28,6 +28,12 @@
     "lbl:bbox":"18.45201,51.46585,18.49201,51.50585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780465097689: \"103f3f01-680c-4a11-a81a-d5609b85284b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101305
+        "gn:id":3101305,
+        "ovtr:id":"103f3f01-680c-4a11-a81a-d5609b85284b"
     },
     "wof:country":"PL",
     "wof:geomhash":"b209aa55bc62eb1bc3698531f6e50704",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293519949,
-    "wof:lastmodified":1570015446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciolki",
     "wof:parent_id":1125288877,
     "wof:placetype":"locality",

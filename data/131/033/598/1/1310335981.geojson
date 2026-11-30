@@ -28,6 +28,12 @@
     "lbl:bbox":"20.07366,51.4273,20.11366,51.4673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338139411692: \"ba167aff-dd94-40ad-92cf-6dd76b3fe37d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":763181
+        "gn:id":763181,
+        "ovtr:id":"ba167aff-dd94-40ad-92cf-6dd76b3fe37d"
     },
     "wof:country":"PL",
     "wof:geomhash":"4e572cc9a2fa4373ce9d29a6f61667ae",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1310335981,
-    "wof:lastmodified":1570028659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olszowice",
     "wof:parent_id":1125324163,
     "wof:placetype":"locality",

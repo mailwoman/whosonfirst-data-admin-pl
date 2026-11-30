@@ -28,6 +28,12 @@
     "lbl:bbox":"19.93,50.61333,19.97,50.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037638793593: \"33e9da2f-975d-4106-bca0-bc87cbac87db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3098032
+        "gn:id":3098032,
+        "ovtr:id":"33e9da2f-975d-4106-bca0-bc87cbac87db"
     },
     "wof:country":"PL",
     "wof:geomhash":"a4b3550fed5306efd495091fc3889e0c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226084091,
-    "wof:lastmodified":1570052558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hebdzie",
     "wof:parent_id":1477751719,
     "wof:placetype":"locality",

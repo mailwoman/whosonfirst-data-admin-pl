@@ -28,6 +28,12 @@
     "lbl:bbox":"16.15849,52.34029,16.19849,52.38029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885943541627: \"1502ab3b-17dc-4dbc-a62f-b23c0c7afc0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094895
+        "gn:id":3094895,
+        "ovtr:id":"1502ab3b-17dc-4dbc-a62f-b23c0c7afc0b"
     },
     "wof:country":"PL",
     "wof:geomhash":"4c249f76708986ed69fdc9184236da07",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277008781,
-    "wof:lastmodified":1570016641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozielaski",
     "wof:parent_id":1125299267,
     "wof:placetype":"locality",

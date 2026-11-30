@@ -28,6 +28,12 @@
     "lbl:bbox":"23.78643,53.0829,23.82643,53.1229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488633307233: \"5c9ab568-ef4c-4f85-b188-c78b0622f000\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756017
+        "gn:id":756017,
+        "ovtr:id":"5c9ab568-ef4c-4f85-b188-c78b0622f000"
     },
     "wof:country":"PL",
     "wof:geomhash":"71ed21bf89b9180e04bec90042eed1d7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259811377,
-    "wof:lastmodified":1570048106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Werobie",
     "wof:parent_id":1477753025,
     "wof:placetype":"locality",

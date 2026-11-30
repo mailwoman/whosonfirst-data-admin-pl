@@ -28,6 +28,12 @@
     "lbl:bbox":"18.40622,51.08643,18.44622,51.12643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209880187731: \"8ff85963-9ff6-41e9-be73-e11bdc448b2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085410
+        "gn:id":3085410,
+        "ovtr:id":"8ff85963-9ff6-41e9-be73-e11bdc448b2a"
     },
     "wof:country":"PL",
     "wof:geomhash":"233cf353604ef8cba571ed29f8154577",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343294455,
-    "wof:lastmodified":1570011739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Smialki",
     "wof:parent_id":1125273561,
     "wof:placetype":"locality",

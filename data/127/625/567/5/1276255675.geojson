@@ -28,6 +28,12 @@
     "lbl:bbox":"21.92179,49.74762,21.96179,49.78762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239053319606: \"4fd3b596-77fb-4981-94b0-6933bff2fbf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762018
+        "gn:id":762018,
+        "ovtr:id":"4fd3b596-77fb-4981-94b0-6933bff2fbf4"
     },
     "wof:country":"PL",
     "wof:geomhash":"e8724880b7e2bd29effbf303c14df72f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276255675,
-    "wof:lastmodified":1570017816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plosina Gorna",
     "wof:parent_id":1125365935,
     "wof:placetype":"locality",

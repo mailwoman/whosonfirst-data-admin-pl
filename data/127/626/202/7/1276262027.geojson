@@ -28,6 +28,12 @@
     "lbl:bbox":"16.11333,52.13,16.15333,52.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484230100070: \"e385d8df-0d54-4866-8879-bf6a2f604c45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091610
+        "gn:id":3091610,
+        "ovtr:id":"e385d8df-0d54-4866-8879-bf6a2f604c45"
     },
     "wof:country":"PL",
     "wof:geomhash":"ccb067cdf88f9e7923be183ab6b87f82",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276262027,
-    "wof:lastmodified":1570016716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mlynsko",
     "wof:parent_id":1125391407,
     "wof:placetype":"locality",

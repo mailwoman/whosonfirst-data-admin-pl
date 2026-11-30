@@ -28,6 +28,12 @@
     "lbl:bbox":"21.12829,50.87895,21.16829,50.91895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309640697490: \"ccdf33c6-d312-4b46-983c-1adb55295f62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755476
+        "gn:id":755476,
+        "ovtr:id":"ccdf33c6-d312-4b46-983c-1adb55295f62"
     },
     "wof:country":"PL",
     "wof:geomhash":"aff3fa3fa270a80b541365a25bb8de50",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1192956423,
-    "wof:lastmodified":1570023809,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wlochy",
     "wof:parent_id":1125308301,
     "wof:placetype":"locality",

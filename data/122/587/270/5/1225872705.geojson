@@ -28,6 +28,12 @@
     "lbl:bbox":"22.31178,52.35572,22.35178,52.39572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220074405261: \"6e319bb9-c477-49c0-9cc1-78d939290343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":767617
+        "gn:id":767617,
+        "ovtr:id":"6e319bb9-c477-49c0-9cc1-78d939290343"
     },
     "wof:country":"PL",
     "wof:geomhash":"dc92b1686e137c9267010ae55f4f7ca7",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225872705,
-    "wof:lastmodified":1570050511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnodeby",
     "wof:parent_id":1477752793,
     "wof:placetype":"locality",

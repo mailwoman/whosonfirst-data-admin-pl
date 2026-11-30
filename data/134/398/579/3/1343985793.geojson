@@ -28,6 +28,12 @@
     "lbl:bbox":"22.36153,53.03509,22.40153,53.07509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995747144775: \"3718bd52-e148-4b54-974e-ea5ed5da5793\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755564
+        "gn:id":755564,
+        "ovtr:id":"3718bd52-e148-4b54-974e-ea5ed5da5793"
     },
     "wof:country":"PL",
     "wof:geomhash":"52df1819c0634daf5fc9a31693b6e1a0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343985793,
-    "wof:lastmodified":1570009170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wisniowek Wiertycze",
     "wof:parent_id":1477752227,
     "wof:placetype":"locality",

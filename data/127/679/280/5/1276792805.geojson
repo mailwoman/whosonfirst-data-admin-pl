@@ -28,6 +28,12 @@
     "lbl:bbox":"22.87339,52.61195,22.91339,52.65195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976172880841: \"65ee78d4-9d70-4cee-969f-44cd39d3c7f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":753880
+        "gn:id":753880,
+        "ovtr:id":"65ee78d4-9d70-4cee-969f-44cd39d3c7f6"
     },
     "wof:country":"PL",
     "wof:geomhash":"f19e8a802fcced3837019387d0b13b10",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276792805,
-    "wof:lastmodified":1570018500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamianowo",
     "wof:parent_id":1477751245,
     "wof:placetype":"locality",

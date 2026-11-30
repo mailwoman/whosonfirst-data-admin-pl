@@ -28,6 +28,12 @@
     "lbl:bbox":"18.01971,52.14857,18.05971,52.18857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547461145731: \"4c089a23-7a91-40a6-b5c0-8c2af36e6614\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093202
+        "gn:id":3093202,
+        "ovtr:id":"4c089a23-7a91-40a6-b5c0-8c2af36e6614"
     },
     "wof:country":"PL",
     "wof:geomhash":"817c25be427f9ed47fdc964df157b74c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293713935,
-    "wof:lastmodified":1570014174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lisieniec",
     "wof:parent_id":1477752463,
     "wof:placetype":"locality",

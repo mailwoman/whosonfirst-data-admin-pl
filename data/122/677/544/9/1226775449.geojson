@@ -28,6 +28,12 @@
     "lbl:bbox":"19.5524,49.6724,19.5924,49.7124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575159253180: \"6ceb7b1c-9474-4e01-b60e-66738acd0c39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7576320
+        "gn:id":7576320,
+        "ovtr:id":"6ceb7b1c-9474-4e01-b60e-66738acd0c39"
     },
     "wof:country":"PL",
     "wof:geomhash":"405dbfa58909449510228946986555e7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226775449,
-    "wof:lastmodified":1570052107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Przyslop",
     "wof:parent_id":1125304501,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.75285,50.84422,16.79285,50.88422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238260795402: \"56369bc5-7fb7-4dba-a053-71ff532bf2bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094084
+        "gn:id":3094084,
+        "ovtr:id":"56369bc5-7fb7-4dba-a053-71ff532bf2bd"
     },
     "wof:country":"PL",
     "wof:geomhash":"4b53b26d37936093b8bec1d85cf2cf65",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326956145,
-    "wof:lastmodified":1570006287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwiecinice Male",
     "wof:parent_id":1125290271,
     "wof:placetype":"locality",

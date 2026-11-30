@@ -28,6 +28,12 @@
     "lbl:bbox":"19.41481,50.32612,19.45481,50.36612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310392757665: \"19b6c1ec-e316-4b60-b51f-b279a0c83db6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3103252
+        "gn:id":3103252,
+        "ovtr:id":"19b6c1ec-e316-4b60-b51f-b279a0c83db6"
     },
     "wof:country":"PL",
     "wof:geomhash":"c405f3643b97030f3aa19298f88ea491",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259811481,
-    "wof:lastmodified":1570048235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bledow",
     "wof:parent_id":1125415835,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"19.86492,51.1494,19.90492,51.1894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386666177264: \"9bf74a8c-8456-4fc3-aa87-d7ad519b8cf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092546
+        "gn:id":3092546,
+        "ovtr:id":"9bf74a8c-8456-4fc3-aa87-d7ad519b8cf6"
     },
     "wof:country":"PL",
     "wof:geomhash":"691cbce49b58c1a93040ce1279c578d2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293319145,
-    "wof:lastmodified":1570012426,
+    "wof:lastmodified":1796066469,
     "wof:name":"MajLowice",
     "wof:parent_id":1477751857,
     "wof:placetype":"locality",

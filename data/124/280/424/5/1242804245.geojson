@@ -28,6 +28,12 @@
     "lbl:bbox":"18.67921,49.86918,18.71921,49.90918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987988012680: \"c22fa238-c049-4ade-95a7-9c9312fb2504\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3086542
+        "gn:id":3086542,
+        "ovtr:id":"c22fa238-c049-4ade-95a7-9c9312fb2504"
     },
     "wof:country":"PL",
     "wof:geomhash":"bd3b0da81182bc61d0deaeff32e52d66",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242804245,
-    "wof:lastmodified":1570041322,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rychuld",
     "wof:parent_id":1125314297,
     "wof:placetype":"locality",

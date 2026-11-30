@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12175878: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12175878"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8246066719762: \"b48dd039-4569-41d3-af64-6e607073f2e0\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12175878
+        "gn:id":12175878,
+        "ovtr:id":"b48dd039-4569-41d3-af64-6e607073f2e0"
     },
     "wof:country":"PL",
     "wof:geomhash":"5c4732c17536c0314a7d9e2dfd257ea4",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053209,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u015amieskowo",
     "wof:parent_id":1125282343,
     "wof:placetype":"locality",

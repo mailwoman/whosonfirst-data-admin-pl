@@ -28,6 +28,12 @@
     "lbl:bbox":"20.62503,49.67595,20.66503,49.71595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676576570476: \"77c19f66-b1f6-4985-9eea-1f809689c2fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":776090
+        "gn:id":776090,
+        "ovtr:id":"77c19f66-b1f6-4985-9eea-1f809689c2fa"
     },
     "wof:country":"PL",
     "wof:geomhash":"0cda6d0a29f4baac35164dfcad528541",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276256973,
-    "wof:lastmodified":1570017947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bialowoda",
     "wof:parent_id":1477752527,
     "wof:placetype":"locality",

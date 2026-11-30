@@ -28,6 +28,12 @@
     "lbl:bbox":"18.75609,49.96155,18.79609,50.00155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788748112177: \"0c197456-ce34-4365-86bd-5bffc9791d74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3095294
+        "gn:id":3095294,
+        "ovtr:id":"0c197456-ce34-4365-86bd-5bffc9791d74"
     },
     "wof:country":"PL",
     "wof:geomhash":"e809db09dbe99b74e0b5475d9c026cf1",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327259879,
-    "wof:lastmodified":1570006556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konradowo",
     "wof:parent_id":1125327813,
     "wof:placetype":"locality",

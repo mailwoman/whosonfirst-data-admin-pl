@@ -28,6 +28,12 @@
     "lbl:bbox":"20.71333,49.83,20.75333,49.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462627140997: \"41ccc8bf-0bea-4095-9e4f-e578d0d06594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -299,7 +305,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766572
+        "gn:id":766572,
+        "ovtr:id":"41ccc8bf-0bea-4095-9e4f-e578d0d06594"
     },
     "wof:country":"PL",
     "wof:geomhash":"b80b1a5c9ad63d826b6b5c3dd0ced5d5",
@@ -314,7 +321,7 @@
         }
     ],
     "wof:id":1242704305,
-    "wof:lastmodified":1570043238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leg",
     "wof:parent_id":1125285159,
     "wof:placetype":"locality",

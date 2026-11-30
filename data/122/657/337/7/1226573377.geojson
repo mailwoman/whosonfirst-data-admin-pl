@@ -28,6 +28,12 @@
     "lbl:bbox":"21.49239,52.75837,21.53239,52.79837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477289779400: \"b6305f76-4312-43b3-a949-ea6cabb7d61e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774288
+        "gn:id":774288,
+        "ovtr:id":"b6305f76-4312-43b3-a949-ea6cabb7d61e"
     },
     "wof:country":"PL",
     "wof:geomhash":"f5a1704ae29e2a8af911705208d02920",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226573377,
-    "wof:lastmodified":1570050060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chrzczanka",
     "wof:parent_id":1477753007,
     "wof:placetype":"locality",

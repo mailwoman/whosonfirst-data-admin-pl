@@ -28,6 +28,12 @@
     "lbl:bbox":"20.0685,50.60676,20.1085,50.64676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532141495523: \"b5acfbbe-21eb-4079-9bba-5cbb4fc1c45a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756711
+        "gn:id":756711,
+        "ovtr:id":"b5acfbbe-21eb-4079-9bba-5cbb4fc1c45a"
     },
     "wof:country":"PL",
     "wof:geomhash":"85f79fb276ec4f51a29f8c9d896de93f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277125111,
-    "wof:lastmodified":1570017575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trzcieniec",
     "wof:parent_id":1125350513,
     "wof:placetype":"locality",

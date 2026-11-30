@@ -28,6 +28,12 @@
     "lbl:bbox":"17.72985,52.559,17.76985,52.599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543201028418: \"8cb1eebb-506b-4f37-9bc9-a113dd9bb875\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094859
+        "gn:id":3094859,
+        "ovtr:id":"8cb1eebb-506b-4f37-9bc9-a113dd9bb875"
     },
     "wof:country":"PL",
     "wof:geomhash":"91318782e535c62f6e70ed549d61953f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243198677,
-    "wof:lastmodified":1570045311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozlowo",
     "wof:parent_id":1125282361,
     "wof:placetype":"locality",

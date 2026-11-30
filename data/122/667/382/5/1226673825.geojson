@@ -29,6 +29,12 @@
     "lbl:bbox":"20.49105,53.25779,20.53105,53.29779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877071958038: \"a01936fe-c7ac-4228-b1e4-59ac5f6b258a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764901
+        "gn:id":764901,
+        "ovtr:id":"a01936fe-c7ac-4228-b1e4-59ac5f6b258a"
     },
     "wof:country":"PL",
     "wof:geomhash":"21c42fd7e0a278d3ed8b9ce79492096d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226673825,
-    "wof:lastmodified":1570049807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miecznikowo Kolaki",
     "wof:parent_id":1477751457,
     "wof:placetype":"locality",

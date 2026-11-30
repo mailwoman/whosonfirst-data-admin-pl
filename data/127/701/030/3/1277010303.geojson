@@ -28,6 +28,12 @@
     "lbl:bbox":"22.91643,53.4833,22.95643,53.5233",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748512122944: \"eb68700f-8df9-4dc7-98f1-814d24244b9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":770179
+        "gn:id":770179,
+        "ovtr:id":"eb68700f-8df9-4dc7-98f1-814d24244b9f"
     },
     "wof:country":"PL",
     "wof:geomhash":"58e858acbebdc0ef1c184b7e584064f6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277010303,
-    "wof:lastmodified":1570016375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jedeszki",
     "wof:parent_id":1125385667,
     "wof:placetype":"locality",

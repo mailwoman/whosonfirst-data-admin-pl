@@ -28,6 +28,12 @@
     "lbl:bbox":"22.30119,52.08296,22.34119,52.12296",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047110001375: \"53f3be10-da86-4d41-8101-c92ed06c9e8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775545
+        "gn:id":775545,
+        "ovtr:id":"53f3be10-da86-4d41-8101-c92ed06c9e8b"
     },
     "wof:country":"PL",
     "wof:geomhash":"61c0f63ee8049c952458996d0021240b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326454967,
-    "wof:lastmodified":1570005740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borki Kostorki",
     "wof:parent_id":1125375645,
     "wof:placetype":"locality",

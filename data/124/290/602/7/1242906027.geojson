@@ -28,6 +28,12 @@
     "lbl:bbox":"20.42222,53.04245,20.46222,53.08245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173655079307: \"8172d18c-5954-4f3e-91ca-7cf14aaa48b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768408
+        "gn:id":768408,
+        "ovtr:id":"8172d18c-5954-4f3e-91ca-7cf14aaa48b1"
     },
     "wof:country":"PL",
     "wof:geomhash":"5ba18dd446e26451c9b22996dfa256c0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242906027,
-    "wof:lastmodified":1570043886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonia Wola Szydlowska",
     "wof:parent_id":1125363563,
     "wof:placetype":"locality",

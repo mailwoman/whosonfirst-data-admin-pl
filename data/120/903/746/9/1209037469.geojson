@@ -28,6 +28,12 @@
     "lbl:bbox":"19.17604,52.72253,19.21604,52.76253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592139847711: \"5060098f-0908-4d7c-a63f-f6ddf8c44468\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3099022
+        "gn:id":3099022,
+        "ovtr:id":"5060098f-0908-4d7c-a63f-f6ddf8c44468"
     },
     "wof:country":"PL",
     "wof:geomhash":"6b14ca90352973a41be6ed2e7b274354",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209037469,
-    "wof:lastmodified":1570021838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golabki",
     "wof:parent_id":1125304717,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.7987,51.15515,16.8387,51.19515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739132544832: \"b9be3bfb-82fd-4607-b577-ca81af029f06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7576432
+        "gn:id":7576432,
+        "ovtr:id":"b9be3bfb-82fd-4607-b577-ca81af029f06"
     },
     "wof:country":"PL",
     "wof:geomhash":"87a9b2deefe647b339ecfc81223d0afb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293719741,
-    "wof:lastmodified":1570014214,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zorawiniec",
     "wof:parent_id":1125328549,
     "wof:placetype":"locality",

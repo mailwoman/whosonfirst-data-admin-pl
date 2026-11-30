@@ -28,6 +28,12 @@
     "lbl:bbox":"21.72915,49.64248,21.76915,49.68248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860718131518: \"3b5b0701-40ab-4d76-b86e-81b575633601\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":772073
+        "gn:id":772073,
+        "ovtr:id":"3b5b0701-40ab-4d76-b86e-81b575633601"
     },
     "wof:country":"PL",
     "wof:geomhash":"b054235660fa05c5f37c84e9c740f773",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310138207,
-    "wof:lastmodified":1570026504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glowienka",
     "wof:parent_id":1477752023,
     "wof:placetype":"locality",

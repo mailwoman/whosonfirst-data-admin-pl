@@ -28,6 +28,12 @@
     "lbl:bbox":"20.86961,52.79673,20.90961,52.83673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281338073199: \"5e48ff2a-b169-46d8-97e5-df0e3e7a0df0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771900
+        "gn:id":771900,
+        "ovtr:id":"5e48ff2a-b169-46d8-97e5-df0e3e7a0df0"
     },
     "wof:country":"PL",
     "wof:geomhash":"8ddc4616c34815ac71b5bec877bc7c4e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259912301,
-    "wof:lastmodified":1570045553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golymin Polnoc",
     "wof:parent_id":1125350441,
     "wof:placetype":"locality",

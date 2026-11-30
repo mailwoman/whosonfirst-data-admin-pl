@@ -28,6 +28,12 @@
     "lbl:bbox":"20.05653,50.77495,20.09653,50.81495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025925698903: \"02ae6c3c-f8cc-4f92-941a-dbb843df5c32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":773061
+        "gn:id":773061,
+        "ovtr:id":"02ae6c3c-f8cc-4f92-941a-dbb843df5c32"
     },
     "wof:country":"PL",
     "wof:geomhash":"f74c9e8a44f0036cc579c094f4bd5c79",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293921733,
-    "wof:lastmodified":1570014918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolowatka",
     "wof:parent_id":1125394969,
     "wof:placetype":"locality",

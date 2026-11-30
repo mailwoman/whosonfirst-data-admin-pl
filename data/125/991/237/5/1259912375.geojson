@@ -28,6 +28,12 @@
     "lbl:bbox":"16.92918,50.66974,16.96918,50.70974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832217637158: \"d3bdf54c-df0b-4e2e-b6c7-7e90eb7263bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3097648
+        "gn:id":3097648,
+        "ovtr:id":"d3bdf54c-df0b-4e2e-b6c7-7e90eb7263bd"
     },
     "wof:country":"PL",
     "wof:geomhash":"2d86ad0c049505bf99b0324c93267db2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259912375,
-    "wof:lastmodified":1570045549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jankowka",
     "wof:parent_id":1477751911,
     "wof:placetype":"locality",

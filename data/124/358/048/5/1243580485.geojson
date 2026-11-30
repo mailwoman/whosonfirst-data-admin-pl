@@ -28,6 +28,12 @@
     "lbl:bbox":"19.55427,52.15815,19.59427,52.19815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431946701634: \"5877ed1b-8334-45b7-8ea6-e4b55eeac477\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085015
+        "gn:id":3085015,
+        "ovtr:id":"5877ed1b-8334-45b7-8ea6-e4b55eeac477"
     },
     "wof:country":"PL",
     "wof:geomhash":"1f40951f584edc4072f8ae77e88cf76a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243580485,
-    "wof:lastmodified":1570042729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stanislawice",
     "wof:parent_id":1125350363,
     "wof:placetype":"locality",

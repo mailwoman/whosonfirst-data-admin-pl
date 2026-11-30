@@ -28,6 +28,12 @@
     "lbl:bbox":"18.70354,51.99629,18.74354,52.03629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773005539160: \"a9d8d228-07d9-43b1-a9f1-c480a40a2c7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093678
+        "gn:id":3093678,
+        "ovtr:id":"a9d8d228-07d9-43b1-a9f1-c480a40a2c7e"
     },
     "wof:country":"PL",
     "wof:geomhash":"3966001159c6befa00a4cc76d0a0c50b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260006105,
-    "wof:lastmodified":1570024707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leg Wielki",
     "wof:parent_id":1125311273,
     "wof:placetype":"locality",

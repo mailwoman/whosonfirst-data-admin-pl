@@ -28,6 +28,12 @@
     "lbl:bbox":"20.98,49.68,21.02,49.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560456464250: \"9dbb272c-0819-4193-a007-3c0f9cd82955\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761687
+        "gn:id":761687,
+        "ovtr:id":"9dbb272c-0819-4193-a007-3c0f9cd82955"
     },
     "wof:country":"PL",
     "wof:geomhash":"a4b8b3cde883359e65f09a82bfb43845",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326756799,
-    "wof:lastmodified":1570005595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pogwizdow",
     "wof:parent_id":1477752761,
     "wof:placetype":"locality",

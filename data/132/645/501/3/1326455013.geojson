@@ -28,6 +28,12 @@
     "lbl:bbox":"21.76333,51.53,21.80333,51.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697905084850: \"d42c0694-c570-439d-8db3-c6f37ce7689b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761404
+        "gn:id":761404,
+        "ovtr:id":"d42c0694-c570-439d-8db3-c6f37ce7689b"
     },
     "wof:country":"PL",
     "wof:geomhash":"0636b31c2d7c7ff413c5c2903dca7a61",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326455013,
-    "wof:lastmodified":1570005786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Posiolek",
     "wof:parent_id":1477752107,
     "wof:placetype":"locality",

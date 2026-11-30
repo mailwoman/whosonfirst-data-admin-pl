@@ -28,6 +28,12 @@
     "lbl:bbox":"21.87891,50.36322,21.91891,50.40322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707147231441: \"18fac26e-31e8-460d-8076-1c6375279041\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757834
+        "gn:id":757834,
+        "ovtr:id":"18fac26e-31e8-460d-8076-1c6375279041"
     },
     "wof:country":"PL",
     "wof:geomhash":"2fb0c2d5ccfe424e3ac308e2e88fdc61",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310237501,
-    "wof:lastmodified":1570026359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sudoly",
     "wof:parent_id":1125365421,
     "wof:placetype":"locality",

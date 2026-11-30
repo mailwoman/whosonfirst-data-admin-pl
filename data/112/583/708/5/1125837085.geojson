@@ -18,6 +18,12 @@
     "lbl:longitude":21.13332,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778000132714: \"1967502c-8ddf-408f-bc1b-1e6d3cdcfcfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -76,6 +82,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":756197,
+        "ovtr:id":"1967502c-8ddf-408f-bc1b-1e6d3cdcfcfc",
         "qs_pg:id":553049,
         "wd:id":"Q6208200"
     },
@@ -93,7 +100,7 @@
         }
     ],
     "wof:id":1125837085,
-    "wof:lastmodified":1690855659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jod\u0142\u00f3wka-Wa\u0142ki",
     "wof:parent_id":1125387085,
     "wof:placetype":"locality",

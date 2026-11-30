@@ -28,6 +28,12 @@
     "lbl:bbox":"18.6968,51.49006,18.7368,51.53006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967500353426: \"8f6646d2-3582-4410-9a11-532ab55afaae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102199
+        "gn:id":3102199,
+        "ovtr:id":"8f6646d2-3582-4410-9a11-532ab55afaae"
     },
     "wof:country":"PL",
     "wof:geomhash":"0037162b271586f3ece6a1c03b24fedc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243288729,
-    "wof:lastmodified":1570044941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budziczno",
     "wof:parent_id":1477752195,
     "wof:placetype":"locality",

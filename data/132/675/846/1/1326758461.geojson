@@ -28,6 +28,12 @@
     "lbl:bbox":"22.56333,50.28,22.60333,50.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230534843759: \"6539fa06-3ed8-4ec9-a598-b2ae250c0277\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761802
+        "gn:id":761802,
+        "ovtr:id":"6539fa06-3ed8-4ec9-a598-b2ae250c0277"
     },
     "wof:country":"PL",
     "wof:geomhash":"541fbf6ca8c49ee9d9b15b025bbba327",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326758461,
-    "wof:lastmodified":1570005559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podlug",
     "wof:parent_id":1125374821,
     "wof:placetype":"locality",

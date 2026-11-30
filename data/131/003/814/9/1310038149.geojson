@@ -28,6 +28,12 @@
     "lbl:bbox":"22.82679,53.9593,22.86679,53.9993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536183458593: \"df38a0f6-a4f0-4b6d-bc3d-7390cc7fbe4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766991
+        "gn:id":766991,
+        "ovtr:id":"df38a0f6-a4f0-4b6d-bc3d-7390cc7fbe4a"
     },
     "wof:country":"PL",
     "wof:geomhash":"327b03ae5c3f532df16b24b19cd0c59d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310038149,
-    "wof:lastmodified":1570028284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurianki",
     "wof:parent_id":1477751527,
     "wof:placetype":"locality",

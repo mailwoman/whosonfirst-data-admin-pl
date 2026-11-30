@@ -28,6 +28,12 @@
     "lbl:bbox":"21.90595,52.01274,21.94595,52.05274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914959415309: \"d118942b-3bc4-4b49-a5fd-77fab4562174\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766033
+        "gn:id":766033,
+        "ovtr:id":"d118942b-3bc4-4b49-a5fd-77fab4562174"
     },
     "wof:country":"PL",
     "wof:geomhash":"2d7323556cae0779cf3c52a85bb26aca",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1209342389,
-    "wof:lastmodified":1570022633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lomnica",
     "wof:parent_id":1125289049,
     "wof:placetype":"locality",

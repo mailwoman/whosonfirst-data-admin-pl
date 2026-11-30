@@ -28,6 +28,12 @@
     "lbl:bbox":"21.89667,52.59667,21.93667,52.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781981333073: \"24e8d5f1-f517-4490-b19a-22485308f822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":759914
+        "gn:id":759914,
+        "ovtr:id":"24e8d5f1-f517-4490-b19a-22485308f822"
     },
     "wof:country":"PL",
     "wof:geomhash":"36a7a6e163e42ce8a21bbd3e0ea95725",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293616757,
-    "wof:lastmodified":1570014736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rybie",
     "wof:parent_id":1125285203,
     "wof:placetype":"locality",

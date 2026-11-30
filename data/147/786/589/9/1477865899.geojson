@@ -12,6 +12,12 @@
     "iso:country":"PL",
     "lbl:latitude":50.908751,
     "lbl:longitude":20.724407,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251695693298: \"d8846de4-08a3-4128-a48f-0bd23bb92695\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":50.908751,
     "mps:longitude":20.724407,
     "mz:hierarchy_label":1,
@@ -41,6 +47,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"d8846de4-08a3-4128-a48f-0bd23bb92695",
         "pl-gugik:jpt_kod_je":"260409_2"
     },
     "wof:coterminous":[
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1477865899,
-    "wof:lastmodified":1570054641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mas\u0142\u00f3w",
     "wof:parent_id":1125324789,
     "wof:placetype":"locality",

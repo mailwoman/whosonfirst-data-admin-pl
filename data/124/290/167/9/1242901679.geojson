@@ -28,6 +28,12 @@
     "lbl:bbox":"17.46722,53.0599,17.50722,53.0999",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755421685006: \"ddcea5da-39c3-4292-b46e-f5d67e575b78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3100532
+        "gn:id":3100532,
+        "ovtr:id":"ddcea5da-39c3-4292-b46e-f5d67e575b78"
     },
     "wof:country":"PL",
     "wof:geomhash":"f3548475f009a86cd0ce401b6b6d54f3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242901679,
-    "wof:lastmodified":1570043757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Debogorski Mlyn",
     "wof:parent_id":1125282625,
     "wof:placetype":"locality",

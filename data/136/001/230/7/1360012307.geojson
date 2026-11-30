@@ -28,6 +28,12 @@
     "lbl:bbox":"20.0442,51.71181,20.0842,51.75181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221525729712: \"165be28a-ceda-46b9-98db-0c0cf0e5776e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766072
+        "gn:id":766072,
+        "ovtr:id":"165be28a-ceda-46b9-98db-0c0cf0e5776e"
     },
     "wof:country":"PL",
     "wof:geomhash":"5801dc2347cc39f624b73cc501832ebf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360012307,
-    "wof:lastmodified":1570029456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lochowek",
     "wof:parent_id":1125350471,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.96243,50.08764,21.00243,50.12764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862318104024: \"30357a7d-88c8-406d-811a-6e4b53b10156\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":754577
+        "gn:id":754577,
+        "ovtr:id":"30357a7d-88c8-406d-811a-6e4b53b10156"
     },
     "wof:country":"PL",
     "wof:geomhash":"ed6e2115d62b8885b713cbc2ccf50daa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310038207,
-    "wof:lastmodified":1570028087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wymysl",
     "wof:parent_id":1125414191,
     "wof:placetype":"locality",

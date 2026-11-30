@@ -28,6 +28,12 @@
     "lbl:bbox":"20.33724,52.30345,20.37724,52.34345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730766125191: \"eeb7c7e6-c3b8-4adf-8624-26b653994afc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755486
+        "gn:id":755486,
+        "ovtr:id":"eeb7c7e6-c3b8-4adf-8624-26b653994afc"
     },
     "wof:country":"PL",
     "wof:geomhash":"aa3093dcb6d084f4cdf4d4aef5add9f9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276361129,
-    "wof:lastmodified":1570019443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wladyslawow",
     "wof:parent_id":1125302089,
     "wof:placetype":"locality",

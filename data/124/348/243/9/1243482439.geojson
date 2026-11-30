@@ -28,6 +28,12 @@
     "lbl:bbox":"18.09667,53.69667,18.13667,53.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056161976376: \"7a170737-7823-48ce-a011-986800c35b99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092501
+        "gn:id":3092501,
+        "ovtr:id":"7a170737-7823-48ce-a011-986800c35b99"
     },
     "wof:country":"PL",
     "wof:geomhash":"804001be561b8b9de29f1c4c5c37e6fd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243482439,
-    "wof:lastmodified":1570042323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Glowka",
     "wof:parent_id":1125295877,
     "wof:placetype":"locality",

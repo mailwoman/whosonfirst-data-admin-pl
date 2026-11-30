@@ -28,6 +28,12 @@
     "lbl:bbox":"22.91507,50.87433,22.95507,50.91433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801497467850: \"ad335309-e4dc-4f3d-86c2-3df7a9a0334d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757884
+        "gn:id":757884,
+        "ovtr:id":"ad335309-e4dc-4f3d-86c2-3df7a9a0334d"
     },
     "wof:country":"PL",
     "wof:geomhash":"5e8c3ebf5b3296abb6a1f297e54ab21f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309938409,
-    "wof:lastmodified":1570035961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suchelipie",
     "wof:parent_id":1125372719,
     "wof:placetype":"locality",

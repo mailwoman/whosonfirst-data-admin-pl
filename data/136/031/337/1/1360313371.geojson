@@ -28,6 +28,12 @@
     "lbl:bbox":"18.33839,54.38277,18.37839,54.42277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240281687209: \"3cb79b61-d4b7-4c84-8524-869b85a91c03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091222
+        "gn:id":3091222,
+        "ovtr:id":"3cb79b61-d4b7-4c84-8524-869b85a91c03"
     },
     "wof:country":"PL",
     "wof:geomhash":"83e808c5243fbe48ea9ab398737017a3",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1360313371,
-    "wof:lastmodified":1570028828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Myszewko",
     "wof:parent_id":1125282305,
     "wof:placetype":"locality",

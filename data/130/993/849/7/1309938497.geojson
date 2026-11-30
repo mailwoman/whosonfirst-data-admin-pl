@@ -28,6 +28,12 @@
     "lbl:bbox":"19.76808,51.95686,19.80808,51.99686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506283321473: \"0ee72a66-0166-4989-a84d-9e9c7baed2d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089776
+        "gn:id":3089776,
+        "ovtr:id":"0ee72a66-0166-4989-a84d-9e9c7baed2d9"
     },
     "wof:country":"PL",
     "wof:geomhash":"f1cb3aceb5b5acbe2a1c1dc7d2f689e4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309938497,
-    "wof:lastmodified":1570035945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostroleka",
     "wof:parent_id":1477751343,
     "wof:placetype":"locality",

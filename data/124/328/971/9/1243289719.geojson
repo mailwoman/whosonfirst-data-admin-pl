@@ -28,6 +28,12 @@
     "lbl:bbox":"19.7996,51.07261,19.8396,51.11261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587170775653: \"86055b45-2160-4d7b-9ee8-993e4b167660\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3097439
+        "gn:id":3097439,
+        "ovtr:id":"86055b45-2160-4d7b-9ee8-993e4b167660"
     },
     "wof:country":"PL",
     "wof:geomhash":"e02e0799bc21e1ba05d7b341c2c6c6e2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243289719,
-    "wof:lastmodified":1570045044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaskolki",
     "wof:parent_id":1477752607,
     "wof:placetype":"locality",

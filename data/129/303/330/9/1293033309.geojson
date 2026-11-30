@@ -28,6 +28,12 @@
     "lbl:bbox":"20.11819,52.72669,20.15819,52.76669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936453098574: \"b2e39247-c51b-48b3-b8cc-a251f3ca55b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":759639
+        "gn:id":759639,
+        "ovtr:id":"b2e39247-c51b-48b3-b8cc-a251f3ca55b6"
     },
     "wof:country":"PL",
     "wof:geomhash":"467625338e05ecb57b07decb75f4fcfa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293033309,
-    "wof:lastmodified":1570014946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salkowo",
     "wof:parent_id":1477751331,
     "wof:placetype":"locality",

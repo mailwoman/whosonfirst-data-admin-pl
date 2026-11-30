@@ -12,6 +12,13 @@
     "iso:country":"PL",
     "lbl:latitude":50.903115,
     "lbl:longitude":15.734433,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3097257: \"Jelenia G\u00f3ra\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3097257"
+        }
+    ],
     "mps:latitude":50.883213,
     "mps:longitude":15.695764,
     "mz:hierarchy_label":1,
@@ -165,6 +172,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3097257,
         "pl-gugik:jpt_kod_je":"026101_1"
     },
     "wof:coterminous":[
@@ -186,7 +194,7 @@
         }
     ],
     "wof:id":1477863727,
-    "wof:lastmodified":1669139960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jelenia G\u00f3ra",
     "wof:parent_id":1125415081,
     "wof:placetype":"locality",

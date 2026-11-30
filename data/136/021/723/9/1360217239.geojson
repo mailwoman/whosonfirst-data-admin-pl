@@ -28,6 +28,12 @@
     "lbl:bbox":"22.24105,50.75876,22.28105,50.79876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446521721530: \"9eba4f01-fddd-4099-bc0e-b2fb7b954fea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775830
+        "gn:id":775830,
+        "ovtr:id":"9eba4f01-fddd-4099-bc0e-b2fb7b954fea"
     },
     "wof:country":"PL",
     "wof:geomhash":"33a922efa87b721f2fb2feafe27c8ba7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360217239,
-    "wof:lastmodified":1570030246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blojce",
     "wof:parent_id":1125289325,
     "wof:placetype":"locality",

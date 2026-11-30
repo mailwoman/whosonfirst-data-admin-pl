@@ -18,6 +18,12 @@
     "lbl:longitude":18.25541,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421248256235: \"ed87fa4e-8e85-4c9c-8f5c-91a16b03d85c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -59,6 +65,7 @@
     "wof:concordances":{
         "gn:id":3093839,
         "gp:id":503899,
+        "ovtr:id":"ed87fa4e-8e85-4c9c-8f5c-91a16b03d85c",
         "qs_pg:id":300951
     },
     "wof:country":"PL",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1126007637,
-    "wof:lastmodified":1570038749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lasowice Mae",
     "wof:parent_id":1477752353,
     "wof:placetype":"locality",

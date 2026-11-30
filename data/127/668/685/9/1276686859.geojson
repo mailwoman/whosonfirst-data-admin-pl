@@ -28,6 +28,12 @@
     "lbl:bbox":"18.66918,53.25272,18.70918,53.29272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781711921412: \"7a25b28f-f742-4acd-9ce9-499c9b0c9ee8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083617
+        "gn:id":3083617,
+        "ovtr:id":"7a25b28f-f742-4acd-9ce9-499c9b0c9ee8"
     },
     "wof:country":"PL",
     "wof:geomhash":"cda46cb35e1adf0fc9d1c36077d28e1c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276686859,
-    "wof:lastmodified":1570017258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sztrucfon",
     "wof:parent_id":1477752229,
     "wof:placetype":"locality",

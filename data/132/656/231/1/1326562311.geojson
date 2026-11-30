@@ -28,6 +28,12 @@
     "lbl:bbox":"20.54953,51.94899,20.58953,51.98899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508237765665: \"37bdaff2-571d-4ca5-b4a3-a97b798d7e99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774174
+        "gn:id":774174,
+        "ovtr:id":"37bdaff2-571d-4ca5-b4a3-a97b798d7e99"
     },
     "wof:country":"PL",
     "wof:geomhash":"5980a06b346518a1fb5ce66a1016cc9e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326562311,
-    "wof:lastmodified":1570005975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciemne Gnojna",
     "wof:parent_id":1125371963,
     "wof:placetype":"locality",

@@ -12,6 +12,12 @@
     "iso:country":"PL",
     "lbl:latitude":51.807566,
     "lbl:longitude":19.455232,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223284895028: \"aaee270b-746d-4077-91b3-3f5c833e6be9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.807566,
     "mps:longitude":19.455232,
     "mz:hierarchy_label":1,
@@ -31,6 +37,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"aaee270b-746d-4077-91b3-3f5c833e6be9",
         "pl-gugik:jpt_kod_je":"106102_9"
     },
     "wof:country":"PL",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1477921695,
-    "wof:lastmodified":1570056128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ba\u0142uty",
     "wof:parent_id":101913783,
     "wof:placetype":"borough",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.221,53.09774,20.261,53.13774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041923388854: \"728a9ca9-17aa-4dc1-b06d-623a77a0cc81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756539
+        "gn:id":756539,
+        "ovtr:id":"728a9ca9-17aa-4dc1-b06d-623a77a0cc81"
     },
     "wof:country":"PL",
     "wof:geomhash":"93a7fc690aa837974fef7f51a4d0693b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209447697,
-    "wof:lastmodified":1570023297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turza Mala",
     "wof:parent_id":1125350657,
     "wof:placetype":"locality",

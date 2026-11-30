@@ -26,6 +26,12 @@
     "lbl:bbox":"21.16333,49.99667,21.20333,50.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835154398518: \"fb3dee62-9799-4dad-bbe8-b660333b9360\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":753050
+        "gn:id":753050,
+        "ovtr:id":"fb3dee62-9799-4dad-bbe8-b660333b9360"
     },
     "wof:country":"PL",
     "wof:geomhash":"e16128fef4823ef52a1977a9a3bfc509",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293319011,
-    "wof:lastmodified":1570012393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zurawieniec",
     "wof:parent_id":1125275999,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"23.07052,53.61603,23.11052,53.65603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575759156291: \"ee02a94d-7440-4f03-a7a6-0d5b3e4e501a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":760064
+        "gn:id":760064,
+        "ovtr:id":"ee02a94d-7440-4f03-a7a6-0d5b3e4e501a"
     },
     "wof:country":"PL",
     "wof:geomhash":"70fa2d74c88bab132579556ad208b0a0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276475361,
-    "wof:lastmodified":1570018151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rudkowszczyzna",
     "wof:parent_id":1125289651,
     "wof:placetype":"locality",

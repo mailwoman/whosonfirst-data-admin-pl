@@ -28,6 +28,12 @@
     "lbl:bbox":"18.74279,51.15778,18.78279,51.19778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897537393945: \"45f71ac4-25f9-4560-acce-413c5e8a97d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3082343
+        "gn:id":3082343,
+        "ovtr:id":"45f71ac4-25f9-4560-acce-413c5e8a97d2"
     },
     "wof:country":"PL",
     "wof:geomhash":"1e905d4ccaeceb9a48515f89fb9cc932",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343688447,
-    "wof:lastmodified":1570010816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wieclawy",
     "wof:parent_id":1477752513,
     "wof:placetype":"locality",

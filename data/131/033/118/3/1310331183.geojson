@@ -28,6 +28,12 @@
     "lbl:bbox":"18.69094,52.25965,18.73094,52.29965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812738819599: \"83fbb46f-f395-4245-9cb4-c6aa5b923e4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089269
+        "gn:id":3089269,
+        "ovtr:id":"83fbb46f-f395-4245-9cb4-c6aa5b923e4a"
     },
     "wof:country":"PL",
     "wof:geomhash":"c7d729069f257dc1562b981df8310fca",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310331183,
-    "wof:lastmodified":1570028582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perlowo",
     "wof:parent_id":1477752335,
     "wof:placetype":"locality",

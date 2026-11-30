@@ -28,6 +28,12 @@
     "lbl:bbox":"19.907,51.08461,19.947,51.12461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869414502455: \"fb182d67-2b4e-401b-b1e0-c6777e99adda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102213
+        "gn:id":3102213,
+        "ovtr:id":"fb182d67-2b4e-401b-b1e0-c6777e99adda"
     },
     "wof:country":"PL",
     "wof:geomhash":"7ac1d4976349c5db54887647238a2bc8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343884739,
-    "wof:lastmodified":1570012297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budy Nosalewice",
     "wof:parent_id":1125282419,
     "wof:placetype":"locality",

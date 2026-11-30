@@ -15,6 +15,12 @@
     "lbl:longitude":18.018104,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289656860612: \"248ada3b-94d8-4b54-b338-47184db1b527\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":50.486248,
     "mps:longitude":18.023375,
     "mz:hierarchy_label":1,
@@ -153,6 +159,7 @@
     "wof:concordances":{
         "gn:id":3099048,
         "gp:id":24548509,
+        "ovtr:id":"248ada3b-94d8-4b54-b338-47184db1b527",
         "pl-gugik:jpt_kod_je":"160501_4",
         "qs_pg:id":1115357,
         "wd:id":"Q1001307",
@@ -174,7 +181,7 @@
         }
     ],
     "wof:id":101841625,
-    "wof:lastmodified":1690854854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gogolin",
     "wof:parent_id":1125330421,
     "wof:placetype":"locality",

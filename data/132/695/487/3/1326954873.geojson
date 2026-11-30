@@ -29,6 +29,12 @@
     "lbl:bbox":"18.88,52.96333,18.92,53.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930683105324: \"cce1345a-1990-4d85-b556-4e531c11f92c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3096391
+        "gn:id":3096391,
+        "ovtr:id":"cce1345a-1990-4d85-b556-4e531c11f92c"
     },
     "wof:country":"PL",
     "wof:geomhash":"3ea7ca60247d8953883d88b2576ec50a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326954873,
-    "wof:lastmodified":1570006327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazmierzewo",
     "wof:parent_id":1125290563,
     "wof:placetype":"locality",

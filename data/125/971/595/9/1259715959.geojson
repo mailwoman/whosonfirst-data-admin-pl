@@ -28,6 +28,12 @@
     "lbl:bbox":"19.31771,50.33075,19.35771,50.37075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232835822158: \"ac3276b3-0774-4a9f-b440-5dfd70580205\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093090
+        "gn:id":3093090,
+        "ovtr:id":"ac3276b3-0774-4a9f-b440-5dfd70580205"
     },
     "wof:country":"PL",
     "wof:geomhash":"7dd114f9a3990faee03d5272a4c1b1c5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259715959,
-    "wof:lastmodified":1570046393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Losien",
     "wof:parent_id":1125415835,
     "wof:placetype":"locality",

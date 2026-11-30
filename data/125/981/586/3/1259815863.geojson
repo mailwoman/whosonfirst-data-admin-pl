@@ -28,6 +28,12 @@
     "lbl:bbox":"19.21599,51.68278,19.25599,51.72278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938211556655: \"eceee44b-654f-4373-ae75-d9215ab85e8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3079858
+        "gn:id":3079858,
+        "ovtr:id":"eceee44b-654f-4373-ae75-d9215ab85e8e"
     },
     "wof:country":"PL",
     "wof:geomhash":"bf0c9cf2d3088e3a85635050f12f70e0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259815863,
-    "wof:lastmodified":1570048004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zytowice Male",
     "wof:parent_id":1477752861,
     "wof:placetype":"locality",

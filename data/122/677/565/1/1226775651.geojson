@@ -28,6 +28,12 @@
     "lbl:bbox":"19.04111,51.90792,19.08111,51.94792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960435733907: \"57fef1c1-0e69-4a56-8c23-86d07be51d0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3100215
+        "gn:id":3100215,
+        "ovtr:id":"57fef1c1-0e69-4a56-8c23-86d07be51d0e"
     },
     "wof:country":"PL",
     "wof:geomhash":"0bbcf4beb538d521f82b342cc9ad2255",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226775651,
-    "wof:lastmodified":1570052147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Domaniew",
     "wof:parent_id":1125385741,
     "wof:placetype":"locality",

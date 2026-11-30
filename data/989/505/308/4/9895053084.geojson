@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11952484: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11952484"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8263026175860: \"3d85bf67-c55e-4460-80dd-584619f21a31\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11952484
+        "gn:id":11952484,
+        "ovtr:id":"3d85bf67-c55e-4460-80dd-584619f21a31"
     },
     "wof:country":"PL",
     "wof:geomhash":"0deabec7663b7002b711f48fe9a12956",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053084,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"G\u00e4blitz",
     "wof:parent_id":1477752029,
     "wof:placetype":"locality",

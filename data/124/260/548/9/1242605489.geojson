@@ -28,6 +28,12 @@
     "lbl:bbox":"18.03,53.36333,18.07,53.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906539401877: \"630fc337-3450-4a8b-8ed0-626c93bd1ebc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3086721
+        "gn:id":3086721,
+        "ovtr:id":"630fc337-3450-4a8b-8ed0-626c93bd1ebc"
     },
     "wof:country":"PL",
     "wof:geomhash":"e99bca2c275d99779af428febed65ef2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242605489,
-    "wof:lastmodified":1570042188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rudzinek",
     "wof:parent_id":1125356747,
     "wof:placetype":"locality",

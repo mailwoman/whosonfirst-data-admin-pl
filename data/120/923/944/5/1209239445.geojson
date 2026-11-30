@@ -28,6 +28,12 @@
     "lbl:bbox":"16.5364,51.16644,16.5764,51.20644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291670408728: \"4a1096bf-a37e-481a-98f7-087823c684d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7534602
+        "gn:id":7534602,
+        "ovtr:id":"4a1096bf-a37e-481a-98f7-087823c684d2"
     },
     "wof:country":"PL",
     "wof:geomhash":"09a7fc3b0f33b0f866592a118c28bc75",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209239445,
-    "wof:lastmodified":1570021250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jastzebce",
     "wof:parent_id":1125396931,
     "wof:placetype":"locality",

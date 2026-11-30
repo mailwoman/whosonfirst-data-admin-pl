@@ -28,6 +28,12 @@
     "lbl:bbox":"20.18799,52.28763,20.22799,52.32763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665939341246: \"50fc3325-5097-4e4e-bf34-47c798740f97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":776182
+        "gn:id":776182,
+        "ovtr:id":"50fc3325-5097-4e4e-bf34-47c798740f97"
     },
     "wof:country":"PL",
     "wof:geomhash":"420ac4042144f7890f486d3fb5e0c519",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259609783,
-    "wof:lastmodified":1570047333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biala Gora",
     "wof:parent_id":1477751559,
     "wof:placetype":"locality",

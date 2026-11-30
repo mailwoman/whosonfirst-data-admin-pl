@@ -26,6 +26,12 @@
     "lbl:bbox":"20.90267,50.28524,20.94267,50.32524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234872225898: \"940aa487-0867-4ed5-801f-8a14b982c1d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769312
+        "gn:id":769312,
+        "ovtr:id":"940aa487-0867-4ed5-801f-8a14b982c1d4"
     },
     "wof:country":"PL",
     "wof:geomhash":"990f0975f9ce66fa68940f3fb68fe716",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193164949,
-    "wof:lastmodified":1570024534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kepa Boleslawska",
     "wof:parent_id":1125282687,
     "wof:placetype":"locality",

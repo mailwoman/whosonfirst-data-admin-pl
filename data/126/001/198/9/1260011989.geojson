@@ -28,6 +28,12 @@
     "lbl:bbox":"22.13506,50.72429,22.17506,50.76429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688718967853: \"a3dde9ec-0f34-4f3d-a1af-96cdf87b0a67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768570
+        "gn:id":768570,
+        "ovtr:id":"a3dde9ec-0f34-4f3d-a1af-96cdf87b0a67"
     },
     "wof:country":"PL",
     "wof:geomhash":"94515405142f83370b775ae8297de5fb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260011989,
-    "wof:lastmodified":1570025261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonia Lysakow",
     "wof:parent_id":1125375929,
     "wof:placetype":"locality",

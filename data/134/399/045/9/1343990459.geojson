@@ -28,6 +28,12 @@
     "lbl:bbox":"21.38,49.56333,21.42,49.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322163127209: \"12bdf944-90e5-46a9-bf4c-3d6bfe51de5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":770861
+        "gn:id":770861,
+        "ovtr:id":"12bdf944-90e5-46a9-bf4c-3d6bfe51de5e"
     },
     "wof:country":"PL",
     "wof:geomhash":"b083b0899925dbc718ed477721d4ff8a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343990459,
-    "wof:lastmodified":1570009391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huta Pielgizymska",
     "wof:parent_id":1125285241,
     "wof:placetype":"locality",

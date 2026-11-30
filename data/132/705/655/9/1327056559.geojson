@@ -28,6 +28,12 @@
     "lbl:bbox":"19.54667,52.68,19.58667,52.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148301819690: \"fabd82b8-b0ce-480d-80cf-7d966d78de17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092717
+        "gn:id":3092717,
+        "ovtr:id":"fabd82b8-b0ce-480d-80cf-7d966d78de17"
     },
     "wof:country":"PL",
     "wof:geomhash":"62400987d9c8e13e5d290afcceb0ab65",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327056559,
-    "wof:lastmodified":1570006883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukoszyn Byki",
     "wof:parent_id":1125363531,
     "wof:placetype":"locality",

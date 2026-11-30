@@ -28,6 +28,12 @@
     "lbl:bbox":"22.35589,51.47303,22.39589,51.51303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814134292283: \"f8d1b116-4900-43ee-b65f-b6dcc06fdb11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768686
+        "gn:id":768686,
+        "ovtr:id":"f8d1b116-4900-43ee-b65f-b6dcc06fdb11"
     },
     "wof:country":"PL",
     "wof:geomhash":"79d3cc2b08f94d19b663baafbd85671f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225877007,
-    "wof:lastmodified":1570050265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonia Golab",
     "wof:parent_id":1125324127,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.85611,50.63559,16.89611,50.67559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815589716007: \"0c6a5062-830b-4cce-9a84-71a1a2c9c5ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3095934
+        "gn:id":3095934,
+        "ovtr:id":"0c6a5062-830b-4cce-9a84-71a1a2c9c5ea"
     },
     "wof:country":"PL",
     "wof:geomhash":"d26cbea22340f01e66c26fe60dbc8630",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260216391,
-    "wof:lastmodified":1570025948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kobyle Glowa",
     "wof:parent_id":1477751911,
     "wof:placetype":"locality",

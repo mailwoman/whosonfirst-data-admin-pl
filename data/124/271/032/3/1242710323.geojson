@@ -28,6 +28,12 @@
     "lbl:bbox":"22.7043,54.12051,22.7443,54.16051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069426104823: \"5b335d1a-e620-43ef-bbe7-4f7c426a6595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774616
+        "gn:id":774616,
+        "ovtr:id":"5b335d1a-e620-43ef-bbe7-4f7c426a6595"
     },
     "wof:country":"PL",
     "wof:geomhash":"560e8b800a2b074d21faa2e9e353dd0a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242710323,
-    "wof:lastmodified":1570043627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chachluszka",
     "wof:parent_id":1125309719,
     "wof:placetype":"locality",

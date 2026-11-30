@@ -28,6 +28,12 @@
     "lbl:bbox":"19.28288,50.46959,19.32288,50.50959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808140192468: \"ab4e6541-be1f-4ce2-a14e-af31cde112db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094534
+        "gn:id":3094534,
+        "ovtr:id":"ab4e6541-be1f-4ce2-a14e-af31cde112db"
     },
     "wof:country":"PL",
     "wof:geomhash":"3b3f6eed26ff9d408366a6470e4d79cc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277008797,
-    "wof:lastmodified":1570016605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krzemenda",
     "wof:parent_id":1477751817,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.14344,51.66965,21.18344,51.70965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842034727217: \"ea5c6eee-63ae-4a0e-a0c4-cf49a31ce35d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":758420
+        "gn:id":758420,
+        "ovtr:id":"ea5c6eee-63ae-4a0e-a0c4-cf49a31ce35d"
     },
     "wof:country":"PL",
     "wof:geomhash":"47885cd2651575b9c273f843adeb1a34",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259810051,
-    "wof:lastmodified":1570048203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stanislawow",
     "wof:parent_id":1477752423,
     "wof:placetype":"locality",

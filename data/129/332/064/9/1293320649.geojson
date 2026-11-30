@@ -28,6 +28,12 @@
     "lbl:bbox":"18.69667,49.91333,18.73667,49.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028531912547: \"93bc0853-1aa3-4709-b3c4-78f776cbc55d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092480
+        "gn:id":3092480,
+        "ovtr:id":"93bc0853-1aa3-4709-b3c4-78f776cbc55d"
     },
     "wof:country":"PL",
     "wof:geomhash":"ac4e90cc52028096a6b587a74f5aef3b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293320649,
-    "wof:lastmodified":1570015137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Strona",
     "wof:parent_id":1125314297,
     "wof:placetype":"locality",

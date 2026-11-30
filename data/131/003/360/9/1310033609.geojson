@@ -28,6 +28,12 @@
     "lbl:bbox":"22.96596,53.25425,23.00596,53.29425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286398927349: \"aea81309-3526-49d3-b0ca-fa1ec0468e9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774351
+        "gn:id":774351,
+        "ovtr:id":"aea81309-3526-49d3-b0ca-fa1ec0468e9b"
     },
     "wof:country":"PL",
     "wof:geomhash":"9bdd48db9292a073bdc1296ca20461f0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310033609,
-    "wof:lastmodified":1570028245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chraboly",
     "wof:parent_id":1477752089,
     "wof:placetype":"locality",

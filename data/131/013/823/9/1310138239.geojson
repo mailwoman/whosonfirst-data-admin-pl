@@ -28,6 +28,12 @@
     "lbl:bbox":"15.19425,51.82243,15.23425,51.86243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818039277453: \"7a7da935-15a1-4919-a150-cc3a2ab1ca40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088540
+        "gn:id":3088540,
+        "ovtr:id":"7a7da935-15a1-4919-a150-cc3a2ab1ca40"
     },
     "wof:country":"PL",
     "wof:geomhash":"2259c682a3bb38d45bda6dd3e2a6d16d",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310138239,
-    "wof:lastmodified":1570026711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pogorzyce",
     "wof:parent_id":1125350609,
     "wof:placetype":"locality",

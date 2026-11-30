@@ -28,6 +28,12 @@
     "lbl:bbox":"19.68891,52.59903,19.72891,52.63903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329011805143: \"f05fef8b-5594-4fb6-a023-e8769015a3a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102539
+        "gn:id":3102539,
+        "ovtr:id":"f05fef8b-5594-4fb6-a023-e8769015a3a2"
     },
     "wof:country":"PL",
     "wof:geomhash":"e6982a910745a7ef82b09c5f60bcd2f1",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209941409,
-    "wof:lastmodified":1570022342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bronowo Kmiecie",
     "wof:parent_id":1477752545,
     "wof:placetype":"locality",

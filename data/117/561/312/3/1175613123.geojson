@@ -15,6 +15,12 @@
     "lbl:longitude":19.600026,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1125375533 name=Piotrk\u00f3w Trybunalski: \"Piotrk\u00f3w Trybunalski is a city with county rights, yet its ancestors are a neighbouring rural gmina and the surrounding land county Piotrkowski; the city's own localadmin 1125375533 and county 102079749 exist.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":51.402249,
     "mps:longitude":19.600026,
     "mz:hierarchy_label":1,
@@ -264,11 +270,11 @@
     "src:lbl_centroid":"mapshaper",
     "src:population":"geonames",
     "wof:belongsto":[
-        85687261,
-        102191581,
-        1125303639,
         85633723,
-        102079783
+        85687261,
+        102079749,
+        102191581,
+        1125375533
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -294,16 +300,16 @@
         {
             "continent_id":102191581,
             "country_id":85633723,
-            "county_id":102079783,
-            "localadmin_id":1125303639,
+            "county_id":102079749,
+            "localadmin_id":1125375533,
             "locality_id":1175613123,
             "region_id":85687261
         }
     ],
     "wof:id":1175613123,
-    "wof:lastmodified":1690854471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piotrk\u00f3w Trybunalski",
-    "wof:parent_id":1125303639,
+    "wof:parent_id":1125375533,
     "wof:placetype":"locality",
     "wof:population":80128,
     "wof:population_rank":8,

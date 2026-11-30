@@ -28,6 +28,12 @@
     "lbl:bbox":"19.97088,50.55341,20.01088,50.59341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8669331213510: \"9c5ac097-7003-4c86-84cf-1f44ac230691\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757505
+        "gn:id":757505,
+        "ovtr:id":"9c5ac097-7003-4c86-84cf-1f44ac230691"
     },
     "wof:country":"PL",
     "wof:geomhash":"a95c16938c7355178f99aa524e4997d1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344195525,
-    "wof:lastmodified":1570011320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szalas",
     "wof:parent_id":1125410581,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.07305,51.9263,21.11305,51.9663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623131818473: \"30600c41-8403-4225-96c5-266bce904d4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769255
+        "gn:id":769255,
+        "ovtr:id":"30600c41-8403-4225-96c5-266bce904d4d"
     },
     "wof:country":"PL",
     "wof:geomhash":"c1a5e482ce5e5c27962f8a4d45f9f321",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360212601,
-    "wof:lastmodified":1570030077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kielbaska",
     "wof:parent_id":1125346395,
     "wof:placetype":"locality",

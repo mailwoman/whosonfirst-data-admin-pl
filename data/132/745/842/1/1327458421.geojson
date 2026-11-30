@@ -28,6 +28,12 @@
     "lbl:bbox":"19.66122,53.60722,19.70122,53.64722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051803366930: \"8d96e79c-f511-4ff5-a9e8-5bcadb396686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3096930
+        "gn:id":3096930,
+        "ovtr:id":"8d96e79c-f511-4ff5-a9e8-5bcadb396686"
     },
     "wof:country":"PL",
     "wof:geomhash":"bb73f278e1cdafec3f1bcb316f799ac8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327458421,
-    "wof:lastmodified":1570008210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaldunki",
     "wof:parent_id":1125342071,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.58086,54.32146,16.62086,54.36146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691434499769: \"3e9c7ab8-8c1b-4641-ac2a-db4eddbf1d14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3086834
+        "gn:id":3086834,
+        "ovtr:id":"3e9c7ab8-8c1b-4641-ac2a-db4eddbf1d14"
     },
     "wof:country":"PL",
     "wof:geomhash":"0d2dfb557a26d427004e5e6a67cd9da5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259609777,
-    "wof:lastmodified":1570047310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rsyszczewo",
     "wof:parent_id":1477752905,
     "wof:placetype":"locality",

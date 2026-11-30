@@ -28,6 +28,12 @@
     "lbl:bbox":"20.11449,52.22624,20.15449,52.26624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413786654680: \"535436ac-8411-40aa-b597-6e997bc25415\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":774016,
+        "ovtr:id":"535436ac-8411-40aa-b597-6e997bc25415",
         "wk:page":"Cypriany"
     },
     "wof:country":"PL",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1193042769,
-    "wof:lastmodified":1570024079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cypriany",
     "wof:parent_id":1125304691,
     "wof:placetype":"locality",

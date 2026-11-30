@@ -28,6 +28,12 @@
     "lbl:bbox":"19.00986,49.5064,19.04986,49.5464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462357853609: \"fce89d40-e7e7-4372-ad83-8d8f436eca73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083479
+        "gn:id":3083479,
+        "ovtr:id":"fce89d40-e7e7-4372-ad83-8d8f436eca73"
     },
     "wof:country":"PL",
     "wof:geomhash":"c43e4741671d7d378f4960875b674673",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343294621,
-    "wof:lastmodified":1570011724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarliczna",
     "wof:parent_id":1125356073,
     "wof:placetype":"locality",

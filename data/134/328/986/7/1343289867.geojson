@@ -28,6 +28,12 @@
     "lbl:bbox":"15.54065,53.7554,15.58065,53.7954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333010707909: \"b50683c0-6d6c-4b60-847e-81ddf2ba83fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091472
+        "gn:id":3091472,
+        "ovtr:id":"b50683c0-6d6c-4b60-847e-81ddf2ba83fd"
     },
     "wof:country":"PL",
     "wof:geomhash":"f07005e5006ec7df222d3b0cade35306",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343289867,
-    "wof:lastmodified":1570012150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molstowo",
     "wof:parent_id":1477751227,
     "wof:placetype":"locality",

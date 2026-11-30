@@ -28,6 +28,12 @@
     "lbl:bbox":"19.73247,52.90813,19.77247,52.94813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651051486834: \"1598f349-49fe-4599-a7ed-4b42aeef00e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094930
+        "gn:id":3094930,
+        "ovtr:id":"1598f349-49fe-4599-a7ed-4b42aeef00e8"
     },
     "wof:country":"PL",
     "wof:geomhash":"c8492c08041a940706ad03d452bf004c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310133863,
-    "wof:lastmodified":1570026826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kownalka",
     "wof:parent_id":1125289113,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.47282,51.5904,21.51282,51.6304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754232789953: \"ac923797-ec8e-4078-9c7a-9e6f1565790f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765816
+        "gn:id":765816,
+        "ovtr:id":"ac923797-ec8e-4078-9c7a-9e6f1565790f"
     },
     "wof:country":"PL",
     "wof:geomhash":"d280a6e275f86b4783cea65a02816234",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293422351,
-    "wof:lastmodified":1570015834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luczynow Stary",
     "wof:parent_id":1477751647,
     "wof:placetype":"locality",

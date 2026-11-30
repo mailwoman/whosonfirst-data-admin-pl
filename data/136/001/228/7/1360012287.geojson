@@ -28,6 +28,12 @@
     "lbl:bbox":"23.04667,50.84667,23.08667,50.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631756307459: \"bd0c4c22-0eb0-44ca-8636-c8d739d90b85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768357
+        "gn:id":768357,
+        "ovtr:id":"bd0c4c22-0eb0-44ca-8636-c8d739d90b85"
     },
     "wof:country":"PL",
     "wof:geomhash":"20edf72fdaec2c1c4e4a63e1b73dd64b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360012287,
-    "wof:lastmodified":1570029269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonja Ujazdow",
     "wof:parent_id":1125304377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"18.71333,51.94667,18.75333,51.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637765867862: \"bfb68218-238f-4cb0-a8ae-2ee9f75cc7ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3100935
+        "gn:id":3100935,
+        "ovtr:id":"bfb68218-238f-4cb0-a8ae-2ee9f75cc7ec"
     },
     "wof:country":"PL",
     "wof:geomhash":"91e55b5979db7e32c2fc81259c150793",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209447573,
-    "wof:lastmodified":1570023332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Czlopki",
     "wof:parent_id":1125324079,
     "wof:placetype":"locality",

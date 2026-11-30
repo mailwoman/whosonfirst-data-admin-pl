@@ -26,6 +26,12 @@
     "lbl:bbox":"20.65387,51.98074,20.69387,52.02074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765131042222: \"c68f64c6-6664-4883-84e8-269842f80cfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774154
+        "gn:id":774154,
+        "ovtr:id":"c68f64c6-6664-4883-84e8-269842f80cfa"
     },
     "wof:country":"PL",
     "wof:geomhash":"971a11dd0d5d4cb6b65729e21c11bb6a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310626921,
-    "wof:lastmodified":1570026932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cieple",
     "wof:parent_id":1125382183,
     "wof:placetype":"locality",

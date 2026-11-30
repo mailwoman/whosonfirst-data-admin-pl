@@ -28,6 +28,12 @@
     "lbl:bbox":"18.64543,50.86278,18.68543,50.90278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634134510691: \"c9e9208f-1344-469b-bb25-c395040435fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3104060
+        "gn:id":3104060,
+        "ovtr:id":"c9e9208f-1344-469b-bb25-c395040435fe"
     },
     "wof:country":"PL",
     "wof:geomhash":"e055df3e8b1593f5a16451d1491f97bf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260006127,
-    "wof:lastmodified":1570024852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Antoniow",
     "wof:parent_id":1477752477,
     "wof:placetype":"locality",

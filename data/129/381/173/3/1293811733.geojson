@@ -28,6 +28,12 @@
     "lbl:bbox":"22.24534,51.22543,22.28534,51.26543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940159050734: \"114a84fe-a691-41cb-a1c3-0b5dd41658cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":765107,
+        "ovtr:id":"114a84fe-a691-41cb-a1c3-0b5dd41658cf",
         "wk:page":"Maszki"
     },
     "wof:country":"PL",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293811733,
-    "wof:lastmodified":1570016082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maszki",
     "wof:parent_id":1125385193,
     "wof:placetype":"locality",

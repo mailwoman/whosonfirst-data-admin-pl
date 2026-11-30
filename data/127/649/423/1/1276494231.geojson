@@ -27,6 +27,12 @@
     "lbl:bbox":"19.9746,50.31924,20.0146,50.35924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918131817987: \"1e70e922-1ca3-4d28-b7d1-6a737b67313f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6354916
+        "gn:id":6354916,
+        "ovtr:id":"1e70e922-1ca3-4d28-b7d1-6a737b67313f"
     },
     "wof:country":"PL",
     "wof:geomhash":"0addafb9551b7a1139b6150a19977535",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276494231,
-    "wof:lastmodified":1570018019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pieklo",
     "wof:parent_id":1125335603,
     "wof:placetype":"locality",

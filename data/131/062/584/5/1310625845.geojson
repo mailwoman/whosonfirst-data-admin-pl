@@ -28,6 +28,12 @@
     "lbl:bbox":"17.97167,53.56865,18.01167,53.60865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588498317634: \"d1fef305-5054-4550-86bf-f77012f07e70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3090594
+        "gn:id":3090594,
+        "ovtr:id":"d1fef305-5054-4550-86bf-f77012f07e70"
     },
     "wof:country":"PL",
     "wof:geomhash":"0f8df03cb213e4c0be6932c788320f1c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310625845,
-    "wof:lastmodified":1570027063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nowe Suminy",
     "wof:parent_id":1125371001,
     "wof:placetype":"locality",

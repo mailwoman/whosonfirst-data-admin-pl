@@ -26,6 +26,12 @@
     "lbl:bbox":"21.95437,53.11359,21.99437,53.15359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756503542406: \"0fd6ba26-44dd-4635-8cfe-b32f2a087e04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764778
+        "gn:id":764778,
+        "ovtr:id":"0fd6ba26-44dd-4635-8cfe-b32f2a087e04"
     },
     "wof:country":"PL",
     "wof:geomhash":"dadb061bda240883424c0812b12ee2f3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360117347,
-    "wof:lastmodified":1570029704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mikolajki",
     "wof:parent_id":1477752739,
     "wof:placetype":"locality",

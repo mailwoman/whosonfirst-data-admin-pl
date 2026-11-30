@@ -28,6 +28,12 @@
     "lbl:bbox":"18.8597,53.31114,18.8997,53.35114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454384800816: \"af396389-fc2f-4097-aec6-9794d46a2055\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083785
+        "gn:id":3083785,
+        "ovtr:id":"af396389-fc2f-4097-aec6-9794d46a2055"
     },
     "wof:country":"PL",
     "wof:geomhash":"e8e343c2fc63ba807b57ad39d313fabd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276691817,
-    "wof:lastmodified":1570016915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szczeroslugi",
     "wof:parent_id":1125300455,
     "wof:placetype":"locality",

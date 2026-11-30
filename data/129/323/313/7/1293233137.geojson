@@ -28,6 +28,12 @@
     "lbl:bbox":"17.41288,50.25897,17.45288,50.29897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343379894698: \"2e0be141-1a78-4157-8040-89093b36f7ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -125,7 +131,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088436
+        "gn:id":3088436,
+        "ovtr:id":"2e0be141-1a78-4157-8040-89093b36f7ea"
     },
     "wof:country":"PL",
     "wof:geomhash":"61fc3099eef8deeab8b62c7189773734",
@@ -140,7 +147,7 @@
         }
     ],
     "wof:id":1293233137,
-    "wof:lastmodified":1570013659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polkowice",
     "wof:parent_id":1125402049,
     "wof:placetype":"locality",

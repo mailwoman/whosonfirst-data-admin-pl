@@ -28,6 +28,12 @@
     "lbl:bbox":"15.92339,51.52708,15.96339,51.56708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643423030462: \"06e195f8-2127-4051-9515-f7d9982e7942\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3096177
+        "gn:id":3096177,
+        "ovtr:id":"06e195f8-2127-4051-9515-f7d9982e7942"
     },
     "wof:country":"PL",
     "wof:geomhash":"c772b87772d02ddd66b83e2458ec9366",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343794387,
-    "wof:lastmodified":1570009914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klebanowice",
     "wof:parent_id":1477751349,
     "wof:placetype":"locality",

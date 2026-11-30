@@ -28,6 +28,12 @@
     "lbl:bbox":"23.02487,52.47497,23.06487,52.51497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167834301924: \"be06bd31-6fbe-420d-a2c5-bb50a8ec9986\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":754339
+        "gn:id":754339,
+        "ovtr:id":"be06bd31-6fbe-420d-a2c5-bb50a8ec9986"
     },
     "wof:country":"PL",
     "wof:geomhash":"5eae10c016ef7ad00632e2f69b97851c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293909863,
-    "wof:lastmodified":1570013049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zablocie",
     "wof:parent_id":1477751453,
     "wof:placetype":"locality",

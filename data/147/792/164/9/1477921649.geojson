@@ -12,6 +12,12 @@
     "iso:country":"PL",
     "lbl:latitude":51.755832,
     "lbl:longitude":19.401787,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8449291813518: \"7f71cd9d-dcbe-45b0-a2cb-7a6e61cbfe34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.755832,
     "mps:longitude":19.401787,
     "mz:hierarchy_label":1,
@@ -31,6 +37,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"7f71cd9d-dcbe-45b0-a2cb-7a6e61cbfe34",
         "pl-gugik:jpt_kod_je":"106104_9"
     },
     "wof:country":"PL",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1477921649,
-    "wof:lastmodified":1570056152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polesie",
     "wof:parent_id":101913783,
     "wof:placetype":"borough",

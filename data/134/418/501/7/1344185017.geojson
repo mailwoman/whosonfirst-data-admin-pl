@@ -28,6 +28,12 @@
     "lbl:bbox":"19.82469,51.22578,19.86469,51.26578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754646283914: \"5fb33c93-ed0f-4102-b959-cab4320de17d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3084628
+        "gn:id":3084628,
+        "ovtr:id":"5fb33c93-ed0f-4102-b959-cab4320de17d"
     },
     "wof:country":"PL",
     "wof:geomhash":"689657614d3a45637478f71628e62bd7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344185017,
-    "wof:lastmodified":1570011549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stobnica Pila",
     "wof:parent_id":1477751857,
     "wof:placetype":"locality",

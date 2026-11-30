@@ -28,6 +28,12 @@
     "lbl:bbox":"20.24667,49.89667,20.28667,49.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379146343549: \"58fa8c05-fefb-43ee-b41c-f56f612408f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769115
+        "gn:id":769115,
+        "ovtr:id":"58fa8c05-fefb-43ee-b41c-f56f612408f5"
     },
     "wof:country":"PL",
     "wof:geomhash":"7666f3b421664d6d616e29dfc99c3097",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343694305,
-    "wof:lastmodified":1570011030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleczany",
     "wof:parent_id":1125415615,
     "wof:placetype":"locality",

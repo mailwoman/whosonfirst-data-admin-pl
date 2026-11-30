@@ -28,6 +28,12 @@
     "lbl:bbox":"21.6061,50.27381,21.6461,50.31381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661117368924: \"23e97849-b65e-4d5a-bf69-83be1b588199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765778
+        "gn:id":765778,
+        "ovtr:id":"23e97849-b65e-4d5a-bf69-83be1b588199"
     },
     "wof:country":"PL",
     "wof:geomhash":"2523cbc15172c1ec2aab9e0b09940f0a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327259965,
-    "wof:lastmodified":1570006408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lugnica",
     "wof:parent_id":1477751537,
     "wof:placetype":"locality",

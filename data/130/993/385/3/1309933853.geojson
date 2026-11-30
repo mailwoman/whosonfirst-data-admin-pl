@@ -29,6 +29,12 @@
     "lbl:bbox":"21.19667,53.49667,21.23667,53.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425678352430: \"91bfa419-21fd-45aa-9089-24d7de90cff2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765098
+        "gn:id":765098,
+        "ovtr:id":"91bfa419-21fd-45aa-9089-24d7de90cff2"
     },
     "wof:country":"PL",
     "wof:geomhash":"f6e3fe1c2110190e69b82c5653b6dc1b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309933853,
-    "wof:lastmodified":1570035868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mateuszki",
     "wof:parent_id":1477751469,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"19.24667,52.46333,19.28667,52.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839536867886: \"2fbab2a7-1b0f-4418-992e-807221a55995\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088106
+        "gn:id":3088106,
+        "ovtr:id":"2fbab2a7-1b0f-4418-992e-807221a55995"
     },
     "wof:country":"PL",
     "wof:geomhash":"aaf7cedb9e37c6d673936bd0885ad783",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360313243,
-    "wof:lastmodified":1570028895,
+    "wof:lastmodified":1796066469,
     "wof:name":"Probostwo",
     "wof:parent_id":1125385777,
     "wof:placetype":"locality",

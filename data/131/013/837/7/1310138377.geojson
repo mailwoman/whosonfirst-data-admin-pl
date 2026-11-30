@@ -28,6 +28,12 @@
     "lbl:bbox":"19.79881,51.79224,19.83881,51.83224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926089567981: \"19f9555a-7293-4d28-a7fa-4f5f74d83720\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092051
+        "gn:id":3092051,
+        "ovtr:id":"19f9555a-7293-4d28-a7fa-4f5f74d83720"
     },
     "wof:country":"PL",
     "wof:geomhash":"4581c27a6d367e2cfd9e24e5964cc53f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310138377,
-    "wof:lastmodified":1570026788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Michalow",
     "wof:parent_id":1477751915,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.49762,50.30954,21.53762,50.34954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645493859121: \"f619422d-ec23-477a-9616-bca8eb9fc9db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755000
+        "gn:id":755000,
+        "ovtr:id":"f619422d-ec23-477a-9616-bca8eb9fc9db"
     },
     "wof:country":"PL",
     "wof:geomhash":"a6c09ce4bc8e33939fe011d37e8bcab2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225977073,
-    "wof:lastmodified":1570050730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wolka Chorzelowska",
     "wof:parent_id":1477751649,
     "wof:placetype":"locality",

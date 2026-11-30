@@ -28,6 +28,12 @@
     "lbl:bbox":"20.87043,52.77566,20.91043,52.81566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709731167569: \"93b4a4f7-a962-4258-ba6f-58f0a28a1a40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771902
+        "gn:id":771902,
+        "ovtr:id":"93b4a4f7-a962-4258-ba6f-58f0a28a1a40"
     },
     "wof:country":"PL",
     "wof:geomhash":"f347cf6c3d11813c2971040c630f7ae9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209239205,
-    "wof:lastmodified":1570021214,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golymin Nowy",
     "wof:parent_id":1125350441,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.47048,52.34669,16.51048,52.38669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441056397929: \"4eeba06a-b66b-4e4a-aff1-4504b2002ebf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089331
+        "gn:id":3089331,
+        "ovtr:id":"4eeba06a-b66b-4e4a-aff1-4504b2002ebf"
     },
     "wof:country":"PL",
     "wof:geomhash":"35baa4eef1a39074d50b6a1292b339eb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276792725,
-    "wof:lastmodified":1570018525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pawlowko",
     "wof:parent_id":1125406247,
     "wof:placetype":"locality",

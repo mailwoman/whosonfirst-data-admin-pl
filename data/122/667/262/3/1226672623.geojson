@@ -28,6 +28,12 @@
     "lbl:bbox":"23.51108,50.36632,23.55108,50.40632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540905036956: \"53a8fd1d-08b7-4704-aa5c-3548e81145b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762290
+        "gn:id":762290,
+        "ovtr:id":"53a8fd1d-08b7-4704-aa5c-3548e81145b1"
     },
     "wof:country":"PL",
     "wof:geomhash":"ae2a3b57cca36c959ca997b7cb42c23d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226672623,
-    "wof:lastmodified":1570049926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piernoczki",
     "wof:parent_id":1125381713,
     "wof:placetype":"locality",

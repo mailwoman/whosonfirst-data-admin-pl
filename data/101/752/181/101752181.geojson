@@ -15,6 +15,36 @@
     "lbl:longitude":17.023978,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=Second Lw\u00f3w language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=Silesian Lw\u00f3w language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=City of Hundred Bridges language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=The Meeting Place language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=Miasto Spotka\u0144 language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=Wroclove language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752181 name=Wrocek language=eng privateuse=colloquial: \"These are nicknames and tourism slogans for Wroc\u0142aw filed as English names, and Lw\u00f3w is a different city (Lviv).\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":51.097349,
     "mps:longitude":17.023978,
     "mz:hierarchy_label":1,
@@ -116,15 +146,6 @@
     ],
     "name:ell_x_preferred":[
         "\u0392\u03c1\u03cc\u03c4\u03c3\u03bb\u03b1\u03b2"
-    ],
-    "name:eng_x_colloquial":[
-        "Wrocek",
-        "Second Lw\u00f3w",
-        "Silesian Lw\u00f3w",
-        "City of Hundred Bridges",
-        "Wroclove",
-        "The Meeting Place",
-        "Miasto Spotka\u0144"
     ],
     "name:eng_x_preferred":[
         "Wroc\u0142aw"
@@ -620,7 +641,7 @@
         }
     ],
     "wof:id":101752181,
-    "wof:lastmodified":1690854489,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Wroc\u0142aw",
     "wof:parent_id":1125280577,

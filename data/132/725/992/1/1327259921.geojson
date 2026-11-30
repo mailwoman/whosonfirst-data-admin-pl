@@ -28,6 +28,12 @@
     "lbl:bbox":"23.21735,52.77598,23.25735,52.81598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536536662213: \"c4a5117d-a07f-4f13-be7b-682d50f81d9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":776127
+        "gn:id":776127,
+        "ovtr:id":"c4a5117d-a07f-4f13-be7b-682d50f81d9c"
     },
     "wof:country":"PL",
     "wof:geomhash":"53b7da424b7abfac7162e433e8ea6287",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327259921,
-    "wof:lastmodified":1570006503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bialla",
     "wof:parent_id":1125370799,
     "wof:placetype":"locality",

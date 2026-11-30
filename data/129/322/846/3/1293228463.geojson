@@ -28,6 +28,12 @@
     "lbl:bbox":"19.70708,50.33726,19.74708,50.37726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280912589911: \"962832a6-ef26-4fd5-b48f-421c530e6040\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3095730
+        "gn:id":3095730,
+        "ovtr:id":"962832a6-ef26-4fd5-b48f-421c530e6040"
     },
     "wof:country":"PL",
     "wof:geomhash":"0eb09c3910417d7a26f5155022dfc79f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293228463,
-    "wof:lastmodified":1570014573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonia Chelmska",
     "wof:parent_id":1125306175,
     "wof:placetype":"locality",

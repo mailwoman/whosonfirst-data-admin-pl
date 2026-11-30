@@ -29,6 +29,12 @@
     "lbl:bbox":"19.77839,52.40336,19.81839,52.44336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982349202360: \"cd05b9f7-eff2-432a-8620-d760ac6a276c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3084394
+        "gn:id":3084394,
+        "ovtr:id":"cd05b9f7-eff2-432a-8620-d760ac6a276c"
     },
     "wof:country":"PL",
     "wof:geomhash":"8d125f991de7893c0daf0f73dca9ee29",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242900395,
-    "wof:lastmodified":1570043930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strzemieszno",
     "wof:parent_id":1125282383,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.502,52.87593,20.542,52.91593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461564214388: \"1701e149-6cb5-4fa6-b8a7-f5da61b4365b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755183
+        "gn:id":755183,
+        "ovtr:id":"1701e149-6cb5-4fa6-b8a7-f5da61b4365b"
     },
     "wof:country":"PL",
     "wof:geomhash":"f8c51474fd88614517ada430c940851e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209341003,
-    "wof:lastmodified":1570022555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wola Pawlowska",
     "wof:parent_id":1477752991,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12402349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12402349"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8651627939616: \"c5c514bd-dfdd-43fa-890e-491ec262b5f9\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12402349
+        "gn:id":12402349,
+        "ovtr:id":"c5c514bd-dfdd-43fa-890e-491ec262b5f9"
     },
     "wof:country":"PL",
     "wof:geomhash":"9b179d70f7bb3767d3564aeb8635dbde",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053236,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pustki \u015ami\u0142owskie",
     "wof:parent_id":1125288969,
     "wof:placetype":"locality",

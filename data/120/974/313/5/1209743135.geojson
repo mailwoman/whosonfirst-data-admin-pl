@@ -28,6 +28,12 @@
     "lbl:bbox":"19.28756,52.05082,19.32756,52.09082",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982457197150: \"765876ba-3ab7-4fe9-8739-7742860b62dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092041
+        "gn:id":3092041,
+        "ovtr:id":"765876ba-3ab7-4fe9-8739-7742860b62dc"
     },
     "wof:country":"PL",
     "wof:geomhash":"08f722b0316737d5daec915ac803b8a9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209743135,
-    "wof:lastmodified":1570022888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Michalowice",
     "wof:parent_id":1125304707,
     "wof:placetype":"locality",

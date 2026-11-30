@@ -28,6 +28,12 @@
     "lbl:bbox":"21.14914,50.69943,21.18914,50.73943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483611836764: \"7f844546-d674-4233-989b-6cfe14c13ab8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762146
+        "gn:id":762146,
+        "ovtr:id":"7f844546-d674-4233-989b-6cfe14c13ab8"
     },
     "wof:country":"PL",
     "wof:geomhash":"b84b88d6439eeee0e090240427bf6dee",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310343427,
-    "wof:lastmodified":1570028499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pipala",
     "wof:parent_id":1125288979,
     "wof:placetype":"locality",

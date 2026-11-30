@@ -28,6 +28,12 @@
     "lbl:bbox":"20.05025,52.76375,20.09025,52.80375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341971122938: \"7cf7c454-ef81-4573-bbbe-1ea32d2e4595\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":767585
+        "gn:id":767585,
+        "ovtr:id":"7cf7c454-ef81-4573-bbbe-1ea32d2e4595"
     },
     "wof:country":"PL",
     "wof:geomhash":"b97ba7fadc3309777a8f5086dec4f68a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225972417,
-    "wof:lastmodified":1570050959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kraszewo Slawecin",
     "wof:parent_id":1477751331,
     "wof:placetype":"locality",

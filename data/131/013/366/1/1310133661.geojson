@@ -28,6 +28,12 @@
     "lbl:bbox":"23.74781,51.14276,23.78781,51.18276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567190098932: \"4a7c1af3-77af-4b8b-9da9-1bfd608f70aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":753923
+        "gn:id":753923,
+        "ovtr:id":"4a7c1af3-77af-4b8b-9da9-1bfd608f70aa"
     },
     "wof:country":"PL",
     "wof:geomhash":"0c7c36fe9b9b9613af0d46796bec9005",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310133661,
-    "wof:lastmodified":1570026673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalisocze",
     "wof:parent_id":1125306301,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.0684,51.15321,15.1084,51.19321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291016639758: \"4f8633e4-3360-49cb-9af6-5234499af2b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088523
+        "gn:id":3088523,
+        "ovtr:id":"4f8633e4-3360-49cb-9af6-5234499af2b3"
     },
     "wof:country":"PL",
     "wof:geomhash":"15310a1c3b53e4740ff1c097ba41069a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226573367,
-    "wof:lastmodified":1570050040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pokrywnik",
     "wof:parent_id":1477752367,
     "wof:placetype":"locality",

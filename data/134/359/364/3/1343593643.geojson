@@ -28,6 +28,12 @@
     "lbl:bbox":"19.41333,50.01333,19.45333,50.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611679042349: \"c166d55e-9b6d-41bf-8300-dbf5f178ecc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3098187
+        "gn:id":3098187,
+        "ovtr:id":"c166d55e-9b6d-41bf-8300-dbf5f178ecc7"
     },
     "wof:country":"PL",
     "wof:geomhash":"5ce35adb9a78ca964572d73b3414cd77",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343593643,
-    "wof:lastmodified":1570010629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grzebiace",
     "wof:parent_id":1477751683,
     "wof:placetype":"locality",

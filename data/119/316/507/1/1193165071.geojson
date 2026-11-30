@@ -28,6 +28,12 @@
     "lbl:bbox":"19.36333,52.51333,19.40333,52.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697566262042: \"34f3925f-ab46-46cf-84b4-58982b748ea8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3098852
+        "gn:id":3098852,
+        "ovtr:id":"34f3925f-ab46-46cf-84b4-58982b748ea8"
     },
     "wof:country":"PL",
     "wof:geomhash":"d2ed000a84ff2bbd62f3cedf71a32746",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193165071,
-    "wof:lastmodified":1570024487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goren Maly",
     "wof:parent_id":1477751329,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"17.362,53.57108,17.402,53.61108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961733656544: \"382d29e5-9c27-404f-ac51-25e094ec75d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102069
+        "gn:id":3102069,
+        "ovtr:id":"382d29e5-9c27-404f-ac51-25e094ec75d1"
     },
     "wof:country":"PL",
     "wof:geomhash":"89269eac895ee32c3581b94856042417",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1277107323,
-    "wof:lastmodified":1570019685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bukowo",
     "wof:parent_id":1125356709,
     "wof:placetype":"locality",

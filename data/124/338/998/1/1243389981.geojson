@@ -28,6 +28,12 @@
     "lbl:bbox":"18.88057,49.55577,18.92057,49.59577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021225305393: \"adaa34aa-c1cb-4b06-907b-7ddefe1df1d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3104110
+        "gn:id":3104110,
+        "ovtr:id":"adaa34aa-c1cb-4b06-907b-7ddefe1df1d5"
     },
     "wof:country":"PL",
     "wof:geomhash":"3313212b0910f0caf9711a891e4cfd1c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243389981,
-    "wof:lastmodified":1570040158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andzielowka",
     "wof:parent_id":1477751785,
     "wof:placetype":"locality",

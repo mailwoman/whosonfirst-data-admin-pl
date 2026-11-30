@@ -28,6 +28,12 @@
     "lbl:bbox":"16.36963,50.71993,16.40963,50.75993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539301969541: \"429188bd-fba8-49fb-ae47-e71a469dbaf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091001
+        "gn:id":3091001,
+        "ovtr:id":"429188bd-fba8-49fb-ae47-e71a469dbaf3"
     },
     "wof:country":"PL",
     "wof:geomhash":"8df073eb4ac6fbef4824053b6bcd2920",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360013303,
-    "wof:lastmodified":1570029165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niedzwiedzice",
     "wof:parent_id":1125411591,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.18516,50.26923,21.22516,50.30923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395789969487: \"fb9c4f86-537b-4c03-8c34-820b10dac98c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768006
+        "gn:id":768006,
+        "ovtr:id":"fb9c4f86-537b-4c03-8c34-820b10dac98c"
     },
     "wof:country":"PL",
     "wof:geomhash":"d5009840e0d7900369f8908d023635d6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242901505,
-    "wof:lastmodified":1570043733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kosowaka",
     "wof:parent_id":1477751203,
     "wof:placetype":"locality",

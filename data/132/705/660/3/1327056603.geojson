@@ -28,6 +28,12 @@
     "lbl:bbox":"23.11929,51.81785,23.15929,51.85785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822038765925: \"4ba75fa4-3154-4260-b594-a0bc7b0fc2e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769358
+        "gn:id":769358,
+        "ovtr:id":"4ba75fa4-3154-4260-b594-a0bc7b0fc2e8"
     },
     "wof:country":"PL",
     "wof:geomhash":"f6dbea90399b1e26521f4f4a07bdbb0a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327056603,
-    "wof:lastmodified":1570006785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazanowka",
     "wof:parent_id":1477751491,
     "wof:placetype":"locality",

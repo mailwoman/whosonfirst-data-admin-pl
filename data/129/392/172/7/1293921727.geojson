@@ -28,6 +28,12 @@
     "lbl:bbox":"20.39772,50.67812,20.43772,50.71812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660320071257: \"a9dfe6be-063a-4fd9-865e-1049a75f9bdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755268
+        "gn:id":755268,
+        "ovtr:id":"a9dfe6be-063a-4fd9-865e-1049a75f9bdd"
     },
     "wof:country":"PL",
     "wof:geomhash":"80466adf97ce512effab2655bdb00853",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293921727,
-    "wof:lastmodified":1570014924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wola Kawecka",
     "wof:parent_id":1125301115,
     "wof:placetype":"locality",

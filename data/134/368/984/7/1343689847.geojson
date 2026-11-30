@@ -26,6 +26,12 @@
     "lbl:bbox":"22.79714,52.16998,22.83714,52.20998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393520606538: \"230233c4-bb70-41b7-a7e4-bd74d0b78917\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765675
+        "gn:id":765675,
+        "ovtr:id":"230233c4-bb70-41b7-a7e4-bd74d0b78917"
     },
     "wof:country":"PL",
     "wof:geomhash":"266db75aee1e26381b64e06ba89ae7de",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343689847,
-    "wof:lastmodified":1570010846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luzki",
     "wof:parent_id":1477751381,
     "wof:placetype":"locality",

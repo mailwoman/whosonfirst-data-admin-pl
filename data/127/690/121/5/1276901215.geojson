@@ -28,6 +28,12 @@
     "lbl:bbox":"16.24157,51.35853,16.28157,51.39853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188752425618: \"284290c6-a2d7-47ac-903e-5dc9f8461cb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10629560
+        "gn:id":10629560,
+        "ovtr:id":"284290c6-a2d7-47ac-903e-5dc9f8461cb9"
     },
     "wof:country":"PL",
     "wof:geomhash":"b0e6aa3802aa0a9d7170cf0eb77cc26d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276901215,
-    "wof:lastmodified":1570018954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klopotow",
     "wof:parent_id":1477752981,
     "wof:placetype":"locality",

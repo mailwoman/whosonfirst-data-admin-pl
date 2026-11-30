@@ -28,6 +28,12 @@
     "lbl:bbox":"20.98444,51.54436,21.02444,51.58436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427380917192: \"3e1f999d-0536-4375-9afc-44f36ae8173b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769253
+        "gn:id":769253,
+        "ovtr:id":"3e1f999d-0536-4375-9afc-44f36ae8173b"
     },
     "wof:country":"PL",
     "wof:geomhash":"0cc78db5d9f98e0f7faee57cb051a30d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209133813,
-    "wof:lastmodified":1570021606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kielbow",
     "wof:parent_id":1477751871,
     "wof:placetype":"locality",

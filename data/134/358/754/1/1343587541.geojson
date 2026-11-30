@@ -28,6 +28,12 @@
     "lbl:bbox":"19.06596,51.89546,19.10596,51.93546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145169687670: \"a9869315-20ec-47b3-93f8-6dcf28d7e1d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3102520,
+        "ovtr:id":"a9869315-20ec-47b3-93f8-6dcf28d7e1d2",
         "wk:page":"Brudn%C3%B3w%2C_%C5%81%C3%B3d%C5%BA_Voivodeship"
     },
     "wof:country":"PL",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343587541,
-    "wof:lastmodified":1570011130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brudnow",
     "wof:parent_id":1125385741,
     "wof:placetype":"locality",

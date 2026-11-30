@@ -28,6 +28,12 @@
     "lbl:bbox":"19.57904,52.0366,19.61904,52.0766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907863370317: \"39c420c8-d79c-4966-8808-89af35d8a075\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3104039
+        "gn:id":3104039,
+        "ovtr:id":"39c420c8-d79c-4966-8808-89af35d8a075"
     },
     "wof:country":"PL",
     "wof:geomhash":"3a4c513092bb52381d950fc418a4994f",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1193169687,
-    "wof:lastmodified":1570024420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Augustowo",
     "wof:parent_id":1477752073,
     "wof:placetype":"locality",

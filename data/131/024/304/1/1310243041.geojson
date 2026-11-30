@@ -28,6 +28,12 @@
     "lbl:bbox":"21.46495,50.83076,21.50495,50.87076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973618028813: \"523a3b0e-4705-4d29-afd3-1f2a65c249b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756801
+        "gn:id":756801,
+        "ovtr:id":"523a3b0e-4705-4d29-afd3-1f2a65c249b9"
     },
     "wof:country":"PL",
     "wof:geomhash":"48c5b38b4abe77e7e69c835fe7ecb8ea",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310243041,
-    "wof:lastmodified":1570026089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trembanow",
     "wof:parent_id":1125339349,
     "wof:placetype":"locality",

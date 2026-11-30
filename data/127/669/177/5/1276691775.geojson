@@ -28,6 +28,12 @@
     "lbl:bbox":"17.88049,53.84341,17.92049,53.88341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721803782746: \"c94fcb46-9669-4d56-a096-4d8a04a3e5b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3103585
+        "gn:id":3103585,
+        "ovtr:id":"c94fcb46-9669-4d56-a096-4d8a04a3e5b1"
     },
     "wof:country":"PL",
     "wof:geomhash":"7a6c78142e32a27743282b33f5f5168c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276691775,
-    "wof:lastmodified":1570016955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biale Bloto",
     "wof:parent_id":1125304187,
     "wof:placetype":"locality",

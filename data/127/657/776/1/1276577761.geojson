@@ -28,6 +28,12 @@
     "lbl:bbox":"19.16333,52.84667,19.20333,52.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114668227017: \"b2054577-1931-4467-83a6-1818cbfa035a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3086691
+        "gn:id":3086691,
+        "ovtr:id":"b2054577-1931-4467-83a6-1818cbfa035a"
     },
     "wof:country":"PL",
     "wof:geomhash":"914ca0fd4188f4a162f8e653a68f62db",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276577761,
-    "wof:lastmodified":1570017434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rumunki Jastrzebie",
     "wof:parent_id":1125409225,
     "wof:placetype":"locality",

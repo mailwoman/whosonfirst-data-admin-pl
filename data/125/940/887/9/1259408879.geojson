@@ -26,6 +26,12 @@
     "lbl:bbox":"21.37351,49.44374,21.41351,49.48374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922751698032: \"c6b3acaf-449e-4111-8393-7b4c185021af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":773251
+        "gn:id":773251,
+        "ovtr:id":"c6b3acaf-449e-4111-8393-7b4c185021af"
     },
     "wof:country":"PL",
     "wof:geomhash":"35ebf2a0d72927e65e2a7b07697d114f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259408879,
-    "wof:lastmodified":1570046111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dlugie",
     "wof:parent_id":1125282739,
     "wof:placetype":"locality",

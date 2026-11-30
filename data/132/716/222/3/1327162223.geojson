@@ -28,6 +28,12 @@
     "lbl:bbox":"19.08266,51.72648,19.12266,51.76648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622445551614: \"c782dfed-709b-47c7-a4fb-ba8a635e4871\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101101
+        "gn:id":3101101,
+        "ovtr:id":"c782dfed-709b-47c7-a4fb-ba8a635e4871"
     },
     "wof:country":"PL",
     "wof:geomhash":"86abb7dca16f106b1f6388cb640c0852",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327162223,
-    "wof:lastmodified":1570008647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Czarnyz",
     "wof:parent_id":1125294919,
     "wof:placetype":"locality",

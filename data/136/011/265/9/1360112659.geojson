@@ -28,6 +28,12 @@
     "lbl:bbox":"19.11021,49.81888,19.15021,49.85888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651844609596: \"63b4be20-4f8e-4b31-ba53-e6c667ff102d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094824
+        "gn:id":3094824,
+        "ovtr:id":"63b4be20-4f8e-4b31-ba53-e6c667ff102d"
     },
     "wof:country":"PL",
     "wof:geomhash":"40b553aa8131c3ebf1c9d0ab4afc8314",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360112659,
-    "wof:lastmodified":1570029774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozy Male",
     "wof:parent_id":1125326953,
     "wof:placetype":"locality",

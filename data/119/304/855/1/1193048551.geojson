@@ -28,6 +28,12 @@
     "lbl:bbox":"23.52948,53.14184,23.56948,53.18184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997860394760: \"a4ac57bb-588c-446a-8d2b-3a42f884f08b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761726
+        "gn:id":761726,
+        "ovtr:id":"a4ac57bb-588c-446a-8d2b-3a42f884f08b"
     },
     "wof:country":"PL",
     "wof:geomhash":"915ce1ad4f8f7bd0f9dda5528b83b188",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193048551,
-    "wof:lastmodified":1570024139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podzaluki",
     "wof:parent_id":1477753025,
     "wof:placetype":"locality",

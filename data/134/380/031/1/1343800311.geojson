@@ -28,6 +28,12 @@
     "lbl:bbox":"21.31494,50.88799,21.35494,50.92799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015492246033: \"af982f0a-8d74-407f-a1cc-6cbea751e356\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":763173
+        "gn:id":763173,
+        "ovtr:id":"af982f0a-8d74-407f-a1cc-6cbea751e356"
     },
     "wof:country":"PL",
     "wof:geomhash":"b898c2b9473468af52d4359fc92bd72f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343800311,
-    "wof:lastmodified":1570011917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olszowka",
     "wof:parent_id":1125373443,
     "wof:placetype":"locality",

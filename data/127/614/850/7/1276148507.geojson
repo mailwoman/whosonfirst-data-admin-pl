@@ -28,6 +28,12 @@
     "lbl:bbox":"19.61333,50.04667,19.65333,50.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141141283294: \"1f5eaa44-5c46-40cd-8805-1ebba7a6b82c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3099160
+        "gn:id":3099160,
+        "ovtr:id":"1f5eaa44-5c46-40cd-8805-1ebba7a6b82c"
     },
     "wof:country":"PL",
     "wof:geomhash":"eaddaac7cc9a16b82a6915b29824be5d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276148507,
-    "wof:lastmodified":1570017643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gluchowki",
     "wof:parent_id":1125324029,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.94255,50.94427,16.98255,50.98427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406386091771: \"897f7e0a-c6b1-485e-b54a-15a6cc862250\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089287
+        "gn:id":3089287,
+        "ovtr:id":"897f7e0a-c6b1-485e-b54a-15a6cc862250"
     },
     "wof:country":"PL",
     "wof:geomhash":"bc46bcdac5d65bdca755debb8be59dda",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326562279,
-    "wof:lastmodified":1570005905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pelczyce",
     "wof:parent_id":1125370893,
     "wof:placetype":"locality",

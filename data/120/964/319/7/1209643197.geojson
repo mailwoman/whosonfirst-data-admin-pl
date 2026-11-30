@@ -28,6 +28,12 @@
     "lbl:bbox":"18.82934,53.25806,18.86934,53.29806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064494942151: \"d86da602-9549-4faf-b964-aa10846c59c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092066
+        "gn:id":3092066,
+        "ovtr:id":"d86da602-9549-4faf-b964-aa10846c59c5"
     },
     "wof:country":"PL",
     "wof:geomhash":"4c9d03257a0bb6d71d51b345604fd2c3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209643197,
-    "wof:lastmodified":1570020536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Michalki",
     "wof:parent_id":1477751775,
     "wof:placetype":"locality",

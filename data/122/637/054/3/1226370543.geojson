@@ -28,6 +28,12 @@
     "lbl:bbox":"23.88521,53.1289,23.92521,53.1689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501250307844: \"47792fd8-abdc-4cf9-9306-9a739314d5ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774410
+        "gn:id":774410,
+        "ovtr:id":"47792fd8-abdc-4cf9-9306-9a739314d5ea"
     },
     "wof:country":"PL",
     "wof:geomhash":"b6fcd20f63109527d9dec910375bae68",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226370543,
-    "wof:lastmodified":1570052342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chomentowce",
     "wof:parent_id":1477753025,
     "wof:placetype":"locality",

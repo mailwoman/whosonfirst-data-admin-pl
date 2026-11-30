@@ -28,6 +28,12 @@
     "lbl:bbox":"19.03869,51.09306,19.07869,51.13306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780148241470: \"84f94092-348b-459c-bc8d-65d992528d66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3088666,
+        "ovtr:id":"84f94092-348b-459c-bc8d-65d992528d66",
         "wk:page":"Pod%C5%82adzin"
     },
     "wof:country":"PL",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276686667,
-    "wof:lastmodified":1570017183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podladzin",
     "wof:parent_id":1125327751,
     "wof:placetype":"locality",

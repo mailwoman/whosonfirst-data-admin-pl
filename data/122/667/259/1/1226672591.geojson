@@ -28,6 +28,12 @@
     "lbl:bbox":"18.93,49.89667,18.97,49.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059298358263: \"c8b0f367-3ae5-4537-9519-9155ade50726\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091410
+        "gn:id":3091410,
+        "ovtr:id":"c8b0f367-3ae5-4537-9519-9155ade50726"
     },
     "wof:country":"PL",
     "wof:geomhash":"2d5d592b9d3342d2037a9b8cd956d4af",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226672591,
-    "wof:lastmodified":1570049734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moscisko",
     "wof:parent_id":1125402055,
     "wof:placetype":"locality",

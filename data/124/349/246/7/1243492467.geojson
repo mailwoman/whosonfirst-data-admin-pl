@@ -28,6 +28,12 @@
     "lbl:bbox":"21.21451,50.64263,21.25451,50.68263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477827281487: \"f8342f5f-f5fc-4bab-88f4-ba0e4fa2a509\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755266
+        "gn:id":755266,
+        "ovtr:id":"f8342f5f-f5fc-4bab-88f4-ba0e4fa2a509"
     },
     "wof:country":"PL",
     "wof:geomhash":"b88dfd5ef7813ee967aeb418e981bf42",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243492467,
-    "wof:lastmodified":1570042632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wola Kielczynska",
     "wof:parent_id":1125362967,
     "wof:placetype":"locality",

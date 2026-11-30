@@ -28,6 +28,12 @@
     "lbl:bbox":"18.35772,50.47465,18.39772,50.51465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562287057659: \"3a125224-9b59-41bd-afe5-51b1e10143f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081413
+        "gn:id":3081413,
+        "ovtr:id":"3a125224-9b59-41bd-afe5-51b1e10143f5"
     },
     "wof:country":"PL",
     "wof:geomhash":"2178cd68876bb43771e11e25fc24f49b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276470559,
-    "wof:lastmodified":1570018099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wormatowice",
     "wof:parent_id":1477752175,
     "wof:placetype":"locality",

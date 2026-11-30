@@ -28,6 +28,12 @@
     "lbl:bbox":"22.3643,50.00781,22.4043,50.04781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803038074925: \"8577c932-69da-4ee8-94c1-d6eb68cdc45b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":776125
+        "gn:id":776125,
+        "ovtr:id":"8577c932-69da-4ee8-94c1-d6eb68cdc45b"
     },
     "wof:country":"PL",
     "wof:geomhash":"745ab8201fa66355340a36d0e55bf40d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243482295,
-    "wof:lastmodified":1570042231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bialoboki",
     "wof:parent_id":1125288839,
     "wof:placetype":"locality",

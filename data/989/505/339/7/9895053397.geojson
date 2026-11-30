@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13237082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13237082"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8013887127836: \"9ea2419e-d724-4e97-b498-7ec6cfb91a81\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13237082
+        "gn:id":13237082,
+        "ovtr:id":"9ea2419e-d724-4e97-b498-7ec6cfb91a81"
     },
     "wof:country":"PL",
     "wof:geomhash":"0ea96c15290c6f7de7098b500c0b7128",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053397,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mikolajki",
     "wof:parent_id":1125294599,
     "wof:placetype":"locality",

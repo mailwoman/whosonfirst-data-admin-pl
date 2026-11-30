@@ -28,6 +28,12 @@
     "lbl:bbox":"16.59236,50.79071,16.63236,50.83071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219601508771: \"392c571e-20b6-4980-9690-515efff371e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094060
+        "gn:id":3094060,
+        "ovtr:id":"392c571e-20b6-4980-9690-515efff371e9"
     },
     "wof:country":"PL",
     "wof:geomhash":"24ee7296784dfefe4369d82911e701d7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276792689,
-    "wof:lastmodified":1570018533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kziaznica",
     "wof:parent_id":1477752887,
     "wof:placetype":"locality",

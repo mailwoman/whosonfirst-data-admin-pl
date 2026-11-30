@@ -28,6 +28,12 @@
     "lbl:bbox":"17.49981,53.21267,17.53981,53.25267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884273484803: \"5fa7db77-044e-4275-8a0e-62da2bad6306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3096395
+        "gn:id":3096395,
+        "ovtr:id":"5fa7db77-044e-4275-8a0e-62da2bad6306"
     },
     "wof:country":"PL",
     "wof:geomhash":"c7e9f913c6d7d6781298919cdddb4da4",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226075781,
-    "wof:lastmodified":1570052988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazimierzowo",
     "wof:parent_id":1125375847,
     "wof:placetype":"locality",

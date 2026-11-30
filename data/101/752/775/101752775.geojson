@@ -17,6 +17,13 @@
     "lbl:longitude":21.383383,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 762863: \"Ostrowiec \u015awi\u0119tokrzyski\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/762863"
+        }
+    ],
     "mps:latitude":50.943363,
     "mps:longitude":21.383383,
     "mz:hierarchy_label":1,
@@ -227,7 +234,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089728,
+        "gn:id":762863,
         "gp:id":511213,
         "pl-gugik:jpt_kod_je":"260701_1",
         "qs_pg:id":129295,
@@ -258,7 +265,7 @@
         }
     ],
     "wof:id":101752775,
-    "wof:lastmodified":1690854501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrowiec \u015awi\u0119tokrzyski",
     "wof:parent_id":1125412141,
     "wof:placetype":"locality",

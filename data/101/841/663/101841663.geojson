@@ -15,6 +15,13 @@
     "lbl:longitude":22.675134,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 770380: \"Jaros\u0142aw\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/770380"
+        }
+    ],
     "mps:latitude":50.030746,
     "mps:longitude":22.66966,
     "mz:hierarchy_label":1,
@@ -197,7 +204,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7534718,
+        "gn:id":770380,
         "gp:id":496984,
         "pl-gugik:jpt_kod_je":"180401_1",
         "qs_pg:id":135254,
@@ -224,7 +231,7 @@
         }
     ],
     "wof:id":101841663,
-    "wof:lastmodified":1690854861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaros\u0142aw",
     "wof:parent_id":1477751975,
     "wof:placetype":"locality",

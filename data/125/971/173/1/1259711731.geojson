@@ -28,6 +28,12 @@
     "lbl:bbox":"17.89667,52.43,17.93667,52.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516188464033: \"843cf70d-c1ca-4c01-8977-4ed339e0ab21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085514
+        "gn:id":3085514,
+        "ovtr:id":"843cf70d-c1ca-4c01-8977-4ed339e0ab21"
     },
     "wof:country":"PL",
     "wof:geomhash":"c675f32503bcf5a497f56de4fb1ccc47",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259711731,
-    "wof:lastmodified":1570046564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sloszewo",
     "wof:parent_id":1125383659,
     "wof:placetype":"locality",

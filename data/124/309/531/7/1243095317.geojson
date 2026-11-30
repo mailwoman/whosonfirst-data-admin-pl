@@ -28,6 +28,12 @@
     "lbl:bbox":"18.09667,51.41333,18.13667,51.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567855624011: \"5490dffe-ab01-4b76-8c2c-abcbe2987b90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102059
+        "gn:id":3102059,
+        "ovtr:id":"5490dffe-ab01-4b76-8c2c-abcbe2987b90"
     },
     "wof:country":"PL",
     "wof:geomhash":"2c856fc09f376812cc5b1b93527c0efb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243095317,
-    "wof:lastmodified":1570040690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulowe",
     "wof:parent_id":1477752439,
     "wof:placetype":"locality",

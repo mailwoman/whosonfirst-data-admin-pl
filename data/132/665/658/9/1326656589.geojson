@@ -26,6 +26,12 @@
     "lbl:bbox":"22.92967,52.26927,22.96967,52.30927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955600235486: \"b61c3410-fcf6-496b-bbcf-e473c8741840\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762013
+        "gn:id":762013,
+        "ovtr:id":"b61c3410-fcf6-496b-bbcf-e473c8741840"
     },
     "wof:country":"PL",
     "wof:geomhash":"05c38781b5bd63d8e99502e2fcaf2345",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326656589,
-    "wof:lastmodified":1570007908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ploskow",
     "wof:parent_id":1125322197,
     "wof:placetype":"locality",

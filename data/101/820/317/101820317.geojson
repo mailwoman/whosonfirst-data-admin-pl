@@ -15,6 +15,12 @@
     "lbl:longitude":20.699607,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679136500353: \"dfd443b9-7d61-4773-bbc6-a5d48127a85d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":52.2045,
     "mps:longitude":20.699607,
     "mz:hierarchy_label":1,
@@ -85,6 +91,7 @@
     "wof:concordances":{
         "gn:id":762039,
         "gp:id":512769,
+        "ovtr:id":"dfd443b9-7d61-4773-bbc6-a5d48127a85d",
         "qs_pg:id":340076,
         "wd:id":"Q7265094",
         "wk:page":"P\u0142ochocin, Masovian Voivodeship"
@@ -106,7 +113,7 @@
         }
     ],
     "wof:id":101820317,
-    "wof:lastmodified":1690854587,
+    "wof:lastmodified":1796066469,
     "wof:name":"P\u0142ochocin",
     "wof:parent_id":1477752857,
     "wof:placetype":"locality",

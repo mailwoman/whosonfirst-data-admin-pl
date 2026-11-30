@@ -28,6 +28,12 @@
     "lbl:bbox":"23.26106,51.41158,23.30106,51.45158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579822879493: \"6de8e830-dbef-49f5-8ba0-e95d8cb9a4ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765840
+        "gn:id":765840,
+        "ovtr:id":"6de8e830-dbef-49f5-8ba0-e95d8cb9a4ed"
     },
     "wof:country":"PL",
     "wof:geomhash":"e28c54b45e9d6bc965af535c331dcfac",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276367509,
-    "wof:lastmodified":1570019360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubowiez",
     "wof:parent_id":1477751407,
     "wof:placetype":"locality",

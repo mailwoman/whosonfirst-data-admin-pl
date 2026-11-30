@@ -28,6 +28,12 @@
     "lbl:bbox":"18.36838,51.5351,18.40838,51.5751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596431206380: \"39c16840-dd03-41b5-b03d-08b78d70d66c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3082528
+        "gn:id":3082528,
+        "ovtr:id":"39c16840-dd03-41b5-b03d-08b78d70d66c"
     },
     "wof:country":"PL",
     "wof:geomhash":"76b56ec51112faac6e1d8d27e969000b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310331107,
-    "wof:lastmodified":1570028606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wcisle",
     "wof:parent_id":1125282433,
     "wof:placetype":"locality",

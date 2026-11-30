@@ -28,6 +28,12 @@
     "lbl:bbox":"20.62295,50.95666,20.66295,50.99666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557990793837: \"638837c8-b21a-44af-88a2-886a51171da7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771930
+        "gn:id":771930,
+        "ovtr:id":"638837c8-b21a-44af-88a2-886a51171da7"
     },
     "wof:country":"PL",
     "wof:geomhash":"8c3d5cc094fdd6b27bf149804e9a27fe",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1326668133,
-    "wof:lastmodified":1570006122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goleniowy",
     "wof:parent_id":1125370903,
     "wof:placetype":"locality",

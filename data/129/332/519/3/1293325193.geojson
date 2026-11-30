@@ -28,6 +28,12 @@
     "lbl:bbox":"21.01363,52.64403,21.05363,52.68403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899290505764: \"a0be45a1-d696-4021-bdb5-0593412aa9c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":763884
+        "gn:id":763884,
+        "ovtr:id":"a0be45a1-d696-4021-bdb5-0593412aa9c8"
     },
     "wof:country":"PL",
     "wof:geomhash":"be33cbd9dbee063bafb6fdd021e8e9a1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293325193,
-    "wof:lastmodified":1570015173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niestepowo",
     "wof:parent_id":1125294941,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"23.00756,51.41922,23.04756,51.45922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304506580971: \"901291b0-d741-47ee-9a6b-d4f8bfd00de3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":753871
+        "gn:id":753871,
+        "ovtr:id":"901291b0-d741-47ee-9a6b-d4f8bfd00de3"
     },
     "wof:country":"PL",
     "wof:geomhash":"047c2dd794c13f3635fe93737ed64dea",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226069633,
-    "wof:lastmodified":1570052579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamlyniec",
     "wof:parent_id":1125285193,
     "wof:placetype":"locality",

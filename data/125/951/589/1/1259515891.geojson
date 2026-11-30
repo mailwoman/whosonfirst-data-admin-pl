@@ -28,6 +28,12 @@
     "lbl:bbox":"18.7446,51.43994,18.7846,51.47994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8074707748890: \"2344e627-6e77-4e40-81a5-944047bd09d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3084452
+        "gn:id":3084452,
+        "ovtr:id":"2344e627-6e77-4e40-81a5-944047bd09d9"
     },
     "wof:country":"PL",
     "wof:geomhash":"209f9aaf5f1e8d02dbcb5f7c486e93af",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259515891,
-    "wof:lastmodified":1570047543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strzalki Sekowskie",
     "wof:parent_id":1125288697,
     "wof:placetype":"locality",

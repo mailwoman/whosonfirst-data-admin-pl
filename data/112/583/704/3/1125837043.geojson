@@ -18,6 +18,12 @@
     "lbl:longitude":23.38002,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519409615165: \"69a07877-5936-40e0-8dee-dec3bd3badaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -79,6 +85,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":754536,
+        "ovtr:id":"69a07877-5936-40e0-8dee-dec3bd3badaf",
         "pl-gugik:jpt_kod_je":"061908_2",
         "qs_pg:id":553038,
         "wd:id":"Q2561211"
@@ -103,7 +110,7 @@
         }
     ],
     "wof:id":1125837043,
-    "wof:lastmodified":1690855664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wyryki",
     "wof:parent_id":1477752099,
     "wof:placetype":"locality",

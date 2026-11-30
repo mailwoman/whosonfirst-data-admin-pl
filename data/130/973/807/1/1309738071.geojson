@@ -28,6 +28,12 @@
     "lbl:bbox":"15.41927,52.26433,15.45927,52.30433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052633328081: \"18a4d6f0-c5ad-4b47-a638-8a7aca9982e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8740585
+        "gn:id":8740585,
+        "ovtr:id":"18a4d6f0-c5ad-4b47-a638-8a7aca9982e9"
     },
     "wof:country":"PL",
     "wof:geomhash":"c1009c15683e9ec011659e74e6888b35",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309738071,
-    "wof:lastmodified":1570036306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wagiel",
     "wof:parent_id":1477751209,
     "wof:placetype":"locality",

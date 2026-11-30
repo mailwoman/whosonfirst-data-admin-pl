@@ -29,6 +29,12 @@
     "lbl:bbox":"23.58,52.06333,23.62,52.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587147150580: \"ed43ac29-9131-48ad-8d77-560717af2120\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766078
+        "gn:id":766078,
+        "ovtr:id":"ed43ac29-9131-48ad-8d77-560717af2120"
     },
     "wof:country":"PL",
     "wof:geomhash":"fd825d2d33b18a23a7f523ae2d3bcb55",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226375075,
-    "wof:lastmodified":1570052438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lobaczew",
     "wof:parent_id":1125400083,
     "wof:placetype":"locality",

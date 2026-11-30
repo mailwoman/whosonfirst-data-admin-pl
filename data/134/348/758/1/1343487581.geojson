@@ -28,6 +28,12 @@
     "lbl:bbox":"20.59053,53.02892,20.63053,53.06892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864127076182: \"d13a340a-3206-40d4-9e8e-c5a997b690a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":758629
+        "gn:id":758629,
+        "ovtr:id":"d13a340a-3206-40d4-9e8e-c5a997b690a2"
     },
     "wof:country":"PL",
     "wof:geomhash":"2199b87ee679d7e5f2f808c29841df50",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343487581,
-    "wof:lastmodified":1570010114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokolowo",
     "wof:parent_id":1125350453,
     "wof:placetype":"locality",

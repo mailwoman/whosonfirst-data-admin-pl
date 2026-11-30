@@ -29,6 +29,12 @@
     "lbl:bbox":"22.24839,52.85529,22.28839,52.89529",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567233631962: \"9e406429-cf1d-484e-8f61-58501dc8ec26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":763299
+        "gn:id":763299,
+        "ovtr:id":"9e406429-cf1d-484e-8f61-58501dc8ec26"
     },
     "wof:country":"PL",
     "wof:geomhash":"0b02abbc3f3092d696f46f9e5957b993",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209643177,
-    "wof:lastmodified":1570020512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oldaki Polonia",
     "wof:parent_id":1477752393,
     "wof:placetype":"locality",

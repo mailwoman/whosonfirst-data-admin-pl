@@ -28,6 +28,12 @@
     "lbl:bbox":"21.64109,52.10609,21.68109,52.14609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191869851250: \"950cd9a0-fb49-440e-8d4e-9e47da6902f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6956109
+        "gn:id":6956109,
+        "ovtr:id":"950cd9a0-fb49-440e-8d4e-9e47da6902f2"
     },
     "wof:country":"PL",
     "wof:geomhash":"72efadea60d811f9f1aea7f9ba0ce9c4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276361223,
-    "wof:lastmodified":1570019475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budy Lakawickie",
     "wof:parent_id":1125411277,
     "wof:placetype":"locality",

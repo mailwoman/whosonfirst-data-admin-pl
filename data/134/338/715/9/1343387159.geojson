@@ -28,6 +28,12 @@
     "lbl:bbox":"18.23248,52.72362,18.27248,52.76362",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255193129265: \"3c0bce28-c110-46c1-b6dd-53e9ea420df3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083005
+        "gn:id":3083005,
+        "ovtr:id":"3c0bce28-c110-46c1-b6dd-53e9ea420df3"
     },
     "wof:country":"PL",
     "wof:geomhash":"86573e4da3a0c66a64cd7d6e0e134a13",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1343387159,
-    "wof:lastmodified":1570008839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tupadly",
     "wof:parent_id":1477752001,
     "wof:placetype":"locality",

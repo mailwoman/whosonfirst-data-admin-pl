@@ -28,6 +28,12 @@
     "lbl:bbox":"15.31333,51.18,15.35333,51.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497496165040: \"54880cf1-d3dd-49c1-8541-874d7b5cb38c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3090191
+        "gn:id":3090191,
+        "ovtr:id":"54880cf1-d3dd-49c1-8541-874d7b5cb38c"
     },
     "wof:country":"PL",
     "wof:geomhash":"9830014d866a6258577c7d263f7c4acc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309932389,
-    "wof:lastmodified":1570035987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oldrzychow",
     "wof:parent_id":1125381559,
     "wof:placetype":"locality",

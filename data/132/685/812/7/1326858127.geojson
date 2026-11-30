@@ -28,6 +28,12 @@
     "lbl:bbox":"20.91043,51.86315,20.95043,51.90315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960820238679: \"eca7af2d-40d5-4216-9cad-2f1ad9743e9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":758919
+        "gn:id":758919,
+        "ovtr:id":"eca7af2d-40d5-4216-9cad-2f1ad9743e9c"
     },
     "wof:country":"PL",
     "wof:geomhash":"58083a51d9f940110e99b66160e9bfe2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326858127,
-    "wof:lastmodified":1570007209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slomczyn",
     "wof:parent_id":1125310573,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.62624,52.44306,15.66624,52.48306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703721627593: \"f78c46bc-6980-4f29-a5f5-d876e5b9c20f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3080020
+        "gn:id":3080020,
+        "ovtr:id":"f78c46bc-6980-4f29-a5f5-d876e5b9c20f"
     },
     "wof:country":"PL",
     "wof:geomhash":"544b8c564e32179d31a67160bab6a511",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293713927,
-    "wof:lastmodified":1570014136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zolwin",
     "wof:parent_id":1125319683,
     "wof:placetype":"locality",

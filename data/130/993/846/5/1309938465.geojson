@@ -28,6 +28,12 @@
     "lbl:bbox":"21.98305,50.42172,22.02305,50.46172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921199577701: \"0caa469f-0125-4dc2-8261-763f11a28d6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":767758
+        "gn:id":767758,
+        "ovtr:id":"0caa469f-0125-4dc2-8261-763f11a28d6c"
     },
     "wof:country":"PL",
     "wof:geomhash":"d16ee3a108e55d8ff48ecaed574da715",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309938465,
-    "wof:lastmodified":1570035921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozly",
     "wof:parent_id":1125304759,
     "wof:placetype":"locality",

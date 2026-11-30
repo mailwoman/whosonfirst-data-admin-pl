@@ -28,6 +28,12 @@
     "lbl:bbox":"18.83563,52.87025,18.87563,52.91025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852592747468: \"3a1caf55-cff4-4d52-acfd-26f93803ff6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081749
+        "gn:id":3081749,
+        "ovtr:id":"3a1caf55-cff4-4d52-acfd-26f93803ff6a"
     },
     "wof:country":"PL",
     "wof:geomhash":"779b83be175c724ee608d3d2d25888af",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310237517,
-    "wof:lastmodified":1570026335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wlecz",
     "wof:parent_id":1125288829,
     "wof:placetype":"locality",

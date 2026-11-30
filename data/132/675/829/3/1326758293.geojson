@@ -28,6 +28,12 @@
     "lbl:bbox":"20.12413,51.38998,20.16413,51.42998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663733331729: \"84a4ef2c-7dee-43a2-ad5d-9ba913d87cad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762914
+        "gn:id":762914,
+        "ovtr:id":"84a4ef2c-7dee-43a2-ad5d-9ba913d87cad"
     },
     "wof:country":"PL",
     "wof:geomhash":"4a389273eec553570cbe0d6dd43ebb2b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326758293,
-    "wof:lastmodified":1570005462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrezna",
     "wof:parent_id":1125324163,
     "wof:placetype":"locality",

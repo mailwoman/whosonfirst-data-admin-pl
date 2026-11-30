@@ -28,6 +28,12 @@
     "lbl:bbox":"17.18437,51.61583,17.22437,51.65583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943181851995: \"a6b8c926-5586-4d95-b7b2-e56a53418dac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3080049
+        "gn:id":3080049,
+        "ovtr:id":"a6b8c926-5586-4d95-b7b2-e56a53418dac"
     },
     "wof:country":"PL",
     "wof:geomhash":"e6901a8b65df36360f1b19027f36ff0b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276470401,
-    "wof:lastmodified":1570018079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zmyslowo",
     "wof:parent_id":1125326063,
     "wof:placetype":"locality",

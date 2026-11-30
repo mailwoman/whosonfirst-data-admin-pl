@@ -28,6 +28,12 @@
     "lbl:bbox":"22.78926,50.75581,22.82926,50.79581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348896174581: \"8931080c-c794-493e-a6cc-75c53dc750fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":754994
+        "gn:id":754994,
+        "ovtr:id":"8931080c-c794-493e-a6cc-75c53dc750fd"
     },
     "wof:country":"PL",
     "wof:geomhash":"caea8438bd79a30dca0420c2540b7626",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293228449,
-    "wof:lastmodified":1570014470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wolka Czerniecka",
     "wof:parent_id":1125411281,
     "wof:placetype":"locality",

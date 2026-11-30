@@ -28,6 +28,12 @@
     "lbl:bbox":"15.50964,53.51675,15.54964,53.55675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648128078387: \"333ae842-ee23-453a-88d0-30165857b81b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088483
+        "gn:id":3088483,
+        "ovtr:id":"333ae842-ee23-453a-88d0-30165857b81b"
     },
     "wof:country":"PL",
     "wof:geomhash":"abe0bd8c49441dfe986a2cfbcf17eadd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243294363,
-    "wof:lastmodified":1570044811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polchowo",
     "wof:parent_id":1477752137,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.89705,52.77803,20.93705,52.81803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986195250258: \"6f41ae0c-7335-41fd-bebd-28d4c4df54b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768288
+        "gn:id":768288,
+        "ovtr:id":"6f41ae0c-7335-41fd-bebd-28d4c4df54b4"
     },
     "wof:country":"PL",
     "wof:geomhash":"a7ce90456854e9e2738d1e94e07f92fc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209848187,
-    "wof:lastmodified":1570020616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konarzewo Zawady Wloscianskie",
     "wof:parent_id":1125350441,
     "wof:placetype":"locality",

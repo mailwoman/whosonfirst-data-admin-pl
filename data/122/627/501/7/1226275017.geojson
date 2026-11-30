@@ -28,6 +28,12 @@
     "lbl:bbox":"19.52188,52.67525,19.56188,52.71525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391562073842: \"1bf918a2-a5fc-4e80-bc62-3b51b3670719\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092718
+        "gn:id":3092718,
+        "ovtr:id":"1bf918a2-a5fc-4e80-bc62-3b51b3670719"
     },
     "wof:country":"PL",
     "wof:geomhash":"3a781e248faf5539fc440d24850baec2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226275017,
-    "wof:lastmodified":1570048978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukoszyn Borki",
     "wof:parent_id":1125363531,
     "wof:placetype":"locality",

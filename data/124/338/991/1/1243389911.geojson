@@ -28,6 +28,12 @@
     "lbl:bbox":"21.86548,54.00047,21.90548,54.04047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709957600205: \"4b7d8cfc-28ea-4a51-8098-f06e00d6c2ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756324
+        "gn:id":756324,
+        "ovtr:id":"4b7d8cfc-28ea-4a51-8098-f06e00d6c2ca"
     },
     "wof:country":"PL",
     "wof:geomhash":"b3134120c9a0884087afe4cad7f6cc57",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243389911,
-    "wof:lastmodified":1570040167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upalty Srednie",
     "wof:parent_id":1125411439,
     "wof:placetype":"locality",

@@ -15,6 +15,16 @@
     "lbl:longitude":19.460718,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101913783 name=aodz language=pol privateuse=colloquial: \"Both are mojibake remains of \u0141\u00f3d\u017a with the non-ASCII letters dropped or mangled.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101913783 name=odz language=pol privateuse=colloquial: \"Both are mojibake remains of \u0141\u00f3d\u017a with the non-ASCII letters dropped or mangled.\"",
+            "property":"name:pol_x_colloquial"
+        }
+    ],
     "mps:latitude":51.760932,
     "mps:longitude":19.460718,
     "mz:hierarchy_label":1,
@@ -318,9 +328,7 @@
         "\u0644\u0648\u062f\u0632"
     ],
     "name:pol_x_colloquial":[
-        "Lodz",
-        "aodz",
-        "odz"
+        "Lodz"
     ],
     "name:pol_x_preferred":[
         "\u0141\u00f3d\u017a"
@@ -617,7 +625,7 @@
         }
     ],
     "wof:id":101913783,
-    "wof:lastmodified":1690854792,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"\u0141\u00f3d\u017a",
     "wof:parent_id":1125329169,

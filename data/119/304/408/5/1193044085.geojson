@@ -28,6 +28,12 @@
     "lbl:bbox":"16.81964,52.60702,16.85964,52.64702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590197053367: \"c07cd7c0-6227-476f-a5f3-2e4a35a6b01d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3099001
+        "gn:id":3099001,
+        "ovtr:id":"c07cd7c0-6227-476f-a5f3-2e4a35a6b01d"
     },
     "wof:country":"PL",
     "wof:geomhash":"cfa7cbc4002ac5d19f34b362c64b8d69",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193044085,
-    "wof:lastmodified":1570023952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golaszyn",
     "wof:parent_id":1125295967,
     "wof:placetype":"locality",

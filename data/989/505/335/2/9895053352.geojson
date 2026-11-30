@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13118754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13118754"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8119132376150: \"3e9b425f-c51e-4612-82d7-57bf29b617e8\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13118754
+        "gn:id":13118754,
+        "ovtr:id":"3e9b425f-c51e-4612-82d7-57bf29b617e8"
     },
     "wof:country":"PL",
     "wof:geomhash":"4ae5e7ec203dfb392ee4f6eb437f772e",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053352,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bruki Unislawskie",
     "wof:parent_id":1477752231,
     "wof:placetype":"locality",

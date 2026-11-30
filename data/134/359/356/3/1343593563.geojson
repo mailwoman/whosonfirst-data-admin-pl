@@ -28,6 +28,12 @@
     "lbl:bbox":"23.50837,51.83296,23.54837,51.87296",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285628354736: \"491abaf2-21a8-4e95-bdca-4eb64fbedccf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":754827
+        "gn:id":754827,
+        "ovtr:id":"491abaf2-21a8-4e95-bdca-4eb64fbedccf"
     },
     "wof:country":"PL",
     "wof:geomhash":"bd9181b1783951c13c2f571e8acf1603",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343593563,
-    "wof:lastmodified":1570010692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wolka Zablocka",
     "wof:parent_id":1477752173,
     "wof:placetype":"locality",

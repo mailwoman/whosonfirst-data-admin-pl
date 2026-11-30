@@ -28,6 +28,12 @@
     "lbl:bbox":"17.86593,52.73219,17.90593,52.77219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885371127849: \"70c88696-7ebf-424e-bad6-6f69d2d11a40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3090717
+        "gn:id":3090717,
+        "ovtr:id":"70c88696-7ebf-424e-bad6-6f69d2d11a40"
     },
     "wof:country":"PL",
     "wof:geomhash":"42c0a54cdddc93f2d93d8bc51f81dc6b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293713835,
-    "wof:lastmodified":1570014048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nowa Wies",
     "wof:parent_id":1477752097,
     "wof:placetype":"locality",

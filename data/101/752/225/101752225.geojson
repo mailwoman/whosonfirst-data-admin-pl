@@ -15,6 +15,16 @@
     "lbl:longitude":23.112799,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752225 name=Biana Podlaska language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of 'Bia\u0142a Podlaska' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752225 name=Biaa Podlaska language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of 'Bia\u0142a Podlaska' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":52.029669,
     "mps:longitude":23.128823,
     "mz:hierarchy_label":1,
@@ -161,14 +171,10 @@
         "Bia\u0142a Podlaska"
     ],
     "name:pol_x_colloquial":[
-        "Biala Podlaska",
-        "Biana Podlaska"
+        "Biala Podlaska"
     ],
     "name:pol_x_preferred":[
         "Bia\u0142a Podlaska"
-    ],
-    "name:pol_x_variant":[
-        "Biaa Podlaska"
     ],
     "name:por_x_preferred":[
         "Bia\u0142a Podlaska"
@@ -294,7 +300,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bia\u0142a Podlaska",
     "wof:parent_id":1125364609,
     "wof:placetype":"locality",

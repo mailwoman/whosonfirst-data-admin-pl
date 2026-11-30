@@ -28,6 +28,12 @@
     "lbl:bbox":"19.58883,50.92754,19.62883,50.96754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354735692495: \"76185394-29a2-4a4c-8f5e-2df78b38054a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092477
+        "gn:id":3092477,
+        "ovtr:id":"76185394-29a2-4a4c-8f5e-2df78b38054a"
     },
     "wof:country":"PL",
     "wof:geomhash":"8c20f8bde77e845d67e3ba11cc7a5a77",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293916007,
-    "wof:lastmodified":1570012666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Wies",
     "wof:parent_id":1477751479,
     "wof:placetype":"locality",

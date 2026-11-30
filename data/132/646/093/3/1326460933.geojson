@@ -28,6 +28,12 @@
     "lbl:bbox":"22.79225,52.46448,22.83225,52.50448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354502320064: \"de0004af-a341-4aaf-9043-6979453e8bfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":767676
+        "gn:id":767676,
+        "ovtr:id":"de0004af-a341-4aaf-9043-6979453e8bfa"
     },
     "wof:country":"PL",
     "wof:geomhash":"0fc274e3318fd5f939223b6b53b1e3a7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326460933,
-    "wof:lastmodified":1570007451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasewice Jagielki",
     "wof:parent_id":1477751497,
     "wof:placetype":"locality",

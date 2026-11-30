@@ -28,6 +28,12 @@
     "lbl:bbox":"20.39937,52.53783,20.43937,52.57783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699814220883: \"9d66a015-db6f-49f3-b374-f2e6ff53058c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761395
+        "gn:id":761395,
+        "ovtr:id":"9d66a015-db6f-49f3-b374-f2e6ff53058c"
     },
     "wof:country":"PL",
     "wof:geomhash":"a0628affd3aed682bf7877e41b0db246",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327162235,
-    "wof:lastmodified":1570008616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Postruze",
     "wof:parent_id":1125350645,
     "wof:placetype":"locality",

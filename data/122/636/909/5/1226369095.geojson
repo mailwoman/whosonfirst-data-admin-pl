@@ -28,6 +28,12 @@
     "lbl:bbox":"22.99667,51.54667,23.03667,51.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759212055702: \"c9c03710-9d5d-4dfb-b64f-cb43c0e674c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756402
+        "gn:id":756402,
+        "ovtr:id":"c9c03710-9d5d-4dfb-b64f-cb43c0e674c1"
     },
     "wof:country":"PL",
     "wof:geomhash":"e3bb2baf8e16ba917403ff27a5922a81",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226369095,
-    "wof:lastmodified":1570053077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uhnin Bialkowski",
     "wof:parent_id":1125288761,
     "wof:placetype":"locality",

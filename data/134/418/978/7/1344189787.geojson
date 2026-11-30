@@ -28,6 +28,12 @@
     "lbl:bbox":"20.70416,53.26605,20.74416,53.30605",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564602521523: \"3b08b556-1536-4c8a-bf3e-b12295aa9c7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7535628
+        "gn:id":7535628,
+        "ovtr:id":"3b08b556-1536-4c8a-bf3e-b12295aa9c7e"
     },
     "wof:country":"PL",
     "wof:geomhash":"fbc9b991a8d0d165ccf0b92b493046f3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344189787,
-    "wof:lastmodified":1570011471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jerzynny Kierz",
     "wof:parent_id":1125332799,
     "wof:placetype":"locality",

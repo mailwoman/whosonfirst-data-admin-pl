@@ -28,6 +28,12 @@
     "lbl:bbox":"22.11811,51.49042,22.15811,51.53042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400830664420: \"63172538-14c1-45cf-846a-7e20cd7b89d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765652
+        "gn:id":765652,
+        "ovtr:id":"63172538-14c1-45cf-846a-7e20cd7b89d1"
     },
     "wof:country":"PL",
     "wof:geomhash":"1ea5da94af15f332ac8f557671a17361",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276900919,
-    "wof:lastmodified":1570018867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lysa Gora",
     "wof:parent_id":1125288183,
     "wof:placetype":"locality",

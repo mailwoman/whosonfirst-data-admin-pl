@@ -28,6 +28,12 @@
     "lbl:bbox":"17.74631,51.48751,17.78631,51.52751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175733549075: \"e42d71f9-0acf-49aa-8ced-51144abe0327\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101108
+        "gn:id":3101108,
+        "ovtr:id":"e42d71f9-0acf-49aa-8ced-51144abe0327"
     },
     "wof:country":"PL",
     "wof:geomhash":"5f9b62c89efa617e3628af5450233b88",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1243289911,
-    "wof:lastmodified":1570044913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Czarny Las",
     "wof:parent_id":1125386705,
     "wof:placetype":"locality",

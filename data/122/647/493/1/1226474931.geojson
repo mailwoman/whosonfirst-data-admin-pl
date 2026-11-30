@@ -28,6 +28,12 @@
     "lbl:bbox":"18.19053,53.70292,18.23053,53.74292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716912237871: \"71038885-01b7-4f61-87d7-488bf538562c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093157
+        "gn:id":3093157,
+        "ovtr:id":"71038885-01b7-4f61-87d7-488bf538562c"
     },
     "wof:country":"PL",
     "wof:geomhash":"27bbc32c339392b7ec92165218643376",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226474931,
-    "wof:lastmodified":1570051519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loboda",
     "wof:parent_id":1125295877,
     "wof:placetype":"locality",

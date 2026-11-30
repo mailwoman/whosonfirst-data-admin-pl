@@ -28,6 +28,12 @@
     "lbl:bbox":"17.64667,52.94667,17.68667,52.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760574757579: \"01ab2b04-33e9-49ee-8dbc-f142374991f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085446
+        "gn:id":3085446,
+        "ovtr:id":"01ab2b04-33e9-49ee-8dbc-f142374991f5"
     },
     "wof:country":"PL",
     "wof:geomhash":"d22fd7fa03a01b0305b8e7fdb340dce7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243486781,
-    "wof:lastmodified":1570042492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slupy",
     "wof:parent_id":1125372385,
     "wof:placetype":"locality",

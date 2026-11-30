@@ -28,6 +28,12 @@
     "lbl:bbox":"21.93131,52.11703,21.97131,52.15703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609791564273: \"beacb099-d653-436d-8135-e49ad50223b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766874
+        "gn:id":766874,
+        "ovtr:id":"beacb099-d653-436d-8135-e49ad50223b3"
     },
     "wof:country":"PL",
     "wof:geomhash":"6d35315eff96a63405762cd8baea5a7a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209743211,
-    "wof:lastmodified":1570023058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laczka",
     "wof:parent_id":1125312959,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.39643,50.62061,20.43643,50.66061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208731345324: \"2e27506a-9a87-4cff-86bf-9cb63076fff1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764029
+        "gn:id":764029,
+        "ovtr:id":"2e27506a-9a87-4cff-86bf-9cb63076fff1"
     },
     "wof:country":"PL",
     "wof:geomhash":"2331fcea388f9dafbe6b80fd39c25b90",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242911513,
-    "wof:lastmodified":1570043713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niebyla",
     "wof:parent_id":1125370915,
     "wof:placetype":"locality",

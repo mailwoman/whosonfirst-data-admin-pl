@@ -28,6 +28,12 @@
     "lbl:bbox":"18.01496,54.02791,18.05496,54.06791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370287166769: \"774aa208-5c8e-427d-bac8-aba9787cb649\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092482
+        "gn:id":3092482,
+        "ovtr:id":"774aa208-5c8e-427d-bac8-aba9787cb649"
     },
     "wof:country":"PL",
     "wof:geomhash":"26fb51c8f0fb9fc9779a01254ad643a4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209132287,
-    "wof:lastmodified":1570021330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Stawiska",
     "wof:parent_id":1477752013,
     "wof:placetype":"locality",

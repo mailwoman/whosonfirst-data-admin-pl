@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13236958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13236958"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8020549294858: \"6092bee9-d2fd-4888-b8c7-37c305b81f8e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13236958
+        "gn:id":13236958,
+        "ovtr:id":"6092bee9-d2fd-4888-b8c7-37c305b81f8e"
     },
     "wof:country":"PL",
     "wof:geomhash":"820ebf439573b8e95c204d8980a084f9",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053393,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glowbity",
     "wof:parent_id":1477752901,
     "wof:placetype":"locality",

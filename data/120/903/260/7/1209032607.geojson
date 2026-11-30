@@ -28,6 +28,12 @@
     "lbl:bbox":"18.9911,51.3603,19.0311,51.4003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123919979390: \"005083bd-179f-449f-8a38-74b400d67327\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093774
+        "gn:id":3093774,
+        "ovtr:id":"005083bd-179f-449f-8a38-74b400d67327"
     },
     "wof:country":"PL",
     "wof:geomhash":"3c030a689c68d45fff92811c1b144afb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209032607,
-    "wof:lastmodified":1570021761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lazow",
     "wof:parent_id":1125364429,
     "wof:placetype":"locality",

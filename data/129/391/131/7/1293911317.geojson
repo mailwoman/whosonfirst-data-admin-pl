@@ -28,6 +28,12 @@
     "lbl:bbox":"19.88791,51.52249,19.92791,51.56249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304196949553: \"07093948-dbda-45ee-8863-84f9f1777b43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094000
+        "gn:id":3094000,
+        "ovtr:id":"07093948-dbda-45ee-8863-84f9f1777b43"
     },
     "wof:country":"PL",
     "wof:geomhash":"e3c596d43147b6873210bef14e6d6773",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293911317,
-    "wof:lastmodified":1570012607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagiewniki",
     "wof:parent_id":1125387681,
     "wof:placetype":"locality",

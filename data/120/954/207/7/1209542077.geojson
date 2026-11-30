@@ -28,6 +28,12 @@
     "lbl:bbox":"18.41759,52.58817,18.45759,52.62817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607489035524: \"05d25883-0a70-4ad6-b5ad-235a8451c995\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101803
+        "gn:id":3101803,
+        "ovtr:id":"05d25883-0a70-4ad6-b5ad-235a8451c995"
     },
     "wof:country":"PL",
     "wof:geomhash":"5cc864183ef6cc0a3957e5f4c3e2a4ba",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209542077,
-    "wof:lastmodified":1570020133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chelmiczki",
     "wof:parent_id":1125370931,
     "wof:placetype":"locality",

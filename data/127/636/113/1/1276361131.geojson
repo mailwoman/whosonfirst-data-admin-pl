@@ -28,6 +28,12 @@
     "lbl:bbox":"22.29401,52.28029,22.33401,52.32029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397210171609: \"3517775b-18dd-4c46-923f-598b6617b5a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757177
+        "gn:id":757177,
+        "ovtr:id":"3517775b-18dd-4c46-923f-598b6617b5a8"
     },
     "wof:country":"PL",
     "wof:geomhash":"50b02900e5265a221ada6409af19283e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276361131,
-    "wof:lastmodified":1570019484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szydlowin",
     "wof:parent_id":1125363543,
     "wof:placetype":"locality",

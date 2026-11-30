@@ -28,6 +28,12 @@
     "lbl:bbox":"20.68389,50.49295,20.72389,50.53295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927837739698: \"6a47e125-6086-4eac-bb6c-d9930ab9ec48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":754570
+        "gn:id":754570,
+        "ovtr:id":"6a47e125-6086-4eac-bb6c-d9930ab9ec48"
     },
     "wof:country":"PL",
     "wof:geomhash":"c585f6eb36c206d7634e31c9717b3896",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259928489,
-    "wof:lastmodified":1570047266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wymyslow",
     "wof:parent_id":1125335419,
     "wof:placetype":"locality",

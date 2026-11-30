@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13353339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13353339"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8694970889438: \"25194290-2dbf-4ab8-93a5-425236f859d0\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13353339
+        "gn:id":13353339,
+        "ovtr:id":"25194290-2dbf-4ab8-93a5-425236f859d0"
     },
     "wof:country":"PL",
     "wof:geomhash":"234c926bbe558817001b7b965053ff9b",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053591,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osiek Maly",
     "wof:parent_id":1125376439,
     "wof:placetype":"locality",

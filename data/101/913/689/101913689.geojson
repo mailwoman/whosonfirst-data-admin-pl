@@ -15,6 +15,12 @@
     "lbl:longitude":16.577266,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1125359837 name=Leszno: \"Leszno is a city with county rights, yet its ancestors are a neighbouring rural gmina and the surrounding land county Leszczy\u0144ski; the city's own localadmin 1125359837 and county 102079787 exist.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":51.835578,
     "mps:longitude":16.522661,
     "mz:hierarchy_label":1,
@@ -266,11 +272,11 @@
     "src:population":"geonames",
     "wd:wordcount":1324,
     "wof:belongsto":[
-        85687323,
-        102191581,
-        1125399215,
         85633723,
-        102079821
+        85687323,
+        102079787,
+        102191581,
+        1125359837
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -294,16 +300,16 @@
         {
             "continent_id":102191581,
             "country_id":85633723,
-            "county_id":102079821,
-            "localadmin_id":1125399215,
+            "county_id":102079787,
+            "localadmin_id":1125359837,
             "locality_id":101913689,
             "region_id":85687323
         }
     ],
     "wof:id":101913689,
-    "wof:lastmodified":1690854790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leszno",
-    "wof:parent_id":1125399215,
+    "wof:parent_id":1125359837,
     "wof:placetype":"locality",
     "wof:population":63565,
     "wof:population_rank":8,

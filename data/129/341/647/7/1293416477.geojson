@@ -28,6 +28,12 @@
     "lbl:bbox":"19.72865,52.68705,19.76865,52.72705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725954546632: \"490b8b43-73d5-4ccd-86ca-1b8e55a9bb4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092634
+        "gn:id":3092634,
+        "ovtr:id":"490b8b43-73d5-4ccd-86ca-1b8e55a9bb4e"
     },
     "wof:country":"PL",
     "wof:geomhash":"e5212a2cda2829db1237feb29a4d3dc1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293416477,
-    "wof:lastmodified":1570013514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lysakowo",
     "wof:parent_id":1125289009,
     "wof:placetype":"locality",

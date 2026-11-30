@@ -28,6 +28,12 @@
     "lbl:bbox":"22.00055,52.66408,22.04055,52.70408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775976805377: \"c26efa1a-d838-41c2-a01b-f14ff31329b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":761124,
+        "ovtr:id":"c26efa1a-d838-41c2-a01b-f14ff31329b1",
         "wk:page":"Przew%C3%B3z%2C_Ostr%C3%B3w_Mazowiecka_County"
     },
     "wof:country":"PL",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259809941,
-    "wof:lastmodified":1570047793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Przewoz",
     "wof:parent_id":1125326675,
     "wof:placetype":"locality",

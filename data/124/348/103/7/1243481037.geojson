@@ -28,6 +28,12 @@
     "lbl:bbox":"16.13934,51.76223,16.17934,51.80223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676464898335: \"9102e608-4a21-48c6-88f7-378018fab7a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10630338
+        "gn:id":10630338,
+        "ovtr:id":"9102e608-4a21-48c6-88f7-378018fab7a2"
     },
     "wof:country":"PL",
     "wof:geomhash":"7125554c4484d40f4a20f8d521f08b8f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243481037,
-    "wof:lastmodified":1570042204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Male Drzewce",
     "wof:parent_id":1125275969,
     "wof:placetype":"locality",

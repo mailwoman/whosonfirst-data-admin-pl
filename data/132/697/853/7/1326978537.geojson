@@ -28,6 +28,12 @@
     "lbl:bbox":"21.224,50.60296,21.264,50.64296",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473741400428: \"df726502-f9df-4912-9d7a-5569c81999f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":760319
+        "gn:id":760319,
+        "ovtr:id":"df726502-f9df-4912-9d7a-5569c81999f0"
     },
     "wof:country":"PL",
     "wof:geomhash":"d2715d977f966c9a871654315d27dbbf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326978537,
-    "wof:lastmodified":1570007693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rosolwka",
     "wof:parent_id":1125362967,
     "wof:placetype":"locality",

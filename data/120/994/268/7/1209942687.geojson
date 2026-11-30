@@ -28,6 +28,12 @@
     "lbl:bbox":"22.21333,50.49667,22.25333,50.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366023796217: \"dddd7430-5804-4f9f-9e1f-f0461d96412c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771118
+        "gn:id":771118,
+        "ovtr:id":"dddd7430-5804-4f9f-9e1f-f0461d96412c"
     },
     "wof:country":"PL",
     "wof:geomhash":"1d8889e5316bb7c6c96acc8745fbdd6d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209942687,
-    "wof:lastmodified":1570022107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hawryly",
     "wof:parent_id":1477751205,
     "wof:placetype":"locality",

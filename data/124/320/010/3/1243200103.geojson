@@ -28,6 +28,12 @@
     "lbl:bbox":"18.25287,51.64762,18.29287,51.68762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723232305332: \"0c6f9fdf-63e4-46ac-b4a2-ff8eec3bcbe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081724
+        "gn:id":3081724,
+        "ovtr:id":"0c6f9fdf-63e4-46ac-b4a2-ff8eec3bcbe2"
     },
     "wof:country":"PL",
     "wof:geomhash":"dcb7a4b0c86552a2ff51c60c278f4c8a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243200103,
-    "wof:lastmodified":1570044677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wlodzimierzow",
     "wof:parent_id":1477752949,
     "wof:placetype":"locality",

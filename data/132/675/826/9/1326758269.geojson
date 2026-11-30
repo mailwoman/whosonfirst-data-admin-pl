@@ -28,6 +28,12 @@
     "lbl:bbox":"20.99991,52.63466,21.03991,52.67466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841116685424: \"cdbda510-a1ed-45ab-be3a-5dd76927f6e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755540
+        "gn:id":755540,
+        "ovtr:id":"cdbda510-a1ed-45ab-be3a-5dd76927f6e5"
     },
     "wof:country":"PL",
     "wof:geomhash":"f5d1be5261c69db60064c83a7d4b311f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326758269,
-    "wof:lastmodified":1570005490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Witki Lempice",
     "wof:parent_id":1125294941,
     "wof:placetype":"locality",

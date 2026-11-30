@@ -28,6 +28,12 @@
     "lbl:bbox":"20.62179,51.82405,20.66179,51.86405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351395521614: \"b5105554-cff2-40dc-91e5-a150776f944f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775282
+        "gn:id":775282,
+        "ovtr:id":"b5105554-cff2-40dc-91e5-a150776f944f"
     },
     "wof:country":"PL",
     "wof:geomhash":"08cdf69aad1cf28e354eccccbe654a85",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225970943,
-    "wof:lastmodified":1570051113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bronislawow",
     "wof:parent_id":1477751387,
     "wof:placetype":"locality",

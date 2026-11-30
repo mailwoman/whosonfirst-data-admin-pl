@@ -28,6 +28,12 @@
     "lbl:bbox":"18.36116,52.53882,18.40116,52.57882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253672411515: \"efb386d6-9b25-45f0-9f3e-fce8b21417e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3080068
+        "gn:id":3080068,
+        "ovtr:id":"efb386d6-9b25-45f0-9f3e-fce8b21417e4"
     },
     "wof:country":"PL",
     "wof:geomhash":"9fbc07be60d6b66d18cad56f0da14062",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226470351,
-    "wof:lastmodified":1570051530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zlotowo",
     "wof:parent_id":1125370931,
     "wof:placetype":"locality",

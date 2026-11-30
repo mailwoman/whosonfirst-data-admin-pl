@@ -28,6 +28,12 @@
     "lbl:bbox":"20.84985,52.33503,20.88985,52.37503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331841199929: \"b353b9ce-b87e-42f1-be7d-12a77dbd0976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769231
+        "gn:id":769231,
+        "ovtr:id":"b353b9ce-b87e-42f1-be7d-12a77dbd0976"
     },
     "wof:country":"PL",
     "wof:geomhash":"3e6840138feaebbab4bd41411d554690",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343387225,
-    "wof:lastmodified":1570008805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kielpin Poduchowny",
     "wof:parent_id":1125377749,
     "wof:placetype":"locality",

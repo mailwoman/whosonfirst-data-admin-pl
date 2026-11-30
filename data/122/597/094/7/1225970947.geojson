@@ -28,6 +28,12 @@
     "lbl:bbox":"21.75098,52.49577,21.79098,52.53577",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425952377105: \"40da70f6-7fae-49aa-a6e9-5fbeb706f2ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769678
+        "gn:id":769678,
+        "ovtr:id":"40da70f6-7fae-49aa-a6e9-5fbeb706f2ff"
     },
     "wof:country":"PL",
     "wof:geomhash":"93b449dc66a4da64a7d8866720872c33",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1225970947,
-    "wof:lastmodified":1570051112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamienna",
     "wof:parent_id":1125393555,
     "wof:placetype":"locality",

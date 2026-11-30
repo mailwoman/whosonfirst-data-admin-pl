@@ -28,6 +28,12 @@
     "lbl:bbox":"21.24177,50.81518,21.28177,50.85518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116127711731: \"aaf0771a-025e-449a-bfbb-046f258e7c44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757435
+        "gn:id":757435,
+        "ovtr:id":"aaf0771a-025e-449a-bfbb-046f258e7c44"
     },
     "wof:country":"PL",
     "wof:geomhash":"bd04d1bf9ad2a974e0017d363a83cb75",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226384731,
-    "wof:lastmodified":1570053065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szczeglo",
     "wof:parent_id":1125362963,
     "wof:placetype":"locality",

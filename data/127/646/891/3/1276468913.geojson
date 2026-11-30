@@ -28,6 +28,12 @@
     "lbl:bbox":"17.90932,50.82375,17.94932,50.86375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591292431927: \"73c0365f-92f2-40cb-8e6d-501a0c1a81fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3098566
+        "gn:id":3098566,
+        "ovtr:id":"73c0365f-92f2-40cb-8e6d-501a0c1a81fd"
     },
     "wof:country":"PL",
     "wof:geomhash":"112ab7d00fbbae9e89f5ecbee509d1ce",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276468913,
-    "wof:lastmodified":1570018422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grabczak",
     "wof:parent_id":1477752727,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.86025,51.85354,18.90025,51.89354",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550450141884: \"a51fdb06-618d-45fe-afbb-e42c2909786c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081208
+        "gn:id":3081208,
+        "ovtr:id":"a51fdb06-618d-45fe-afbb-e42c2909786c"
     },
     "wof:country":"PL",
     "wof:geomhash":"92d71ca5ac1e56bae48e97ace192d8b0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209138301,
-    "wof:lastmodified":1570021561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wylazlow",
     "wof:parent_id":1125276403,
     "wof:placetype":"locality",

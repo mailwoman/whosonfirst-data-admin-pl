@@ -28,6 +28,12 @@
     "lbl:bbox":"22.23,50.53,22.27,50.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805858991281: \"7aa9e347-54d1-4f9f-adef-6610ac6deb28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762707
+        "gn:id":762707,
+        "ovtr:id":"7aa9e347-54d1-4f9f-adef-6610ac6deb28"
     },
     "wof:country":"PL",
     "wof:geomhash":"e93f336382ebea79d33f6060d23a0011",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209542217,
-    "wof:lastmodified":1570019937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palki",
     "wof:parent_id":1125384739,
     "wof:placetype":"locality",

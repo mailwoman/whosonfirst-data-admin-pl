@@ -28,6 +28,12 @@
     "lbl:bbox":"22.28229,52.02857,22.32229,52.06857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649371823230: \"831ccaea-ecd9-4345-a056-45e80d843ab0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771707
+        "gn:id":771707,
+        "ovtr:id":"831ccaea-ecd9-4345-a056-45e80d843ab0"
     },
     "wof:country":"PL",
     "wof:geomhash":"68752b15df09a36b7592c620fcf9a611",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209032859,
-    "wof:lastmodified":1570021937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gostchorza",
     "wof:parent_id":1125375645,
     "wof:placetype":"locality",

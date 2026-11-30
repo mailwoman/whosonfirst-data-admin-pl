@@ -28,6 +28,12 @@
     "lbl:bbox":"21.03494,52.39755,21.07494,52.43755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768293400235: \"a0e32ce8-bc1e-42b4-893d-828ae3dd9824\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765312
+        "gn:id":765312,
+        "ovtr:id":"a0e32ce8-bc1e-42b4-893d-828ae3dd9824"
     },
     "wof:country":"PL",
     "wof:geomhash":"c963224fb018b35af3a57a700a9dbd72",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327361611,
-    "wof:lastmodified":1570004978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloleka",
     "wof:parent_id":1125295345,
     "wof:placetype":"locality",

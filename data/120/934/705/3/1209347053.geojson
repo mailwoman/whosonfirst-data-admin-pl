@@ -28,6 +28,12 @@
     "lbl:bbox":"19.064,51.81107,19.104,51.85107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982264976347: \"822fd265-c9d6-4f08-bab1-f37c6c115b95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3090168
+        "gn:id":3090168,
+        "ovtr:id":"822fd265-c9d6-4f08-bab1-f37c6c115b95"
     },
     "wof:country":"PL",
     "wof:geomhash":"1b5b32e965fec582ec7b8d825c60c4c6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209347053,
-    "wof:lastmodified":1570022543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olesnica",
     "wof:parent_id":1125385741,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.22662,51.72229,21.26662,51.76229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631260230504: \"3fc9e0b0-844f-4847-b91a-e7bac5cb308a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765379
+        "gn:id":765379,
+        "ovtr:id":"3fc9e0b0-844f-4847-b91a-e7bac5cb308a"
     },
     "wof:country":"PL",
     "wof:geomhash":"52111b8271f1bde390517b7efc07882c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343890551,
-    "wof:lastmodified":1570011836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maleczyn",
     "wof:parent_id":1477752423,
     "wof:placetype":"locality",

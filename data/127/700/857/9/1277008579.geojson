@@ -28,6 +28,12 @@
     "lbl:bbox":"20.65738,52.59134,20.69738,52.63134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696401073139: \"5e152a0e-a576-4d0e-a217-b45376b3d71a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":754086
+        "gn:id":754086,
+        "ovtr:id":"5e152a0e-a576-4d0e-a217-b45376b3d71a"
     },
     "wof:country":"PL",
     "wof:geomhash":"ff2d259c09cc7bec93a31d45345ca89f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277008579,
-    "wof:lastmodified":1570016585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakobiel Mala",
     "wof:parent_id":1125291503,
     "wof:placetype":"locality",

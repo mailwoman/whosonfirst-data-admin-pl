@@ -29,6 +29,12 @@
     "lbl:bbox":"22.75328,54.19376,22.79328,54.23376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688968366848: \"19843bfd-485c-4295-8f38-0ad986c82f39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762529
+        "gn:id":762529,
+        "ovtr:id":"19843bfd-485c-4295-8f38-0ad986c82f39"
     },
     "wof:country":"PL",
     "wof:geomhash":"5a4fb29051ceae6b07908c25906ffccb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209747889,
-    "wof:lastmodified":1570022991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pawlowka",
     "wof:parent_id":1477751293,
     "wof:placetype":"locality",

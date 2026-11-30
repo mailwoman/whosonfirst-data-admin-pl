@@ -28,6 +28,12 @@
     "lbl:bbox":"22.39887,49.36725,22.43887,49.40725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762354805891: \"07c75d68-754c-4903-838a-e964383e7c53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":760617
+        "gn:id":760617,
+        "ovtr:id":"07c75d68-754c-4903-838a-e964383e7c53"
     },
     "wof:country":"PL",
     "wof:geomhash":"2999edd10c87357d4ecfc9248fcbdd58",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209240719,
-    "wof:lastmodified":1570020970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rapiska",
     "wof:parent_id":1125326581,
     "wof:placetype":"locality",

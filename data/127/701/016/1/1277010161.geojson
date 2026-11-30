@@ -28,6 +28,12 @@
     "lbl:bbox":"17.87726,52.22393,17.91726,52.26393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674247327495: \"5c8d1e39-d373-4c1a-9be7-c339e89a8538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094951
+        "gn:id":3094951,
+        "ovtr:id":"5c8d1e39-d373-4c1a-9be7-c339e89a8538"
     },
     "wof:country":"PL",
     "wof:geomhash":"5ffa178d06a10b60645cf40cbadc1564",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277010161,
-    "wof:lastmodified":1570016471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kowalewo Solectwo",
     "wof:parent_id":1477752821,
     "wof:placetype":"locality",

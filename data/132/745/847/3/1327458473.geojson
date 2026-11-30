@@ -28,6 +28,12 @@
     "lbl:bbox":"18.39017,51.56304,18.43017,51.60304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914944841045: \"e0dbf37f-5f59-43bf-a312-0f59dba88f4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081744
+        "gn:id":3081744,
+        "ovtr:id":"e0dbf37f-5f59-43bf-a312-0f59dba88f4a"
     },
     "wof:country":"PL",
     "wof:geomhash":"67c6c388d4b38bf37885a13670a07581",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327458473,
-    "wof:lastmodified":1570008339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wlocin",
     "wof:parent_id":1125282433,
     "wof:placetype":"locality",

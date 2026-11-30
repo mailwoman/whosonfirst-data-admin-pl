@@ -28,6 +28,12 @@
     "lbl:bbox":"20.34667,50.59667,20.38667,50.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864105430284: \"a6d2bd1a-01be-4ac1-b9c8-1e91b3b5b5fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764496
+        "gn:id":764496,
+        "ovtr:id":"a6d2bd1a-01be-4ac1-b9c8-1e91b3b5b5fc"
     },
     "wof:country":"PL",
     "wof:geomhash":"f7d6d359ccc8eda857a1bc46f1ae0b7f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327382501,
-    "wof:lastmodified":1570005309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mogily",
     "wof:parent_id":1125370915,
     "wof:placetype":"locality",

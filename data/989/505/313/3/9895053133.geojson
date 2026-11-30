@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12021929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12021929"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8010368838389: \"c107314a-eb94-441d-bf9f-2d0cdaae92c5\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12021929
+        "gn:id":12021929,
+        "ovtr:id":"c107314a-eb94-441d-bf9f-2d0cdaae92c5"
     },
     "wof:country":"PL",
     "wof:geomhash":"9a39f0f7b5137e453b8a22b172653a63",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053133,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badowo K\u0142ody",
     "wof:parent_id":1125371963,
     "wof:placetype":"locality",

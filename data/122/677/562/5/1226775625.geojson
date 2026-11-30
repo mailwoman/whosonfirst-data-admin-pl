@@ -28,6 +28,12 @@
     "lbl:bbox":"19.09673,53.1507,19.13673,53.1907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357878538287: \"befa3a4a-6b5f-4d8a-b2d7-1f4acf3fa374\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091487
+        "gn:id":3091487,
+        "ovtr:id":"befa3a4a-6b5f-4d8a-b2d7-1f4acf3fa374"
     },
     "wof:country":"PL",
     "wof:geomhash":"a1c65fcd9f649f3cccc86facdfe44701",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226775625,
-    "wof:lastmodified":1570052144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mokry Las",
     "wof:parent_id":1477751993,
     "wof:placetype":"locality",

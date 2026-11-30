@@ -28,6 +28,12 @@
     "lbl:bbox":"22.25198,53.52166,22.29198,53.56166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506902293497: \"4c65d769-a5e0-464a-9d89-006fccd9ac90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":758622
+        "gn:id":758622,
+        "ovtr:id":"4c65d769-a5e0-464a-9d89-006fccd9ac90"
     },
     "wof:country":"PL",
     "wof:geomhash":"663cf52ac2bb9f112b8e324e5ddcf921",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310133805,
-    "wof:lastmodified":1570026816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sokoly",
     "wof:parent_id":1125410559,
     "wof:placetype":"locality",

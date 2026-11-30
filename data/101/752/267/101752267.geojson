@@ -15,6 +15,16 @@
     "lbl:longitude":19.411545,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752267 name=Elblrg language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of 'Elbl\u0105g' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752267 name=Elblg language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of 'Elbl\u0105g' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":54.175927,
     "mps:longitude":19.425576,
     "mz:hierarchy_label":1,
@@ -198,14 +208,10 @@
         "\u042d\u043b\u044c\u0431\u043b\u043e\u043d\u0433"
     ],
     "name:pol_x_colloquial":[
-        "Elblag",
-        "Elblrg"
+        "Elblag"
     ],
     "name:pol_x_preferred":[
         "Elbl\u0105g"
-    ],
-    "name:pol_x_variant":[
-        "Elblg"
     ],
     "name:por_x_preferred":[
         "Elbl\u0105g"
@@ -447,7 +453,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elbl\u0105g",
     "wof:parent_id":1125294901,
     "wof:placetype":"locality",

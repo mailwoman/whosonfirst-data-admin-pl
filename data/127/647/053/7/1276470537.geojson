@@ -28,6 +28,12 @@
     "lbl:bbox":"20.41871,53.07496,20.45871,53.11496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166529416679: \"2a303a55-a9e0-494a-8c6e-d4bcf0269bd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":757175,
+        "ovtr:id":"2a303a55-a9e0-494a-8c6e-d4bcf0269bd3",
         "pl-gugik:jpt_kod_je":"141308_2"
     },
     "wof:coterminous":[
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1276470537,
-    "wof:lastmodified":1582357481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szydlowko",
     "wof:parent_id":1125304795,
     "wof:placetype":"locality",

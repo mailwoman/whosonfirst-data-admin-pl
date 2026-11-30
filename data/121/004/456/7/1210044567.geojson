@@ -28,6 +28,12 @@
     "lbl:bbox":"18.63,51.99667,18.67,52.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089495593921: \"f40fb490-366a-402d-a4b5-6b207c6a395c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085539
+        "gn:id":3085539,
+        "ovtr:id":"f40fb490-366a-402d-a4b5-6b207c6a395c"
     },
     "wof:country":"PL",
     "wof:geomhash":"4ca5e9d417c499aece30fb8a75fa1040",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1210044567,
-    "wof:lastmodified":1570023663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slomow Gorne",
     "wof:parent_id":1125311273,
     "wof:placetype":"locality",

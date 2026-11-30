@@ -28,6 +28,12 @@
     "lbl:bbox":"21.94286,50.82324,21.98286,50.86324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620779970869: \"5aae3c1d-72a8-4ec7-950f-b205d6faf69a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766801
+        "gn:id":766801,
+        "ovtr:id":"5aae3c1d-72a8-4ec7-950f-b205d6faf69a"
     },
     "wof:country":"PL",
     "wof:geomhash":"2cf9b1c147778f2dac5be3cbbebe79f0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293617041,
-    "wof:lastmodified":1570014823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lany",
     "wof:parent_id":1125305633,
     "wof:placetype":"locality",

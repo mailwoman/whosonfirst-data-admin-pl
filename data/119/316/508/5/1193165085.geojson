@@ -28,6 +28,12 @@
     "lbl:bbox":"18.4628,51.42552,18.5028,51.46552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704574595634: \"40533870-9976-4db2-88fa-c54ff02f29de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085099
+        "gn:id":3085099,
+        "ovtr:id":"40533870-9976-4db2-88fa-c54ff02f29de"
     },
     "wof:country":"PL",
     "wof:geomhash":"08eb49bc0130c8b11b8cf35f31334f17",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193165085,
-    "wof:lastmodified":1570024405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sowizdrzaly",
     "wof:parent_id":1125279771,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.1228,52.00056,18.1628,52.04056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360531020542: \"ae727b82-b5c6-4ccb-9d26-104f251c534b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3103624
+        "gn:id":3103624,
+        "ovtr:id":"ae727b82-b5c6-4ccb-9d26-104f251c534b"
     },
     "wof:country":"PL",
     "wof:geomhash":"d09d6bc4c0fb85a85179f6de06a2c2fa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260211711,
-    "wof:lastmodified":1570026007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biala Bagno",
     "wof:parent_id":1125359323,
     "wof:placetype":"locality",

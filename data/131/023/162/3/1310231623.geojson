@@ -28,6 +28,12 @@
     "lbl:bbox":"16.33897,50.8866,16.37897,50.9266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338118819993: \"5b855fa4-45d1-4a87-b714-cf5b9cb003d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3098359
+        "gn:id":3098359,
+        "ovtr:id":"5b855fa4-45d1-4a87-b714-cf5b9cb003d0"
     },
     "wof:country":"PL",
     "wof:geomhash":"9dc4fc97af987e33598eefbd214ecfe2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310231623,
-    "wof:lastmodified":1570026302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grocholow",
     "wof:parent_id":1125311993,
     "wof:placetype":"locality",

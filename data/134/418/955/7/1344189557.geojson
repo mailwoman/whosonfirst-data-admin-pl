@@ -28,6 +28,12 @@
     "lbl:bbox":"22.54383,50.21192,22.58383,50.25192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418714376167: \"60b4a1f1-d6c5-489e-b453-99044bc46556\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774604
+        "gn:id":774604,
+        "ovtr:id":"60b4a1f1-d6c5-489e-b453-99044bc46556"
     },
     "wof:country":"PL",
     "wof:geomhash":"3dd0e7173c27c297eca966f42fdb282a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344189557,
-    "wof:lastmodified":1570011392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalupki",
     "wof:parent_id":1477752547,
     "wof:placetype":"locality",

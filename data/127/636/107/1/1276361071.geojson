@@ -28,6 +28,12 @@
     "lbl:bbox":"20.64075,51.66011,20.68075,51.70011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649982535223: \"26b3a183-26e7-48e5-b844-1cfb9c7cc73a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":755988
+        "gn:id":755988,
+        "ovtr:id":"26b3a183-26e7-48e5-b844-1cfb9c7cc73a"
     },
     "wof:country":"PL",
     "wof:geomhash":"dc6d9e7f45e6635a1c37f49ca9cd25bd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276361071,
-    "wof:lastmodified":1570019353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wezawiec",
     "wof:parent_id":1125307877,
     "wof:placetype":"locality",

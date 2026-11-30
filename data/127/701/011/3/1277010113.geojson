@@ -28,6 +28,12 @@
     "lbl:bbox":"17.94355,52.06638,17.98355,52.10638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641117401328: \"ab700193-eba2-44a5-9477-a13283422618\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101116
+        "gn:id":3101116,
+        "ovtr:id":"ab700193-eba2-44a5-9477-a13283422618"
     },
     "wof:country":"PL",
     "wof:geomhash":"511a97694575ca8dc561891b9fc85f8b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277010113,
-    "wof:lastmodified":1570016469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Czarny Brod",
     "wof:parent_id":1477751783,
     "wof:placetype":"locality",

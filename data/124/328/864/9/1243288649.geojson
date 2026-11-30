@@ -28,6 +28,12 @@
     "lbl:bbox":"23.40002,51.40676,23.44002,51.44676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487684549618: \"a9fb1ae5-bded-4502-849b-eb9d4eacf83a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":772147
+        "gn:id":772147,
+        "ovtr:id":"a9fb1ae5-bded-4502-849b-eb9d4eacf83a"
     },
     "wof:country":"PL",
     "wof:geomhash":"36e36b9b62dfb12f5a8ee4e3e16a722b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243288649,
-    "wof:lastmodified":1570045151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glinianki",
     "wof:parent_id":1477752933,
     "wof:placetype":"locality",

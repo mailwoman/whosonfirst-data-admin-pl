@@ -28,6 +28,12 @@
     "lbl:bbox":"21.34116,51.87161,21.38116,51.91161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273528271373: \"032cffce-965c-42bf-84ff-a8160ec5dd8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762827
+        "gn:id":762827,
+        "ovtr:id":"032cffce-965c-42bf-84ff-a8160ec5dd8e"
     },
     "wof:country":"PL",
     "wof:geomhash":"bc0e14082329a6b526a269026d4517f1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293126713,
-    "wof:lastmodified":1570013900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostry Bor",
     "wof:parent_id":1125312807,
     "wof:placetype":"locality",

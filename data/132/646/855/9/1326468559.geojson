@@ -28,6 +28,12 @@
     "lbl:bbox":"20.35131,51.00957,20.39131,51.04957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409600518525: \"0bd4a1dc-1f69-4763-aa6e-82a4df714c2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768620
+        "gn:id":768620,
+        "ovtr:id":"0bd4a1dc-1f69-4763-aa6e-82a4df714c2d"
     },
     "wof:country":"PL",
     "wof:geomhash":"34d1bcfcb7d75cd66ccc46627044f63b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326468559,
-    "wof:lastmodified":1570007445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klucko-Kolonia",
     "wof:parent_id":1477752047,
     "wof:placetype":"locality",

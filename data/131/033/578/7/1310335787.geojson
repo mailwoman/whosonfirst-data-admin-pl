@@ -28,6 +28,12 @@
     "lbl:bbox":"18.17048,54.37162,18.21048,54.41162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684572427868: \"dc83d31b-c3dc-4d0b-bec2-67bdd047c75c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092204
+        "gn:id":3092204,
+        "ovtr:id":"dc83d31b-c3dc-4d0b-bec2-67bdd047c75c"
     },
     "wof:country":"PL",
     "wof:geomhash":"b761e5d986fea91b378d20d96ff0a9b2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310335787,
-    "wof:lastmodified":1570028697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maslowo",
     "wof:parent_id":1125376379,
     "wof:placetype":"locality",

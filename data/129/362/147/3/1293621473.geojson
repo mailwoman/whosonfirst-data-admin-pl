@@ -28,6 +28,12 @@
     "lbl:bbox":"21.18868,50.26451,21.22868,50.30451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682516667811: \"c1df52f7-0c49-479c-af90-d762736339b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":756224
+        "gn:id":756224,
+        "ovtr:id":"c1df52f7-0c49-479c-af90-d762736339b5"
     },
     "wof:country":"PL",
     "wof:geomhash":"2a8cf39d68e87a5131d007618c8607dc",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1293621473,
-    "wof:lastmodified":1570012840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wal",
     "wof:parent_id":1477751203,
     "wof:placetype":"locality",

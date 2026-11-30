@@ -28,6 +28,12 @@
     "lbl:bbox":"17.24415,52.17315,17.28415,52.21315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070147072267: \"ba34ad82-798d-4a12-9604-9ce6b4b23713\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101482
+        "gn:id":3101482,
+        "ovtr:id":"ba34ad82-798d-4a12-9604-9ce6b4b23713"
     },
     "wof:country":"PL",
     "wof:geomhash":"96701e4e26cac01e3e3270846d24b837",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326856767,
-    "wof:lastmodified":1570007192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chwalkowo",
     "wof:parent_id":1125404913,
     "wof:placetype":"locality",

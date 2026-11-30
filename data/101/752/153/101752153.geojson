@@ -15,6 +15,13 @@
     "lbl:longitude":19.131721,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3103719: \"B\u0119dzin\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3103719"
+        }
+    ],
     "mps:latitude":50.322985,
     "mps:longitude":19.12031,
     "mz:hierarchy_label":1,
@@ -216,7 +223,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102194,
+        "gn:id":3103719,
         "gp:id":485799,
         "pl-gugik:jpt_kod_je":"240101_1",
         "qs_pg:id":145607,
@@ -248,7 +255,7 @@
         }
     ],
     "wof:id":101752153,
-    "wof:lastmodified":1690854492,
+    "wof:lastmodified":1796066469,
     "wof:name":"B\u0119dzin",
     "wof:parent_id":1125328009,
     "wof:placetype":"locality",

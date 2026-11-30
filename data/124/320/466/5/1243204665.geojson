@@ -28,6 +28,12 @@
     "lbl:bbox":"18.97033,51.53276,19.01033,51.57276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136730517330: \"a8928526-4502-4d58-a547-64f10a81f7b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081247
+        "gn:id":3081247,
+        "ovtr:id":"a8928526-4502-4d58-a547-64f10a81f7b8"
     },
     "wof:country":"PL",
     "wof:geomhash":"5e3e3340ac2fdaef0540b36bff59a556",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243204665,
-    "wof:lastmodified":1570044752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wygielzow",
     "wof:parent_id":1125363517,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"17.85033,51.29783,17.89033,51.33783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926592451312: \"57189ac6-cfac-4359-a197-2e9be7a8da00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3082741
+        "gn:id":3082741,
+        "ovtr:id":"57189ac6-cfac-4359-a197-2e9be7a8da00"
     },
     "wof:country":"PL",
     "wof:geomhash":"65f586a56cd581bcbbca249a57eb4d49",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293713745,
-    "wof:lastmodified":1570014242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Utrata",
     "wof:parent_id":1125302257,
     "wof:placetype":"locality",

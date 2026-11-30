@@ -28,6 +28,12 @@
     "lbl:bbox":"20.54526,50.96902,20.58526,51.00902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674788657638: \"b6d46243-186b-4ee1-aeda-9dbad12cb2ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774063
+        "gn:id":774063,
+        "ovtr:id":"b6d46243-186b-4ee1-aeda-9dbad12cb2ef"
     },
     "wof:country":"PL",
     "wof:geomhash":"332c1fbb28ebf8f468135f499beec719",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209356961,
-    "wof:lastmodified":1570021665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cminsk Swiatelek",
     "wof:parent_id":1125294815,
     "wof:placetype":"locality",

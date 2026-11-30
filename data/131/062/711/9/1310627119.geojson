@@ -28,6 +28,12 @@
     "lbl:bbox":"21.9105,53.1751,21.9505,53.2151",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851349226308: \"ff495019-8dc6-4122-8363-4df5ae90b165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771262
+        "gn:id":771262,
+        "ovtr:id":"ff495019-8dc6-4122-8363-4df5ae90b165"
     },
     "wof:country":"PL",
     "wof:geomhash":"15b73d0a3b290e1ca469e17fd8c07a5d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310627119,
-    "wof:lastmodified":1570027076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grzymaly Nowogrodzkie",
     "wof:parent_id":1125391595,
     "wof:placetype":"locality",

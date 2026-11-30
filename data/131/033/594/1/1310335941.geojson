@@ -28,6 +28,12 @@
     "lbl:bbox":"18.74879,53.23965,18.78879,53.27965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277500052162: \"f6160363-d282-4cfc-92be-a53ec50f493f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089993
+        "gn:id":3089993,
+        "ovtr:id":"f6160363-d282-4cfc-92be-a53ec50f493f"
     },
     "wof:country":"PL",
     "wof:geomhash":"3078f3614da1c59cec77ef637806cc52",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310335941,
-    "wof:lastmodified":1570028511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orlowo",
     "wof:parent_id":1125300455,
     "wof:placetype":"locality",

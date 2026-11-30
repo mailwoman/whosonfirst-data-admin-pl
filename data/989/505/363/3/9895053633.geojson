@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13405747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13405747"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8260367660298: \"b8f10571-4e60-4639-9cd0-d634894a75d3\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13405747
+        "gn:id":13405747,
+        "ovtr:id":"b8f10571-4e60-4639-9cd0-d634894a75d3"
     },
     "wof:country":"PL",
     "wof:geomhash":"a2552f3426ccc546b830dab593047329",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053633,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wa\u0142brzych-Konrad\u00f3w",
     "wof:parent_id":1125280545,
     "wof:placetype":"locality",

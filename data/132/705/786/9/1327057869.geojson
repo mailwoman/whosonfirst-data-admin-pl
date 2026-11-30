@@ -28,6 +28,12 @@
     "lbl:bbox":"18.39434,52.26324,18.43434,52.30324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917032920440: \"bb5319dd-cce5-4dfd-8440-b2c584e83daa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,7 +75,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093762
+        "gn:id":3093762,
+        "ovtr:id":"bb5319dd-cce5-4dfd-8440-b2c584e83daa"
     },
     "wof:country":"PL",
     "wof:geomhash":"473d1b9cd006912215b31a3f1e33b2e1",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1327057869,
-    "wof:lastmodified":1570006921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lazy",
     "wof:parent_id":1125285119,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"19.45648,53.10888,19.49648,53.14888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816155493435: \"aaf98182-922f-4d2b-99c8-fedf12b6b937\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3096018
+        "gn:id":3096018,
+        "ovtr:id":"aaf98182-922f-4d2b-99c8-fedf12b6b937"
     },
     "wof:country":"PL",
     "wof:geomhash":"4290a8aabbca277c552cf979e9cc5e20",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260216471,
-    "wof:lastmodified":1570025874,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klosno",
     "wof:parent_id":1125381685,
     "wof:placetype":"locality",

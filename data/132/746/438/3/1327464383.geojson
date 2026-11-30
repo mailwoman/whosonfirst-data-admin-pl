@@ -28,6 +28,12 @@
     "lbl:bbox":"22.18687,50.5446,22.22687,50.5846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811433244562: \"6f7c247c-595f-40e4-b709-085f32f3c6ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":758916
+        "gn:id":758916,
+        "ovtr:id":"6f7c247c-595f-40e4-b709-085f32f3c6ca"
     },
     "wof:country":"PL",
     "wof:geomhash":"5df349cf339a0ea7e09435668a44e9c3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327464383,
-    "wof:lastmodified":1570006666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slomiane",
     "wof:parent_id":1125385765,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.98,50.43,22.02,50.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697223993276: \"766f6a21-d545-4721-9fab-c5e402f98e01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768775
+        "gn:id":768775,
+        "ovtr:id":"766f6a21-d545-4721-9fab-c5e402f98e01"
     },
     "wof:country":"PL",
     "wof:geomhash":"b5a0f216266025454fc13e44f06d67ee",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293816089,
-    "wof:lastmodified":1570016178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolodzieje",
     "wof:parent_id":1125304759,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.45451,52.07008,18.49451,52.11008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602856648473: \"4cafe6ac-4e94-47f7-8395-83f828defe99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102983
+        "gn:id":3102983,
+        "ovtr:id":"4cafe6ac-4e94-47f7-8395-83f828defe99"
     },
     "wof:country":"PL",
     "wof:geomhash":"238f8d96367dc6bbd57245c2d33bec49",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343890579,
-    "wof:lastmodified":1570011886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boleslawow",
     "wof:parent_id":1125375585,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"23.45216,50.27103,23.49216,50.31103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862242362242: \"d6a128d7-7067-4a4c-b522-a1efa3ecff5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":764288,
+        "ovtr:id":"d6a128d7-7067-4a4c-b522-a1efa3ecff5f",
         "wk:page":"Mrzyg%C5%82ody_Lubyckie%2C_Podkarpackie_Voivodeship"
     },
     "wof:country":"PL",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226274891,
-    "wof:lastmodified":1570049027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mrzyglody",
     "wof:parent_id":1125332683,
     "wof:placetype":"locality",

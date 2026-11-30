@@ -28,6 +28,12 @@
     "lbl:bbox":"19.93758,52.94539,19.97758,52.98539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613408910202: \"2570a3a1-9b05-4b8c-bfcb-122e08ad1c24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3095949
+        "gn:id":3095949,
+        "ovtr:id":"2570a3a1-9b05-4b8c-bfcb-122e08ad1c24"
     },
     "wof:country":"PL",
     "wof:geomhash":"be0c932895b32d80b94c15060864f5b0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259810183,
-    "wof:lastmodified":1570048134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kobylalaka",
     "wof:parent_id":1477752635,
     "wof:placetype":"locality",

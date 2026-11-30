@@ -28,6 +28,12 @@
     "lbl:bbox":"18.38,53.09667,18.42,53.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095289844372: \"dfe3d50f-eb61-4e23-91d6-b66d3837ab91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093752
+        "gn:id":3093752,
+        "ovtr:id":"dfe3d50f-eb61-4e23-91d6-b66d3837ab91"
     },
     "wof:country":"PL",
     "wof:geomhash":"e706d922d40974a97e0f3a392c9d0fb4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277107469,
-    "wof:lastmodified":1570019650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lazynek",
     "wof:parent_id":1125324755,
     "wof:placetype":"locality",

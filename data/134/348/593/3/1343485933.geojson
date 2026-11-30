@@ -28,6 +28,12 @@
     "lbl:bbox":"17.09667,52.63,17.13667,52.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426576366968: \"34bbb12f-328d-4960-aa9c-f40b784afa43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081719
+        "gn:id":3081719,
+        "ovtr:id":"34bbb12f-328d-4960-aa9c-f40b784afa43"
     },
     "wof:country":"PL",
     "wof:geomhash":"d7597484652b95735b85ad239658e002",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343485933,
-    "wof:lastmodified":1570010006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wlokna",
     "wof:parent_id":1125372171,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"21.88811,53.10123,21.92811,53.14123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785454328566: \"6bfe4865-2a00-4281-9fb1-5b657b87e7cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764597
+        "gn:id":764597,
+        "ovtr:id":"6bfe4865-2a00-4281-9fb1-5b657b87e7cc"
     },
     "wof:country":"PL",
     "wof:geomhash":"0de9b5ab1897ba089f4410882087c8b7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226075889,
-    "wof:lastmodified":1570052811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mlynik",
     "wof:parent_id":1477751671,
     "wof:placetype":"locality",

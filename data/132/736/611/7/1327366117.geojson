@@ -28,6 +28,12 @@
     "lbl:bbox":"17.66267,50.58732,17.70267,50.62732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872328722323: \"d8e4d8cc-f36b-413d-8af9-39122506ab1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3085830
+        "gn:id":3085830,
+        "ovtr:id":"d8e4d8cc-f36b-413d-8af9-39122506ab1f"
     },
     "wof:country":"PL",
     "wof:geomhash":"3702cfe6e54ae0e8274c16611b422ccc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327366117,
-    "wof:lastmodified":1570005089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skaroiszowice",
     "wof:parent_id":1125290593,
     "wof:placetype":"locality",

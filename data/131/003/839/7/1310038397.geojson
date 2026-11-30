@@ -29,6 +29,12 @@
     "lbl:bbox":"20.99667,52.91333,21.03667,52.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370863097155: \"3e147d04-a187-4cf1-bd46-46ee84b87b79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757282
+        "gn:id":757282,
+        "ovtr:id":"3e147d04-a187-4cf1-bd46-46ee84b87b79"
     },
     "wof:country":"PL",
     "wof:geomhash":"16716f71230b4612417a082ddd9039e9",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310038397,
-    "wof:lastmodified":1570028343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szlasy Lozino",
     "wof:parent_id":1125288889,
     "wof:placetype":"locality",

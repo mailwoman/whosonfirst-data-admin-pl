@@ -28,6 +28,12 @@
     "lbl:bbox":"19.5029,52.17075,19.5429,52.21075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492640439615: \"6746e9a9-1ff7-4a31-a48c-7b264ef326bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083704
+        "gn:id":3083704,
+        "ovtr:id":"6746e9a9-1ff7-4a31-a48c-7b264ef326bf"
     },
     "wof:country":"PL",
     "wof:geomhash":"7a3172902097acc059a6acbc7bc5c84c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360217035,
-    "wof:lastmodified":1570030321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szewce Walentyne",
     "wof:parent_id":1125350363,
     "wof:placetype":"locality",

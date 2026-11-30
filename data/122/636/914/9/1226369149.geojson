@@ -28,6 +28,12 @@
     "lbl:bbox":"19.03461,52.05859,19.07461,52.09859",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8576450301665: \"2cd2991d-aac3-4412-8a74-ffd7adce0eec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093674
+        "gn:id":3093674,
+        "ovtr:id":"2cd2991d-aac3-4412-8a74-ffd7adce0eec"
     },
     "wof:country":"PL",
     "wof:geomhash":"f0be990eb853469f408678a39464ef4d",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1226369149,
-    "wof:lastmodified":1570053148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leka",
     "wof:parent_id":1477752505,
     "wof:placetype":"locality",

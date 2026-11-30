@@ -28,6 +28,12 @@
     "lbl:bbox":"19.09044,51.97535,19.13044,52.01535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572539036410: \"ba5b09d1-e3ec-4e17-87dd-c7e97c65043f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088282
+        "gn:id":3088282,
+        "ovtr:id":"ba5b09d1-e3ec-4e17-87dd-c7e97c65043f"
     },
     "wof:country":"PL",
     "wof:geomhash":"4ffe68f83dd3d5c551f78e6f9a8926b5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343485937,
-    "wof:lastmodified":1570010003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poradzice",
     "wof:parent_id":1125306325,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.06774,50.30957,21.10774,50.34957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079177170246: \"aec20c99-9abb-42dc-86bf-5cb58b879fce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7534572
+        "gn:id":7534572,
+        "ovtr:id":"aec20c99-9abb-42dc-86bf-5cb58b879fce"
     },
     "wof:country":"PL",
     "wof:geomhash":"915549dc5af27a71d5c70e443f5dd1a0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242705683,
-    "wof:lastmodified":1570043183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leka Zabiecka",
     "wof:parent_id":1125375641,
     "wof:placetype":"locality",

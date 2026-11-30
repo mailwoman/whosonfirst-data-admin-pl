@@ -28,6 +28,12 @@
     "lbl:bbox":"19.56362,49.82488,19.60362,49.86488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358193931161: \"3f679220-3846-49bd-adfe-9ed029fb1708\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093663
+        "gn:id":3093663,
+        "ovtr:id":"3f679220-3846-49bd-adfe-9ed029fb1708"
     },
     "wof:country":"PL",
     "wof:geomhash":"9fb2ed21f0c739bfbc7081835059668b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226474951,
-    "wof:lastmodified":1570051558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lekawica",
     "wof:parent_id":1477751709,
     "wof:placetype":"locality",

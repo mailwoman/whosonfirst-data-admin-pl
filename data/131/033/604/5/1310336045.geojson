@@ -28,6 +28,12 @@
     "lbl:bbox":"19.36321,52.6424,19.40321,52.6824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310145957161: \"504088f9-fba7-40f6-912d-b954a0e196dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093626
+        "gn:id":3093626,
+        "ovtr:id":"504088f9-fba7-40f6-912d-b954a0e196dd"
     },
     "wof:country":"PL",
     "wof:geomhash":"bf663ad0092c3072f6172de630d50f65",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310336045,
-    "wof:lastmodified":1570028544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lenie Male",
     "wof:parent_id":1125292465,
     "wof:placetype":"locality",

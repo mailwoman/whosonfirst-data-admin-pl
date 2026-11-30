@@ -28,6 +28,12 @@
     "lbl:bbox":"21.33,51.33,21.37,51.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720942675248: \"943c83ed-b9c3-4009-bad6-4c1d5285c7e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":768622
+        "gn:id":768622,
+        "ovtr:id":"943c83ed-b9c3-4009-bad6-4c1d5285c7e0"
     },
     "wof:country":"PL",
     "wof:geomhash":"6869c5e4ad97d32dd3f8b885f71c7f16",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343588993,
-    "wof:lastmodified":1570011265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonia Klonowek",
     "wof:parent_id":1125319953,
     "wof:placetype":"locality",

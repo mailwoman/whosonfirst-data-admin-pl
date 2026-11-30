@@ -28,6 +28,12 @@
     "lbl:bbox":"15.15398,52.89171,15.19398,52.93171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630332648800: \"38c39eff-96f3-4e21-8e99-761d4f058ea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3084568
+        "gn:id":3084568,
+        "ovtr:id":"38c39eff-96f3-4e21-8e99-761d4f058ea2"
     },
     "wof:country":"PL",
     "wof:geomhash":"af4d28bca5d198fa15b479c83c7be545",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344183853,
-    "wof:lastmodified":1570011455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stowicze",
     "wof:parent_id":1477751563,
     "wof:placetype":"locality",

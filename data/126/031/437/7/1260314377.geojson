@@ -28,6 +28,12 @@
     "lbl:bbox":"20.89105,50.262,20.93105,50.302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928449937532: \"60d324ba-9598-451e-b686-0d0e237409fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":773904
+        "gn:id":773904,
+        "ovtr:id":"60d324ba-9598-451e-b686-0d0e237409fe"
     },
     "wof:country":"PL",
     "wof:geomhash":"7509f4e5ef42ef2c6333769cadd8a9a5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260314377,
-    "wof:lastmodified":1570024995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Czarne Blonie",
     "wof:parent_id":1477752753,
     "wof:placetype":"locality",

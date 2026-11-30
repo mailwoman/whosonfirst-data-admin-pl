@@ -28,6 +28,12 @@
     "lbl:bbox":"22.25366,52.99156,22.29366,53.03156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632252899990: \"f8adcef0-e6ce-4a19-b1e5-7e6d6b7f0322\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":772360
+        "gn:id":772360,
+        "ovtr:id":"f8adcef0-e6ce-4a19-b1e5-7e6d6b7f0322"
     },
     "wof:country":"PL",
     "wof:geomhash":"cf98b4f8ac28a5afc17e9c86e0f66054",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1210042999,
-    "wof:lastmodified":1570023702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gardlino",
     "wof:parent_id":1477751411,
     "wof:placetype":"locality",

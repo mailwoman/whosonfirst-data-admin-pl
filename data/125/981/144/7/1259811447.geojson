@@ -28,6 +28,12 @@
     "lbl:bbox":"21.02231,53.02589,21.06231,53.06589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357576658328: \"6c177f7f-a411-4b76-92b2-229fef4c16de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775800
+        "gn:id":775800,
+        "ovtr:id":"6c177f7f-a411-4b76-92b2-229fef4c16de"
     },
     "wof:country":"PL",
     "wof:geomhash":"1c4c8e5c926411c5946804955dabeeb4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259811447,
-    "wof:lastmodified":1570048015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bobin Grzybki",
     "wof:parent_id":1125288889,
     "wof:placetype":"locality",

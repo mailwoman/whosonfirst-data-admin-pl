@@ -28,6 +28,12 @@
     "lbl:bbox":"23.031,53.48251,23.071,53.52251",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033363297831: \"12dd1d9c-02e6-4219-b604-e35a85ad917a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775051
+        "gn:id":775051,
+        "ovtr:id":"12dd1d9c-02e6-4219-b604-e35a85ad917a"
     },
     "wof:country":"PL",
     "wof:geomhash":"3fe61b8f604e7470757e447e4e5ce6ed",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1276153405,
-    "wof:lastmodified":1570018294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brzozowo",
     "wof:parent_id":1125385667,
     "wof:placetype":"locality",

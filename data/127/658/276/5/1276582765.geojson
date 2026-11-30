@@ -28,6 +28,12 @@
     "lbl:bbox":"18.68479,51.98206,18.72479,52.02206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963155020497: \"187ed911-bfe7-408f-9e49-bf96da952c22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083072
+        "gn:id":3083072,
+        "ovtr:id":"187ed911-bfe7-408f-9e49-bf96da952c22"
     },
     "wof:country":"PL",
     "wof:geomhash":"086ba524977342c033c9e68ac2022605",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276582765,
-    "wof:lastmodified":1570017065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trzemsze",
     "wof:parent_id":1125311273,
     "wof:placetype":"locality",

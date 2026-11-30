@@ -28,6 +28,12 @@
     "lbl:bbox":"22.60245,52.56843,22.64245,52.60843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958427998756: \"f18672a1-5d90-45b5-89c5-e2edaa7ea645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764542
+        "gn:id":764542,
+        "ovtr:id":"f18672a1-5d90-45b5-89c5-e2edaa7ea645"
     },
     "wof:country":"PL",
     "wof:geomhash":"db3ca74aff287fc7163049479311438d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343794449,
-    "wof:lastmodified":1570009934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moczydly Stare",
     "wof:parent_id":1125366847,
     "wof:placetype":"locality",

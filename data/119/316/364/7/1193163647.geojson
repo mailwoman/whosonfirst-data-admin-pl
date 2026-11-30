@@ -28,6 +28,12 @@
     "lbl:bbox":"21.19667,49.88,21.23667,49.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865190860862: \"3ad7713d-a10b-4af2-977b-6bc38d16724b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762341
+        "gn:id":762341,
+        "ovtr:id":"3ad7713d-a10b-4af2-977b-6bc38d16724b"
     },
     "wof:country":"PL",
     "wof:geomhash":"7117f5b4cb97309da1b200b275afb690",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193163647,
-    "wof:lastmodified":1570024289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pieglow",
     "wof:parent_id":1125339371,
     "wof:placetype":"locality",

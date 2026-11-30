@@ -28,6 +28,12 @@
     "lbl:bbox":"21.24381,49.472,21.28381,49.512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499599849831: \"c623efb8-071f-4e06-a486-4012e36cdd19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -98,7 +104,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765785
+        "gn:id":765785,
+        "ovtr:id":"c623efb8-071f-4e06-a486-4012e36cdd19"
     },
     "wof:country":"PL",
     "wof:geomhash":"7786d352c7e218cb8451eda97167e3cf",
@@ -113,7 +120,7 @@
         }
     ],
     "wof:id":1243586419,
-    "wof:lastmodified":1570042955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lug",
     "wof:parent_id":1125370439,
     "wof:placetype":"locality",

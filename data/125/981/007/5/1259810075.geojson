@@ -28,6 +28,12 @@
     "lbl:bbox":"19.53,49.83,19.57,49.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906868488949: \"e7c5fca1-0b1f-49f4-bf58-25b51acbb549\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3098979
+        "gn:id":3098979,
+        "ovtr:id":"e7c5fca1-0b1f-49f4-bf58-25b51acbb549"
     },
     "wof:country":"PL",
     "wof:geomhash":"97083a71b2d38b7932f884f65c40df76",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259810075,
-    "wof:lastmodified":1570047958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golebiowka",
     "wof:parent_id":1125341997,
     "wof:placetype":"locality",

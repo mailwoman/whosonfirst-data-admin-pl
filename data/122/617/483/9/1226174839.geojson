@@ -28,6 +28,12 @@
     "lbl:bbox":"20.09429,51.87979,20.13429,51.91979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972584577788: \"77869a1a-2e89-470f-8be4-dcb62b893575\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":760272
+        "gn:id":760272,
+        "ovtr:id":"77869a1a-2e89-470f-8be4-dcb62b893575"
     },
     "wof:country":"PL",
     "wof:geomhash":"3ef90dbfb3b30fa53fb34f29ff8eba2a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226174839,
-    "wof:lastmodified":1570048344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rowiska Nowa",
     "wof:parent_id":1477752377,
     "wof:placetype":"locality",

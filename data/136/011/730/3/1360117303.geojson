@@ -28,6 +28,12 @@
     "lbl:bbox":"19.38327,53.19362,19.42327,53.23362",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922407150011: \"19fa1b74-9622-4b3e-b7d5-92878a56cb07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091580
+        "gn:id":3091580,
+        "ovtr:id":"19fa1b74-9622-4b3e-b7d5-92878a56cb07"
     },
     "wof:country":"PL",
     "wof:geomhash":"4289e7956a1c59b6c123535f30969db1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360117303,
-    "wof:lastmodified":1570029508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moczadla",
     "wof:parent_id":1125374153,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"22.37833,49.62553,22.41833,49.66553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251279671824: \"8a4b7afa-ebc2-4d59-96f9-cc6160c6c9f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":760289
+        "gn:id":760289,
+        "ovtr:id":"8a4b7afa-ebc2-4d59-96f9-cc6160c6c9f9"
     },
     "wof:country":"PL",
     "wof:geomhash":"116398d7548e28d542dfd9315f2c5ed0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209347031,
-    "wof:lastmodified":1570022562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rosuszka",
     "wof:parent_id":1125295235,
     "wof:placetype":"locality",

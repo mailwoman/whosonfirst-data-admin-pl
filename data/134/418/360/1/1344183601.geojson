@@ -28,6 +28,12 @@
     "lbl:bbox":"19.90673,52.566,19.94673,52.606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550623942993: \"ac8aefa1-9a4a-4a8a-b83b-fb50b49c68b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3081394
+        "gn:id":3081394,
+        "ovtr:id":"ac8aefa1-9a4a-4a8a-b83b-fb50b49c68b3"
     },
     "wof:country":"PL",
     "wof:geomhash":"05174f823aa10341009bbd7cfe04b958",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344183601,
-    "wof:lastmodified":1570011598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wozniki Debiny",
     "wof:parent_id":1125363431,
     "wof:placetype":"locality",

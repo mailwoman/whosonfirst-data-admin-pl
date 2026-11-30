@@ -28,6 +28,12 @@
     "lbl:bbox":"22.21114,51.29915,22.25114,51.33915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910627426808: \"b92d453c-8e36-44bc-9037-01df0a6ffca0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765372
+        "gn:id":765372,
+        "ovtr:id":"b92d453c-8e36-44bc-9037-01df0a6ffca0"
     },
     "wof:country":"PL",
     "wof:geomhash":"929d82a5b9930e08faa06f15a57a4c1c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193048761,
-    "wof:lastmodified":1570024061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Male Piotrowice",
     "wof:parent_id":1125400649,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13308197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13308197"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8281061217767: \"b400f959-547f-4bd9-b448-2ce199b44e45\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13308197
+        "gn:id":13308197,
+        "ovtr:id":"b400f959-547f-4bd9-b448-2ce199b44e45"
     },
     "wof:country":"PL",
     "wof:geomhash":"0af84aeefe0ab8dcb0f7d04b0499035f",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053492,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lezyce",
     "wof:parent_id":1477751569,
     "wof:placetype":"locality",

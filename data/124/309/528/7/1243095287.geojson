@@ -28,6 +28,12 @@
     "lbl:bbox":"18.60931,52.52121,18.64931,52.56121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905132051297: \"0c7201dd-0098-4295-8145-d98a1bcfe0ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102188
+        "gn:id":3102188,
+        "ovtr:id":"0c7201dd-0098-4295-8145-d98a1bcfe0ef"
     },
     "wof:country":"PL",
     "wof:geomhash":"53d4e834915df3d5b47eceb104afd1f3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243095287,
-    "wof:lastmodified":1570040552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budzislaw",
     "wof:parent_id":1125289121,
     "wof:placetype":"locality",

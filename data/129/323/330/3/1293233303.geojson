@@ -28,6 +28,12 @@
     "lbl:bbox":"20.96001,52.5546,21.00001,52.5946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492724813424: \"fce2dd4b-4594-479d-a284-9e1f6ca8cd23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765969
+        "gn:id":765969,
+        "ovtr:id":"fce2dd4b-4594-479d-a284-9e1f6ca8cd23"
     },
     "wof:country":"PL",
     "wof:geomhash":"419cbba7f20b2971558843e869bf4299",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293233303,
-    "wof:lastmodified":1570013636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Losiewo",
     "wof:parent_id":1125294941,
     "wof:placetype":"locality",

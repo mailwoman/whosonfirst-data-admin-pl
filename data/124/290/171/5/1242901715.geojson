@@ -28,6 +28,12 @@
     "lbl:bbox":"18.83762,51.32902,18.87762,51.36902",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966187989407: \"3d28fc3f-20d2-49f8-a337-17fee562bf3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3099168
+        "gn:id":3099168,
+        "ovtr:id":"3d28fc3f-20d2-49f8-a337-17fee562bf3e"
     },
     "wof:country":"PL",
     "wof:geomhash":"83d22eb0b6c9f0ebad5c03d71d9e9e44",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242901715,
-    "wof:lastmodified":1570044160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gluchow",
     "wof:parent_id":1477752811,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.53466,52.86519,21.57466,52.90519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464823658550: \"f2fda307-f604-426b-9d6c-970b87415c6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771405
+        "gn:id":771405,
+        "ovtr:id":"f2fda307-f604-426b-9d6c-970b87415c6f"
     },
     "wof:country":"PL",
     "wof:geomhash":"be32f0ee8517eccac50ac9a056b0d0be",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260216347,
-    "wof:lastmodified":1570025719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grodzisk Maly",
     "wof:parent_id":1125400187,
     "wof:placetype":"locality",

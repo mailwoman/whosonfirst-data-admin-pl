@@ -28,6 +28,12 @@
     "lbl:bbox":"19.31333,50.06333,19.35333,50.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552255771305: \"f7665836-a9d2-494a-a095-6fa05e2c93d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091572
+        "gn:id":3091572,
+        "ovtr:id":"f7665836-a9d2-494a-a095-6fa05e2c93d2"
     },
     "wof:country":"PL",
     "wof:geomhash":"ce9cd9b80ab0d789e1f1e0040e70e04f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360313413,
-    "wof:lastmodified":1570028881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moczydlo",
     "wof:parent_id":1125362645,
     "wof:placetype":"locality",

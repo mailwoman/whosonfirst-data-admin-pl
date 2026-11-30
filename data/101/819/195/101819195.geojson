@@ -15,6 +15,13 @@
     "lbl:longitude":19.402535,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3102627: \"Brodnica\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3102627"
+        }
+    ],
     "mps:latitude":53.252564,
     "mps:longitude":19.397205,
     "mz:hierarchy_label":1,
@@ -212,7 +219,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3102628,
+        "gn:id":3102627,
         "gp:id":487676,
         "pl-gugik:jpt_kod_je":"040201_1",
         "qs_pg:id":580949,
@@ -239,7 +246,7 @@
         }
     ],
     "wof:id":101819195,
-    "wof:lastmodified":1690854701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brodnica",
     "wof:parent_id":1477751533,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.18232,51.58532,18.22232,51.62532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080699022017: \"abd7cea4-8ab1-4e29-bff4-638231abafff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092632
+        "gn:id":3092632,
+        "ovtr:id":"abd7cea4-8ab1-4e29-bff4-638231abafff"
     },
     "wof:country":"PL",
     "wof:geomhash":"06998c00dcfc19aed4bd11b00d9bf9c6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209543431,
-    "wof:lastmodified":1570020168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lysa Palka",
     "wof:parent_id":1477752947,
     "wof:placetype":"locality",

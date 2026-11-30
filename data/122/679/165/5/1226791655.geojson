@@ -28,6 +28,12 @@
     "lbl:bbox":"20.64306,50.34971,20.68306,50.38971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752529812602: \"d3886743-f2b0-49ae-9989-3c60cfdba464\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":759330
+        "gn:id":759330,
+        "ovtr:id":"d3886743-f2b0-49ae-9989-3c60cfdba464"
     },
     "wof:country":"PL",
     "wof:geomhash":"1617e6e13e857d51e5476b0ca37f77aa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226791655,
-    "wof:lastmodified":1570051914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sielec Szpilalny",
     "wof:parent_id":1125285185,
     "wof:placetype":"locality",

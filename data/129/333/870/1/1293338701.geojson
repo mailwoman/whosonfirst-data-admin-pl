@@ -28,6 +28,12 @@
     "lbl:bbox":"21.44819,50.95152,21.48819,50.99152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591667053820: \"febee88b-bb6b-455f-9ea2-f2bb7bcff237\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757836
+        "gn:id":757836,
+        "ovtr:id":"febee88b-bb6b-455f-9ea2-f2bb7bcff237"
     },
     "wof:country":"PL",
     "wof:geomhash":"3231af0887dc42a8e6aa5dfa7562bbab",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293338701,
-    "wof:lastmodified":1570015551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sudol",
     "wof:parent_id":1125373443,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"19.38,50.03,19.42,50.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090166285943: \"72efba51-e34b-4dfe-9705-c33612d49162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092104
+        "gn:id":3092104,
+        "ovtr:id":"72efba51-e34b-4dfe-9705-c33612d49162"
     },
     "wof:country":"PL",
     "wof:geomhash":"d2f0de83f32041b30ee2a0a012bcb289",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344185099,
-    "wof:lastmodified":1570011594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Metkow Maly",
     "wof:parent_id":1477751683,
     "wof:placetype":"locality",

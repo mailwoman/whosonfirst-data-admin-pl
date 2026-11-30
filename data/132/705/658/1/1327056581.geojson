@@ -28,6 +28,12 @@
     "lbl:bbox":"16.72394,50.79399,16.76394,50.83399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815190972819: \"7eecd635-f1a1-4201-bd84-6865ea1fe39f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3084322
+        "gn:id":3084322,
+        "ovtr:id":"7eecd635-f1a1-4201-bd84-6865ea1fe39f"
     },
     "wof:country":"PL",
     "wof:geomhash":"c88338b1464c3d088f4fbd6b3ba21dc5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327056581,
-    "wof:lastmodified":1570006789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stupice",
     "wof:parent_id":1477752043,
     "wof:placetype":"locality",

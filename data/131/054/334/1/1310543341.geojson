@@ -28,6 +28,12 @@
     "lbl:bbox":"20.60266,51.14124,20.64266,51.18124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261561920367: \"a3796d25-85bf-475e-aa3a-f5e459c13456\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771898
+        "gn:id":771898,
+        "ovtr:id":"a3796d25-85bf-475e-aa3a-f5e459c13456"
     },
     "wof:country":"PL",
     "wof:geomhash":"1fd6c07f8a314ebd338a2ca8abb8d28b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310543341,
-    "wof:lastmodified":1570027081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golysa",
     "wof:parent_id":1125292003,
     "wof:placetype":"locality",

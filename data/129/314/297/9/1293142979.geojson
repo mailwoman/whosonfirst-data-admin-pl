@@ -28,6 +28,12 @@
     "lbl:bbox":"20.64854,50.51874,20.68854,50.55874",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964038178115: \"2f6fa920-7788-4d97-b322-ab73834bcb0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774353
+        "gn:id":774353,
+        "ovtr:id":"2f6fa920-7788-4d97-b322-ab73834bcb0b"
     },
     "wof:country":"PL",
     "wof:geomhash":"5d43a48c24e7dca314737d6b5fb9c884",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293142979,
-    "wof:lastmodified":1570014423,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chrapkow",
     "wof:parent_id":1477751165,
     "wof:placetype":"locality",

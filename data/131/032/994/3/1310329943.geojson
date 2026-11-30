@@ -28,6 +28,12 @@
     "lbl:bbox":"22.81744,53.39649,22.85744,53.43649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754831112138: \"6c5345b3-40a4-4a35-990c-db7753e38c37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761373
+        "gn:id":761373,
+        "ovtr:id":"6c5345b3-40a4-4a35-990c-db7753e38c37"
     },
     "wof:country":"PL",
     "wof:geomhash":"26dab717c31ca1d7625c90c5d18c044b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310329943,
-    "wof:lastmodified":1570028446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potoczyna",
     "wof:parent_id":1125289409,
     "wof:placetype":"locality",

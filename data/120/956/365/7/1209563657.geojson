@@ -28,6 +28,12 @@
     "lbl:bbox":"20.02718,50.52571,20.06718,50.56571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095299516666: \"10b28244-d378-4088-964d-aa164745164c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -119,7 +125,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762233
+        "gn:id":762233,
+        "ovtr:id":"10b28244-d378-4088-964d-aa164745164c"
     },
     "wof:country":"PL",
     "wof:geomhash":"b80a8ec2d6730c99e30ae9331debc614",
@@ -134,7 +141,7 @@
         }
     ],
     "wof:id":1209563657,
-    "wof:lastmodified":1570022365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pila",
     "wof:parent_id":1125410581,
     "wof:placetype":"locality",

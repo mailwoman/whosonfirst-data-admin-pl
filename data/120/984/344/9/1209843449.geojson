@@ -28,6 +28,12 @@
     "lbl:bbox":"20.19086,51.8174,20.23086,51.8574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176949208677: \"b2459df4-5aca-408a-975f-53bb55fcb2d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":763771
+        "gn:id":763771,
+        "ovtr:id":"b2459df4-5aca-408a-975f-53bb55fcb2d1"
     },
     "wof:country":"PL",
     "wof:geomhash":"9a8992b6783ced5937adc9b9b6036365",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209843449,
-    "wof:lastmodified":1570020898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nowa Rosocha",
     "wof:parent_id":1477751835,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.63793,50.17299,18.67793,50.21299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933459394153: \"7f2aefa5-0c51-4a68-9a92-7f7805d1f8a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083756
+        "gn:id":3083756,
+        "ovtr:id":"7f2aefa5-0c51-4a68-9a92-7f7805d1f8a9"
     },
     "wof:country":"PL",
     "wof:geomhash":"34f0e945853cd7e2b521d8b5258e0f7c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243204755,
-    "wof:lastmodified":1570044633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szczyglowice",
     "wof:parent_id":1477751515,
     "wof:placetype":"locality",

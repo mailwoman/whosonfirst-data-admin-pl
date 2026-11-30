@@ -28,6 +28,12 @@
     "lbl:bbox":"19.85075,51.62268,19.89075,51.66268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159956448137: \"b19062e7-4411-4e57-ac77-af9461733817\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3094027
+        "gn:id":3094027,
+        "ovtr:id":"b19062e7-4411-4e57-ac77-af9461733817"
     },
     "wof:country":"PL",
     "wof:geomhash":"67aa85703278d520a6605d54f6febc1f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293909767,
-    "wof:lastmodified":1570013011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laczkowice",
     "wof:parent_id":1125288547,
     "wof:placetype":"locality",

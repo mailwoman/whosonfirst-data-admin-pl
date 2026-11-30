@@ -28,6 +28,12 @@
     "lbl:bbox":"21.52667,49.99506,21.56667,50.03506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892517727197: \"30d9f8f8-ae8f-4abc-b03a-0db930ef10a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765992
+        "gn:id":765992,
+        "ovtr:id":"30d9f8f8-ae8f-4abc-b03a-0db930ef10a3"
     },
     "wof:country":"PL",
     "wof:geomhash":"aacff589604cc5b671611b01d5ce14a8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344185085,
-    "wof:lastmodified":1570011512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lopuchowa",
     "wof:parent_id":1477753015,
     "wof:placetype":"locality",

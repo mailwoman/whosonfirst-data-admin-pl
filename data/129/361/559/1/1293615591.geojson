@@ -28,6 +28,12 @@
     "lbl:bbox":"22.7088,53.06293,22.7488,53.10293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597903360465: \"1550f75a-e5c1-4ffa-acc6-0b666ec7b470\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":767484
+        "gn:id":767484,
+        "ovtr:id":"1550f75a-e5c1-4ffa-acc6-0b666ec7b470"
     },
     "wof:country":"PL",
     "wof:geomhash":"04cc08bf7df73eb3ed7d3ae2951a48fc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293615591,
-    "wof:lastmodified":1570014709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kropiwnica-Kiernozki",
     "wof:parent_id":1477751579,
     "wof:placetype":"locality",

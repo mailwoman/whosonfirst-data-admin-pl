@@ -28,6 +28,12 @@
     "lbl:bbox":"17.25325,51.69259,17.29325,51.73259",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730321581489: \"0bb74406-9e73-4ce3-8424-f40c09046cb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3086441
+        "gn:id":3086441,
+        "ovtr:id":"0bb74406-9e73-4ce3-8424-f40c09046cb3"
     },
     "wof:country":"PL",
     "wof:geomhash":"1eb5b686ebf48867690b0be5531634ca",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343688337,
-    "wof:lastmodified":1570010831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rzemichow",
     "wof:parent_id":1125303249,
     "wof:placetype":"locality",

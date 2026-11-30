@@ -28,6 +28,12 @@
     "lbl:bbox":"19.1272,52.65049,19.1672,52.69049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785990084485: \"adc626e3-76bf-4f76-a10e-fe2c51b02558\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3089979
+        "gn:id":3089979,
+        "ovtr:id":"adc626e3-76bf-4f76-a10e-fe2c51b02558"
     },
     "wof:country":"PL",
     "wof:geomhash":"d31407de3cf496999686ed28eb4b4baa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225871185,
-    "wof:lastmodified":1570050406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orszulewo",
     "wof:parent_id":1125408957,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.75872,53.10608,20.79872,53.14608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563823107739: \"04841f3c-1372-4168-842c-a2f91babda05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775497
+        "gn:id":775497,
+        "ovtr:id":"04841f3c-1372-4168-842c-a2f91babda05"
     },
     "wof:country":"PL",
     "wof:geomhash":"d20b13d3cc7e3b310d60d4b84a4285fb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310533919,
-    "wof:lastmodified":1570027095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borowe-Chrzany",
     "wof:parent_id":1125289069,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"18.51786,52.25704,18.55786,52.29704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115616113699: \"6cfbb3ba-87f3-4b1d-b662-d3f7cfc18d8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3095481
+        "gn:id":3095481,
+        "ovtr:id":"6cfbb3ba-87f3-4b1d-b662-d3f7cfc18d8c"
     },
     "wof:country":"PL",
     "wof:geomhash":"e7c0a2dd74a1b432196e672836220a96",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343587771,
-    "wof:lastmodified":1570011187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolonia Szarlatow",
     "wof:parent_id":1125289039,
     "wof:placetype":"locality",

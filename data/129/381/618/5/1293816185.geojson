@@ -28,6 +28,12 @@
     "lbl:bbox":"22.67105,50.15057,22.71105,50.19057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745915523402: \"a8f159bd-ffd7-41ef-aaa6-d0684350bc02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774029
+        "gn:id":774029,
+        "ovtr:id":"a8f159bd-ffd7-41ef-aaa6-d0684350bc02"
     },
     "wof:country":"PL",
     "wof:geomhash":"6b9a59e88076618932043dfb7077b34c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293816185,
-    "wof:lastmodified":1570015989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cydyly",
     "wof:parent_id":1125307609,
     "wof:placetype":"locality",

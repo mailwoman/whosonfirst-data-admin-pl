@@ -28,6 +28,12 @@
     "lbl:bbox":"16.96741,50.6314,17.00741,50.6714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361278597894: \"1425b206-2e60-4d6c-b549-2909140a1b4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3100918
+        "gn:id":3100918,
+        "ovtr:id":"1425b206-2e60-4d6c-b549-2909140a1b4e"
     },
     "wof:country":"PL",
     "wof:geomhash":"6cf7b103e2d27172ee8af02ad08a65b3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327464557,
-    "wof:lastmodified":1570006655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Czoslawice",
     "wof:parent_id":1477751911,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"22.50536,52.43711,22.54536,52.47711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332474833924: \"0110028b-6358-447d-a92a-08e9daad63d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":764440
+        "gn:id":764440,
+        "ovtr:id":"0110028b-6358-447d-a92a-08e9daad63d4"
     },
     "wof:country":"PL",
     "wof:geomhash":"b31fb0531c461cf6e2aa953335551016",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310631423,
-    "wof:lastmodified":1570027537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molozew Wies",
     "wof:parent_id":1477751277,
     "wof:placetype":"locality",

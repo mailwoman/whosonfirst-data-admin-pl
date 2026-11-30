@@ -28,6 +28,12 @@
     "lbl:bbox":"22.42928,52.38329,22.46928,52.42329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705444967341: \"e908e45f-be64-445b-9be6-1b98a0568388\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":772399
+        "gn:id":772399,
+        "ovtr:id":"e908e45f-be64-445b-9be6-1b98a0568388"
     },
     "wof:country":"PL",
     "wof:geomhash":"c7787111b7764130ab6ffa4a5648db84",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326562463,
-    "wof:lastmodified":1570005958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galki",
     "wof:parent_id":1125288609,
     "wof:placetype":"locality",

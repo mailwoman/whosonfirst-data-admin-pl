@@ -28,6 +28,12 @@
     "lbl:bbox":"19.79667,50.24667,19.83667,50.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8864515346652: \"22919f51-e202-484f-81d6-3ba68724f529\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3082447
+        "gn:id":3082447,
+        "ovtr:id":"22919f51-e202-484f-81d6-3ba68724f529"
     },
     "wof:country":"PL",
     "wof:geomhash":"cb8599a2e8c6400a1f76533fd4061522",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360217101,
-    "wof:lastmodified":1570030628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wesola",
     "wof:parent_id":1125324787,
     "wof:placetype":"locality",

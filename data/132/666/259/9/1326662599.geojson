@@ -28,6 +28,12 @@
     "lbl:bbox":"23.04481,50.94502,23.08481,50.98502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723108897284: \"287f54bd-311e-4331-bf76-3e052977686e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":776142
+        "gn:id":776142,
+        "ovtr:id":"287f54bd-311e-4331-bf76-3e052977686e"
     },
     "wof:country":"PL",
     "wof:geomhash":"5e37469324f6400142591b7ed9feff86",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326662599,
-    "wof:lastmodified":1570006057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bialka",
     "wof:parent_id":1477752157,
     "wof:placetype":"locality",

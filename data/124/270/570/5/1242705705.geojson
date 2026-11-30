@@ -29,6 +29,12 @@
     "lbl:bbox":"18.98841,53.32256,19.02841,53.36256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195719859666: \"3f92de9d-ffb5-41ea-83aa-a38e0e0ec409\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093097
+        "gn:id":3093097,
+        "ovtr:id":"3f92de9d-ffb5-41ea-83aa-a38e0e0ec409"
     },
     "wof:country":"PL",
     "wof:geomhash":"653f9ff3d4341eb2b61133c77a8b4348",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242705705,
-    "wof:lastmodified":1570043472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lopatki Polskie",
     "wof:parent_id":1477751747,
     "wof:placetype":"locality",

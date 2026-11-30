@@ -28,6 +28,12 @@
     "lbl:bbox":"19.03239,51.8291,19.07239,51.8691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939301900231: \"c4928648-1c26-444d-9143-ec7957131300\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3081977,
+        "ovtr:id":"c4928648-1c26-444d-9143-ec7957131300",
         "wk:page":"Wilczyca"
     },
     "wof:country":"PL",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209132281,
-    "wof:lastmodified":1570021330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wilczyca",
     "wof:parent_id":1125385741,
     "wof:placetype":"locality",

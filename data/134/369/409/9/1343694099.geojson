@@ -28,6 +28,12 @@
     "lbl:bbox":"21.82099,51.27853,21.86099,51.31853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397269196300: \"fe62d24b-16c0-441d-8642-462044eec7a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775190
+        "gn:id":775190,
+        "ovtr:id":"fe62d24b-16c0-441d-8642-462044eec7a1"
     },
     "wof:country":"PL",
     "wof:geomhash":"52db5c7a0767d43161732ce8fc47191a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343694099,
-    "wof:lastmodified":1570011036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brzescie",
     "wof:parent_id":1477751291,
     "wof:placetype":"locality",

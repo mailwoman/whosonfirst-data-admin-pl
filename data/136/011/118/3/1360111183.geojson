@@ -28,6 +28,12 @@
     "lbl:bbox":"22.45787,52.92385,22.49787,52.96385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240455760523: \"07ab8c60-ace7-40ac-957f-9eb2b9f8a8b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762979
+        "gn:id":762979,
+        "ovtr:id":"07ab8c60-ace7-40ac-957f-9eb2b9f8a8b1"
     },
     "wof:country":"PL",
     "wof:geomhash":"df3262e6079a82b99988f00ddac85740",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360111183,
-    "wof:lastmodified":1570029656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osipy Lepartowizna",
     "wof:parent_id":1477751335,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"17.73279,50.2288,17.77279,50.2688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568247219330: \"61f436ef-fa41-4924-a6a5-a0584a35f171\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3083470
+        "gn:id":3083470,
+        "ovtr:id":"61f436ef-fa41-4924-a6a5-a0584a35f171"
     },
     "wof:country":"PL",
     "wof:geomhash":"752993f03590009517b448d54bc5ce82",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360018091,
-    "wof:lastmodified":1570029431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarnkewa",
     "wof:parent_id":1477751619,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"23.88,53.01333,23.92,53.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379912398752: \"28ed43ed-be7e-4547-b24b-702677fc1887\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771016
+        "gn:id":771016,
+        "ovtr:id":"28ed43ed-be7e-4547-b24b-702677fc1887"
     },
     "wof:country":"PL",
     "wof:geomhash":"7d77c7f3d2af7ddf026a4331a44e3b05",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327264305,
-    "wof:lastmodified":1570008100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Honczary",
     "wof:parent_id":1125383221,
     "wof:placetype":"locality",

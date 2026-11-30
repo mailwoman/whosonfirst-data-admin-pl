@@ -28,6 +28,12 @@
     "lbl:bbox":"18.42963,52.25067,18.46963,52.29067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616171574966: \"c152c5d6-ec60-4dfd-a07c-805ec00fd794\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3093698
+        "gn:id":3093698,
+        "ovtr:id":"c152c5d6-ec60-4dfd-a07c-805ec00fd794"
     },
     "wof:country":"PL",
     "wof:geomhash":"ba4a9e28fb2f81446a8045e6b52370ad",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209947323,
-    "wof:lastmodified":1570022233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Legi",
     "wof:parent_id":1125285119,
     "wof:placetype":"locality",

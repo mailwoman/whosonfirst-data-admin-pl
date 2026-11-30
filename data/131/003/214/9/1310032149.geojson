@@ -28,6 +28,12 @@
     "lbl:bbox":"17.28027,50.51307,17.32027,50.55307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858870178558: \"30ed59ba-a575-4e9c-a2d8-d9fe24051976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3095170
+        "gn:id":3095170,
+        "ovtr:id":"30ed59ba-a575-4e9c-a2d8-d9fe24051976"
     },
     "wof:country":"PL",
     "wof:geomhash":"62a2e87f577937f907c4e14cbd2c782d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310032149,
-    "wof:lastmodified":1570028296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korzehwice",
     "wof:parent_id":1125288731,
     "wof:placetype":"locality",

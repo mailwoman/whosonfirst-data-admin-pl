@@ -28,6 +28,12 @@
     "lbl:bbox":"17.78958,52.67243,17.82958,52.71243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693915224606: \"1626d5f8-241a-413a-a01a-00b6ca1463e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3099314
+        "gn:id":3099314,
+        "ovtr:id":"1626d5f8-241a-413a-a01a-00b6ca1463e2"
     },
     "wof:country":"PL",
     "wof:geomhash":"c039b5222db8c51172f6e4aa63b835e9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259615695,
-    "wof:lastmodified":1570046949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gleboczek",
     "wof:parent_id":1125297095,
     "wof:placetype":"locality",

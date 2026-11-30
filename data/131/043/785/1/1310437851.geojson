@@ -28,6 +28,12 @@
     "lbl:bbox":"20.20383,51.24549,20.24383,51.28549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107677224157: \"acf30c8d-56eb-430e-ab1e-4cd93fcdd9d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":771812
+        "gn:id":771812,
+        "ovtr:id":"acf30c8d-56eb-430e-ab1e-4cd93fcdd9d3"
     },
     "wof:country":"PL",
     "wof:geomhash":"c432a3a884075022934f32bf08ddca4b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310437851,
-    "wof:lastmodified":1570027792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorki Niemojewskie",
     "wof:parent_id":1125324103,
     "wof:placetype":"locality",

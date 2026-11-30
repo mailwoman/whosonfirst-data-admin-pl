@@ -28,6 +28,12 @@
     "lbl:bbox":"21.99078,50.2385,22.03078,50.2785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654720616068: \"6d7f7ded-0105-417f-8aa2-c76b81249ae3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":758403,
+        "ovtr:id":"6d7f7ded-0105-417f-8aa2-c76b81249ae3",
         "wk:page":"Staniszewskie"
     },
     "wof:country":"PL",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242804197,
-    "wof:lastmodified":1570041430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staniszewskie",
     "wof:parent_id":1125324229,
     "wof:placetype":"locality",

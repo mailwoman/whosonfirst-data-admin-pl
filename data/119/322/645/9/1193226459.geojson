@@ -28,6 +28,12 @@
     "lbl:bbox":"21.61637,50.57315,21.65637,50.61315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914068092294: \"c4f84bbf-c933-4620-9760-9f69039a9aaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":757588
+        "gn:id":757588,
+        "ovtr:id":"c4f84bbf-c933-4620-9760-9f69039a9aaf"
     },
     "wof:country":"PL",
     "wof:geomhash":"4d3dbba350aa59b73931d30f8af13e00",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193226459,
-    "wof:lastmodified":1570023812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Swiezyca",
     "wof:parent_id":1477751431,
     "wof:placetype":"locality",

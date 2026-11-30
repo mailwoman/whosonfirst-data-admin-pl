@@ -28,6 +28,12 @@
     "lbl:bbox":"21.19327,52.01105,21.23327,52.05105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988529527259: \"808c1f28-cc6c-4803-8aa8-8957a46bc66f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":761809
+        "gn:id":761809,
+        "ovtr:id":"808c1f28-cc6c-4803-8aa8-8957a46bc66f"
     },
     "wof:country":"PL",
     "wof:geomhash":"06b7f9bc7f2b488ea69083646ae63d9b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260106885,
-    "wof:lastmodified":1570025467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podleze Brzeskie",
     "wof:parent_id":1125346395,
     "wof:placetype":"locality",

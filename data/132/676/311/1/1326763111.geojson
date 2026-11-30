@@ -28,6 +28,12 @@
     "lbl:bbox":"18.62748,52.51391,18.66748,52.55391",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349182194431: \"09dea6ca-bd04-41ee-ac2b-74d31335a878\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3099143
+        "gn:id":3099143,
+        "ovtr:id":"09dea6ca-bd04-41ee-ac2b-74d31335a878"
     },
     "wof:country":"PL",
     "wof:geomhash":"7ed8caa9521bfc5536c42dac9109adac",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326763111,
-    "wof:lastmodified":1570007065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gluszyn",
     "wof:parent_id":1125289121,
     "wof:placetype":"locality",

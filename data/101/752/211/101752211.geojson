@@ -15,6 +15,16 @@
     "lbl:longitude":23.491696,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752211 name=Chenm language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of 'Che\u0142m' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752211 name=Chem language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of 'Che\u0142m' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":51.138535,
     "mps:longitude":23.470846,
     "mz:hierarchy_label":1,
@@ -175,14 +185,10 @@
         "\u0425\u0435\u043b\u043c"
     ],
     "name:pol_x_colloquial":[
-        "Chelm",
-        "Chenm"
+        "Chelm"
     ],
     "name:pol_x_preferred":[
         "Che\u0142m"
-    ],
-    "name:pol_x_variant":[
-        "Chem"
     ],
     "name:por_x_preferred":[
         "Che\u0142m"
@@ -316,7 +322,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Che\u0142m",
     "wof:parent_id":1125366827,
     "wof:placetype":"locality",

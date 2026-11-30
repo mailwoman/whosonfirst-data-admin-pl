@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12172803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12172803"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8660276236311: \"55589de5-da70-4147-be1a-e05e81646103\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12172803
+        "gn:id":12172803,
+        "ovtr:id":"55589de5-da70-4147-be1a-e05e81646103"
     },
     "wof:country":"PL",
     "wof:geomhash":"87d852dfecfaa5bf9d83e8648d7ccd24",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053175,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uje\u017cdiec Wielki",
     "wof:parent_id":1125325551,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"22.16604,51.4523,22.20604,51.4923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366009471432: \"9e72e702-2d7a-4e70-bb49-d61ae1c69bf8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":775288
+        "gn:id":775288,
+        "ovtr:id":"9e72e702-2d7a-4e70-bb49-d61ae1c69bf8"
     },
     "wof:country":"PL",
     "wof:geomhash":"3b9f817cf45446177d42c84ee06413e2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226474765,
-    "wof:lastmodified":1570051220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bronislawka",
     "wof:parent_id":1125306163,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"17.92935,51.44419,17.96935,51.48419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557807910129: \"22822704-4a5b-4d06-a564-5bdc09c5fe2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3087396
+        "gn:id":3087396,
+        "ovtr:id":"22822704-4a5b-4d06-a564-5bdc09c5fe2b"
     },
     "wof:country":"PL",
     "wof:geomhash":"44b0bb1e8d5aea6c6c97e285d17eec00",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209447731,
-    "wof:lastmodified":1570023430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rajmanka",
     "wof:parent_id":1477752303,
     "wof:placetype":"locality",

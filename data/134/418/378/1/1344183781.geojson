@@ -28,6 +28,12 @@
     "lbl:bbox":"20.56333,49.99667,20.60333,50.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698942638763: \"bb089469-ae27-4449-b4d7-e3b7fbac84f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766358
+        "gn:id":766358,
+        "ovtr:id":"bb089469-ae27-4449-b4d7-e3b7fbac84f1"
     },
     "wof:country":"PL",
     "wof:geomhash":"fb92a4c41de9fd707485cc07dbe7c379",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344183781,
-    "wof:lastmodified":1570011504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Letownia",
     "wof:parent_id":1125304433,
     "wof:placetype":"locality",

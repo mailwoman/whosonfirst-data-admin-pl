@@ -28,6 +28,12 @@
     "lbl:bbox":"22.18251,53.29847,22.22251,53.33847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326956617404: \"f96563cb-47c1-4223-9949-bdb9027b3bb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769903
+        "gn:id":769903,
+        "ovtr:id":"f96563cb-47c1-4223-9949-bdb9027b3bb9"
     },
     "wof:country":"PL",
     "wof:geomhash":"7d6d6a4abe94c2e851e52e6bf2c0c921",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209743275,
-    "wof:lastmodified":1570022996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurzec",
     "wof:parent_id":1125277019,
     "wof:placetype":"locality",

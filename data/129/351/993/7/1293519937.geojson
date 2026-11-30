@@ -28,6 +28,12 @@
     "lbl:bbox":"19.51536,52.9413,19.55536,52.9813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152785855276: \"a213406b-8e5e-48d3-a5e8-749a4d4267ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101448
+        "gn:id":3101448,
+        "ovtr:id":"a213406b-8e5e-48d3-a5e8-749a4d4267ee"
     },
     "wof:country":"PL",
     "wof:geomhash":"ae65868b7703f4c95fab5944f92c8dba",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293519937,
-    "wof:lastmodified":1570015440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciapienica",
     "wof:parent_id":1125328577,
     "wof:placetype":"locality",

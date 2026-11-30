@@ -28,6 +28,12 @@
     "lbl:bbox":"23.45786,51.29255,23.49786,51.33255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262651843395: \"f3ccfce8-767a-492e-b41d-c6a3626c4153\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":758481
+        "gn:id":758481,
+        "ovtr:id":"f3ccfce8-767a-492e-b41d-c6a3626c4153"
     },
     "wof:country":"PL",
     "wof:geomhash":"aa0c24d21209cc34073a1689b24e11bf",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326558001,
-    "wof:lastmodified":1570007629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Srednilan",
     "wof:parent_id":1477752109,
     "wof:placetype":"locality",

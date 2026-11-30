@@ -28,6 +28,12 @@
     "lbl:bbox":"20.64822,52.75191,20.68822,52.79191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683222144077: \"34dd037d-0c4a-424f-9862-d5348ce6ee6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":774335
+        "gn:id":774335,
+        "ovtr:id":"34dd037d-0c4a-424f-9862-d5348ce6ee6e"
     },
     "wof:country":"PL",
     "wof:geomhash":"18f5cfa756e18014752084ffd4a6aa95",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344089251,
-    "wof:lastmodified":1570009606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chroscice Lyczki",
     "wof:parent_id":1125313075,
     "wof:placetype":"locality",

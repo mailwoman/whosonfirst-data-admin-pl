@@ -15,6 +15,16 @@
     "lbl:longitude":17.019334,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752269 name=Snupsk language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of 'S\u0142upsk' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752269 name=Supsk language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of 'S\u0142upsk' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":54.467493,
     "mps:longitude":17.039379,
     "mz:hierarchy_label":1,
@@ -217,14 +227,10 @@
         "S\u0142upsk"
     ],
     "name:pol_x_colloquial":[
-        "Slupsk",
-        "Snupsk"
+        "Slupsk"
     ],
     "name:pol_x_preferred":[
         "S\u0142upsk"
-    ],
-    "name:pol_x_variant":[
-        "Supsk"
     ],
     "name:por_x_preferred":[
         "S\u0142upsk"
@@ -368,7 +374,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854485,
+    "wof:lastmodified":1796066469,
     "wof:name":"S\u0142upsk",
     "wof:parent_id":1125386197,
     "wof:placetype":"locality",

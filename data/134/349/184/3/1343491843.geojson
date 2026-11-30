@@ -28,6 +28,12 @@
     "lbl:bbox":"18.4104,52.20588,18.4504,52.24588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557912335097: \"5694a54f-ec8f-4748-832b-a887e1bfaabb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088554
+        "gn:id":3088554,
+        "ovtr:id":"5694a54f-ec8f-4748-832b-a887e1bfaabb"
     },
     "wof:country":"PL",
     "wof:geomhash":"e2b3e03f1591c440eec34a56600400ef",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343491843,
-    "wof:lastmodified":1570010320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pogorzalki",
     "wof:parent_id":1125285119,
     "wof:placetype":"locality",

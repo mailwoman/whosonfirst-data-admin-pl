@@ -28,6 +28,12 @@
     "lbl:bbox":"17.57429,51.62511,17.61429,51.66511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125016410349: \"09a2ec67-51e5-4307-a332-635c807e33d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3101551
+        "gn:id":3101551,
+        "ovtr:id":"09a2ec67-51e5-4307-a332-635c807e33d4"
     },
     "wof:country":"PL",
     "wof:geomhash":"975a766a716bcf8b8af2460499d3c80b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293811851,
-    "wof:lastmodified":1570016269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chruszczyn",
     "wof:parent_id":1125409171,
     "wof:placetype":"locality",

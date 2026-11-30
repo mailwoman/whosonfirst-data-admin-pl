@@ -28,6 +28,12 @@
     "lbl:bbox":"15.25568,53.10673,15.29568,53.14673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858226448037: \"3487846d-b2a1-45d0-ae73-e79f33e0f742\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3088796
+        "gn:id":3088796,
+        "ovtr:id":"3487846d-b2a1-45d0-ae73-e79f33e0f742"
     },
     "wof:country":"PL",
     "wof:geomhash":"99fecdaefc819601e5eafc5523ad0f34",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293125403,
-    "wof:lastmodified":1570013947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ploszkowo",
     "wof:parent_id":1125289137,
     "wof:placetype":"locality",

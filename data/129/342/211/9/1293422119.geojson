@@ -28,6 +28,12 @@
     "lbl:bbox":"22.82635,52.08138,22.86635,52.12138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939912716320: \"277c9dd4-7bf4-4d13-80c1-ac80f987ed63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":753129
+        "gn:id":753129,
+        "ovtr:id":"277c9dd4-7bf4-4d13-80c1-ac80f987ed63"
     },
     "wof:country":"PL",
     "wof:geomhash":"db65d44ebbdaac2f99250481d725eaa3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293422119,
-    "wof:lastmodified":1570015792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zorawlowka",
     "wof:parent_id":1477751379,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"17.9021,51.45715,17.9421,51.49715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073383532022: \"3a94d226-b90a-4cda-aacf-ee373246c633\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3092234
+        "gn:id":3092234,
+        "ovtr:id":"3a94d226-b90a-4cda-aacf-ee373246c633"
     },
     "wof:country":"PL",
     "wof:geomhash":"232c1db76b91a9d58326c3a63878b730",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276791349,
-    "wof:lastmodified":1570018489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marydol Huta",
     "wof:parent_id":1477752303,
     "wof:placetype":"locality",

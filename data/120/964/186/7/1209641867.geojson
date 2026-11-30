@@ -28,6 +28,12 @@
     "lbl:bbox":"18.09762,52.04343,18.13762,52.08343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012214259740: \"68f45c74-761c-4159-b437-25f39a5ccfab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3097514
+        "gn:id":3097514,
+        "ovtr:id":"68f45c74-761c-4159-b437-25f39a5ccfab"
     },
     "wof:country":"PL",
     "wof:geomhash":"0913bf60c1a89fb563958b87947f84f8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209641867,
-    "wof:lastmodified":1570020314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaroszewice Grodziecke",
     "wof:parent_id":1125359323,
     "wof:placetype":"locality",

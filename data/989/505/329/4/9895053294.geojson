@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12909111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12909111"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8833321433435: \"7b85a82f-3f55-415f-8af3-fdf98496d33d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12909111
+        "gn:id":12909111,
+        "ovtr:id":"7b85a82f-3f55-415f-8af3-fdf98496d33d"
     },
     "wof:country":"PL",
     "wof:geomhash":"047b1d019b193097cbfb4f226b095ef4",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895053294,
-    "wof:lastmodified":1795933053,
+    "wof:lastmodified":1796066469,
     "wof:name":"K\u0105dzielnia",
     "wof:parent_id":1125389425,
     "wof:placetype":"locality",

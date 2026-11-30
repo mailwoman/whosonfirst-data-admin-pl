@@ -28,6 +28,12 @@
     "lbl:bbox":"19.68438,53.36539,19.72438,53.40539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160417195680: \"243b6915-6c55-4df0-b763-72cd58c4bb61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3091352
+        "gn:id":3091352,
+        "ovtr:id":"243b6915-6c55-4df0-b763-72cd58c4bb61"
     },
     "wof:country":"PL",
     "wof:geomhash":"9e086b138a9f66ddd6b98e866d6a54c4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225972371,
-    "wof:lastmodified":1570051095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mrocezenko",
     "wof:parent_id":1477752915,
     "wof:placetype":"locality",

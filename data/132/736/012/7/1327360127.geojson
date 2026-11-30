@@ -28,6 +28,12 @@
     "lbl:bbox":"20.04261,52.81835,20.08261,52.85835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093234686686: \"880da19e-4aa7-42ed-bb65-e93b4837456c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":762931
+        "gn:id":762931,
+        "ovtr:id":"880da19e-4aa7-42ed-bb65-e93b4837456c"
     },
     "wof:country":"PL",
     "wof:geomhash":"39c62ec9a373a1848f32011a5570ce2c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327360127,
-    "wof:lastmodified":1570005027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ossowa Kreczanowska",
     "wof:parent_id":1477752179,
     "wof:placetype":"locality",

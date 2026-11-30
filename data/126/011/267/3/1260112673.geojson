@@ -28,6 +28,12 @@
     "lbl:bbox":"18.6779,52.50035,18.7179,52.54035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568719151905: \"c79c1dc9-eba1-4903-bef7-97045c9ed504\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3097890
+        "gn:id":3097890,
+        "ovtr:id":"c79c1dc9-eba1-4903-bef7-97045c9ed504"
     },
     "wof:country":"PL",
     "wof:geomhash":"24a060ac7224e3b247538b3a7927b7ba",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260112673,
-    "wof:lastmodified":1570025363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilowo",
     "wof:parent_id":1125290571,
     "wof:placetype":"locality",

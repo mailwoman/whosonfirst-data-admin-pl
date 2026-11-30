@@ -28,6 +28,12 @@
     "lbl:bbox":"22.78716,52.93083,22.82716,52.97083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983528262340: \"5f29f44c-5d0e-45cf-bd04-f3b36d8df5c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":769657
+        "gn:id":769657,
+        "ovtr:id":"5f29f44c-5d0e-45cf-bd04-f3b36d8df5c6"
     },
     "wof:country":"PL",
     "wof:geomhash":"18af7b2565b3bd73f411a265b5855775",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243580447,
-    "wof:lastmodified":1570042945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamienskie Ocioski",
     "wof:parent_id":1477751543,
     "wof:placetype":"locality",

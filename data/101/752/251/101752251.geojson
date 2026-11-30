@@ -15,6 +15,16 @@
     "lbl:longitude":22.069765,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101752251 name=aomia language=pol privateuse=colloquial: \"These pol-tagged variant/colloquial rows are encoding damage of '\u0141om\u017ca' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101752251 name=oma language=pol privateuse=variant: \"These pol-tagged variant/colloquial rows are encoding damage of '\u0141om\u017ca' (the Polish letter was dropped or replaced), not names anyone uses.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":53.17094,
     "mps:longitude":22.058454,
     "mz:hierarchy_label":1,
@@ -174,14 +184,10 @@
         "\u0141om\u017ca"
     ],
     "name:pol_x_colloquial":[
-        "Lomza",
-        "aomia"
+        "Lomza"
     ],
     "name:pol_x_preferred":[
         "\u0141om\u017ca"
-    ],
-    "name:pol_x_variant":[
-        "oma"
     ],
     "name:por_x_preferred":[
         "\u0141om\u017ca"
@@ -313,7 +319,7 @@
     "wof:lang":[
         "pol"
     ],
-    "wof:lastmodified":1690854485,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u0141om\u017ca",
     "wof:parent_id":1125354385,
     "wof:placetype":"locality",

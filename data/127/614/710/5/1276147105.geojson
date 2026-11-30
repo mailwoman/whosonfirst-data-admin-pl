@@ -28,6 +28,12 @@
     "lbl:bbox":"22.11333,50.79667,22.15333,50.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894432723877: \"a69f9674-eddf-4886-89fa-d4dfe25b2143\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":765671
+        "gn:id":765671,
+        "ovtr:id":"a69f9674-eddf-4886-89fa-d4dfe25b2143"
     },
     "wof:country":"PL",
     "wof:geomhash":"518f57460a0d1a176d361faa3a03612d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276147105,
-    "wof:lastmodified":1570017785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lychow",
     "wof:parent_id":1125350331,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.33,50.36333,20.37,50.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004008468024: \"7960184e-6d73-454e-89e9-45abbe80edf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":766904
+        "gn:id":766904,
+        "ovtr:id":"7960184e-6d73-454e-89e9-45abbe80edf7"
     },
     "wof:country":"PL",
     "wof:geomhash":"94a898e086d8c07e653720283c945999",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260325177,
-    "wof:lastmodified":1570026012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Labedz",
     "wof:parent_id":1125339153,
     "wof:placetype":"locality",
